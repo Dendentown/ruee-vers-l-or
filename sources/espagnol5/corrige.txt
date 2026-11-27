@@ -1,0 +1,384 @@
+Q1 (Saluer et se présenter) : a) \emph{Buenos días}
+Q2 (Saluer et se présenter) : b) \emph{Buenas noches}
+Q3 (Saluer et se présenter) : d) Comment ça va ?
+Q4 (Saluer et se présenter) : d) Comment tu t'appelles ?
+Q5 (Saluer et se présenter) : d) \emph{Me llamo Lucía.}
+Q6 (Saluer et se présenter) : c) \emph{Tengo doce años.}
+Q7 (Saluer et se présenter) : d) \emph{Soy francés.}
+Q8 (Saluer et se présenter) : d) \emph{Es española.}
+Q9 (Saluer et se présenter) : c) \emph{año}
+Q10 (Saluer et se présenter) : d) \emph{España}
+Q11 (Saluer et se présenter) : a) Je peux aller aux toilettes ?
+Q12 (Saluer et se présenter) : b) Je ne comprends pas.
+Q13 (Saluer et se présenter) : c) \emph{Me}
+Q14 (Saluer et se présenter) : c) \emph{te}
+Q15 (Saluer et se présenter) : d) \emph{Hasta luego.}
+Q16 (Saluer et se présenter) : c) \emph{Gracias.}
+Q17 (Nombres, dates et heure) : b) 15
+Q18 (Nombres, dates et heure) : d) 26
+Q19 (Nombres, dates et heure) : d) \emph{trece}
+Q20 (Nombres, dates et heure) : b) \emph{veintiuno}
+Q21 (Nombres, dates et heure) : a) \emph{nueve}
+Q22 (Nombres, dates et heure) : d) \emph{dieciséis}
+Q23 (Nombres, dates et heure) : b) \emph{martes}
+Q24 (Nombres, dates et heure) : b) \emph{miércoles}
+Q25 (Nombres, dates et heure) : d) \emph{febrero}
+Q26 (Nombres, dates et heure) : b) \emph{julio}
+Q27 (Nombres, dates et heure) : b) 3 h 30
+Q28 (Nombres, dates et heure) : a) 1 h 15
+Q29 (Nombres, dates et heure) : b) \emph{Son las seis y media.}
+Q30 (Nombres, dates et heure) : c) \emph{Es la una.}
+Q31 (Nombres, dates et heure) : a) \emph{el catorce de julio}
+Q32 (Nombres, dates et heure) : d) \emph{el dos de marzo}
+Q33 (Famille, corps et portrait) : a) le grand-père
+Q34 (Famille, corps et portrait) : b) la tante
+Q35 (Famille, corps et portrait) : d) \emph{abuela}
+Q36 (Famille, corps et portrait) : d) \emph{tío}
+Q37 (Famille, corps et portrait) : d) la tête
+Q38 (Famille, corps et portrait) : b) le bras
+Q39 (Famille, corps et portrait) : d) \emph{alto}
+Q40 (Famille, corps et portrait) : a) \emph{delgado}
+Q41 (Famille, corps et portrait) : b) \emph{alta}
+Q42 (Famille, corps et portrait) : b) \emph{rubios}
+Q43 (Famille, corps et portrait) : c) Je suis fatigué.
+Q44 (Famille, corps et portrait) : d) Je suis malade.
+Q45 (Famille, corps et portrait) : d) rouge
+Q46 (Famille, corps et portrait) : c) vert
+Q47 (Famille, corps et portrait) : d) \emph{Tiene los ojos azules.}
+Q48 (Famille, corps et portrait) : a) \emph{Tiene el pelo moreno.}
+Q49 (École et vie quotidienne) : b) le cahier
+Q50 (École et vie quotidienne) : a) le cartable
+Q51 (École et vie quotidienne) : b) l'histoire
+Q52 (École et vie quotidienne) : d) l'EPS
+Q53 (École et vie quotidienne) : a) \emph{gusta}
+Q54 (École et vie quotidienne) : d) \emph{gustan}
+Q55 (École et vie quotidienne) : d) jouer au football
+Q56 (École et vie quotidienne) : c) faire du vélo
+Q57 (École et vie quotidienne) : b) la cuisine
+Q58 (École et vie quotidienne) : d) la chambre
+Q59 (École et vie quotidienne) : d) le petit déjeuner
+Q60 (École et vie quotidienne) : d) le dîner
+Q61 (École et vie quotidienne) : c) Je me lève à 7 h.
+Q62 (École et vie quotidienne) : b) Je me douche le matin.
+Q63 (École et vie quotidienne) : c) la plage
+Q64 (École et vie quotidienne) : b) la bibliothèque
+Q65 (Grammaire) : c) \emph{soy}
+Q66 (Grammaire) : c) \emph{eres}
+Q67 (Grammaire) : a) \emph{tengo}
+Q68 (Grammaire) : c) \emph{tienes}
+Q69 (Grammaire) : a) \emph{hablo}
+Q70 (Grammaire) : b) \emph{cantas}
+Q71 (Grammaire) : a) \emph{como}
+Q72 (Grammaire) : d) \emph{bebes}
+Q73 (Grammaire) : c) \emph{la}
+Q74 (Grammaire) : b) \emph{el}
+Q75 (Grammaire) : a) \emph{los lápices}
+Q76 (Grammaire) : b) \emph{las flores}
+Q77 (Grammaire) : c) \emph{mi}
+Q78 (Grammaire) : c) \emph{mis}
+Q79 (Grammaire) : b) \emph{Cómo}
+Q80 (Grammaire) : c) \emph{Dónde}
+Q81 (Le monde hispanique) : d) Madrid
+Q82 (Le monde hispanique) : a) Mexico
+Q83 (Le monde hispanique) : a) le Mexique
+Q84 (Le monde hispanique) : c) le Pérou
+Q85 (Le monde hispanique) : d) au Mexique
+Q86 (Le monde hispanique) : b) en Espagne
+Q87 (Le monde hispanique) : a) riz
+Q88 (Le monde hispanique) : c) du Mexique
+Q89 (Le monde hispanique) : b) Pablo Picasso
+Q90 (Le monde hispanique) : b) mexicaine
+Q91 (Le monde hispanique) : a) le Guadalquivir
+Q92 (Le monde hispanique) : b) à l'Espagne
+Q93 (Le monde hispanique) : b) \emph{los peruanos}
+Q94 (Le monde hispanique) : a) \emph{los chilenos}
+Q95 (Le monde hispanique) : d) rouge et jaune
+Q96 (Le monde hispanique) : b) vert, blanc et rouge
+Q1 B (Saluer et se présenter) : d) \emph{Adiós}
+Q2 B (Saluer et se présenter) : a) \emph{Hasta mañana}
+Q3 B (Saluer et se présenter) : c) Quel âge as-tu ?
+Q4 B (Saluer et se présenter) : b) Où habites-tu ?
+Q5 B (Saluer et se présenter) : a) \emph{Muy bien, gracias.}
+Q6 B (Saluer et se présenter) : d) \emph{Vivo en Nouméa.}
+Q7 B (Saluer et se présenter) : a) \emph{Es mexicano.}
+Q8 B (Saluer et se présenter) : b) \emph{Somos argentinos.}
+Q9 B (Saluer et se présenter) : d) \emph{niño}
+Q10 B (Saluer et se présenter) : d) \emph{mañana}
+Q11 B (Saluer et se présenter) : b) Répète, s'il te plaît.
+Q12 B (Saluer et se présenter) : c) Comment dit-on… ?
+Q13 B (Saluer et se présenter) : a) \emph{se}
+Q14 B (Saluer et se présenter) : c) \emph{tengo}
+Q15 B (Saluer et se présenter) : d) \emph{Perdón.}
+Q16 B (Saluer et se présenter) : a) \emph{Vale.}
+Q17 B (Nombres, dates et heure) : c) 38
+Q18 B (Nombres, dates et heure) : c) 12
+Q19 B (Nombres, dates et heure) : d) \emph{cincuenta}
+Q20 B (Nombres, dates et heure) : d) \emph{dieciséis}
+Q21 B (Nombres, dates et heure) : a) \emph{doce}
+Q22 B (Nombres, dates et heure) : a) \emph{doce}
+Q23 B (Nombres, dates et heure) : d) \emph{jueves}
+Q24 B (Nombres, dates et heure) : d) \emph{viernes}
+Q25 B (Nombres, dates et heure) : a) \emph{agosto}
+Q26 B (Nombres, dates et heure) : d) \emph{abril}
+Q27 B (Nombres, dates et heure) : b) 4 h 45
+Q28 B (Nombres, dates et heure) : d) 10 h 10
+Q29 B (Nombres, dates et heure) : a) \emph{Son las nueve y cuarto.}
+Q30 B (Nombres, dates et heure) : a) \emph{Son las tres menos cuarto.}
+Q31 B (Nombres, dates et heure) : a) \emph{el veinticuatro de septiembre}
+Q32 B (Nombres, dates et heure) : b) le 30 novembre
+Q33 B (Famille, corps et portrait) : d) le frère
+Q34 B (Famille, corps et portrait) : a) la cousine
+Q35 B (Famille, corps et portrait) : d) \emph{prima}
+Q36 B (Famille, corps et portrait) : c) \emph{abuelo}
+Q37 B (Famille, corps et portrait) : d) la jambe
+Q38 B (Famille, corps et portrait) : c) les yeux
+Q39 B (Famille, corps et portrait) : b) \emph{rubio}
+Q40 B (Famille, corps et portrait) : a) \emph{simpático}
+Q41 B (Famille, corps et portrait) : d) \emph{simpáticas}
+Q42 B (Famille, corps et portrait) : b) \emph{trabajador}
+Q43 B (Famille, corps et portrait) : a) Elle est contente.
+Q44 B (Famille, corps et portrait) : c) Nous sommes nerveux.
+Q45 B (Famille, corps et portrait) : d) jaune
+Q46 B (Famille, corps et portrait) : a) noir
+Q47 B (Famille, corps et portrait) : a) \emph{Lleva gafas.}
+Q48 B (Famille, corps et portrait) : c) \emph{Es alta y delgada.}
+Q49 B (École et vie quotidienne) : c) le crayon
+Q50 B (École et vie quotidienne) : b) la règle
+Q51 B (École et vie quotidienne) : a) les SVT
+Q52 B (École et vie quotidienne) : c) la musique
+Q53 B (École et vie quotidienne) : d) \emph{gustan}
+Q54 B (École et vie quotidienne) : c) \emph{gusta}
+Q55 B (École et vie quotidienne) : b) regarder la télé
+Q56 B (École et vie quotidienne) : c) écouter de la musique
+Q57 B (École et vie quotidienne) : d) la salle de bains
+Q58 B (École et vie quotidienne) : b) le salon
+Q59 B (École et vie quotidienne) : b) le pain
+Q60 B (École et vie quotidienne) : b) l'eau
+Q61 B (École et vie quotidienne) : a) Je prends mon petit déjeuner à 7 h 30.
+Q62 B (École et vie quotidienne) : b) Je vais au collège en bus.
+Q63 B (École et vie quotidienne) : c) la mairie
+Q64 B (École et vie quotidienne) : a) la boulangerie
+Q65 B (Grammaire) : c) \emph{es}
+Q66 B (Grammaire) : a) \emph{somos}
+Q67 B (Grammaire) : b) \emph{tiene}
+Q68 B (Grammaire) : a) \emph{tenemos}
+Q69 B (Grammaire) : d) \emph{baila}
+Q70 B (Grammaire) : a) \emph{estudiamos}
+Q71 B (Grammaire) : d) \emph{vivimos}
+Q72 B (Grammaire) : d) \emph{lee}
+Q73 B (Grammaire) : b) \emph{las}
+Q74 B (Grammaire) : a) \emph{los}
+Q75 B (Grammaire) : a) \emph{los chicos}
+Q76 B (Grammaire) : b) \emph{los profesores}
+Q77 B (Grammaire) : c) \emph{tu}
+Q78 B (Grammaire) : b) \emph{su}
+Q79 B (Grammaire) : a) \emph{Cuántos}
+Q80 B (Grammaire) : c) \emph{Quién}
+Q81 B (Le monde hispanique) : b) Buenos Aires
+Q82 B (Le monde hispanique) : b) Lima
+Q83 B (Le monde hispanique) : a) l'Uruguay
+Q84 B (Le monde hispanique) : c) la Guinée équatoriale
+Q85 B (Le monde hispanique) : d) 6 janvier
+Q86 B (Le monde hispanique) : c) Pampelune
+Q87 B (Le monde hispanique) : c) du chocolat chaud
+Q88 B (Le monde hispanique) : c) une soupe froide de légumes
+Q89 B (Le monde hispanique) : a) Miguel de Cervantes
+Q90 B (Le monde hispanique) : d) d'Andalousie
+Q91 B (Le monde hispanique) : c) le Chili et l'Argentine
+Q92 B (Le monde hispanique) : a) le Mexique
+Q93 B (Le monde hispanique) : c) \emph{los colombianos}
+Q94 B (Le monde hispanique) : a) \emph{los venezolanos}
+Q95 B (Le monde hispanique) : a) bleu ciel et blanc
+Q96 B (Le monde hispanique) : c) l'euro
+Q1 C (Saluer et se présenter) : d) \emph{Hola}
+Q2 C (Saluer et se présenter) : d) \emph{Hasta pronto}
+Q3 C (Saluer et se présenter) : a) D'où es-tu ?
+Q4 C (Saluer et se présenter) : a) Enchanté
+Q5 C (Saluer et se présenter) : b) \emph{Soy de Nueva Caledonia.}
+Q6 C (Saluer et se présenter) : c) \emph{Es el 3 de mayo.}
+Q7 C (Saluer et se présenter) : a) \emph{Me llamo María.}
+Q8 C (Saluer et se présenter) : c) \emph{Tengo doce años.}
+Q9 C (Saluer et se présenter) : a) \emph{montaña}
+Q10 C (Saluer et se présenter) : b) \emph{lluvia}
+Q11 C (Saluer et se présenter) : d) Ouvrez vos cahiers.
+Q12 C (Saluer et se présenter) : a) Écoute.
+Q13 C (Saluer et se présenter) : d) \emph{tienes}
+Q14 C (Saluer et se présenter) : c) \emph{soy}
+Q15 C (Saluer et se présenter) : b) \emph{¡Bienvenido!}
+Q16 C (Saluer et se présenter) : b) \emph{¡Buen provecho!}
+Q17 C (Nombres, dates et heure) : b) 45
+Q18 C (Nombres, dates et heure) : a) 17
+Q19 C (Nombres, dates et heure) : b) \emph{setenta}
+Q20 C (Nombres, dates et heure) : c) \emph{cien}
+Q21 C (Nombres, dates et heure) : b) \emph{treinta}
+Q22 C (Nombres, dates et heure) : a) \emph{cincuenta}
+Q23 C (Nombres, dates et heure) : c) \emph{sábado}
+Q24 C (Nombres, dates et heure) : c) \emph{domingo}
+Q25 C (Nombres, dates et heure) : a) \emph{diciembre}
+Q26 C (Nombres, dates et heure) : d) \emph{septiembre}
+Q27 C (Nombres, dates et heure) : c) 7 h 50
+Q28 C (Nombres, dates et heure) : c) 12 h 00
+Q29 C (Nombres, dates et heure) : b) \emph{Son las once y cinco.}
+Q30 C (Nombres, dates et heure) : c) \emph{Son las cinco menos veinte.}
+Q31 C (Nombres, dates et heure) : c) le 15 août
+Q32 C (Nombres, dates et heure) : d) Aujourd'hui, c'est mardi.
+Q33 C (Famille, corps et portrait) : c) les parents
+Q34 C (Famille, corps et portrait) : a) le fils
+Q35 C (Famille, corps et portrait) : d) \emph{tía}
+Q36 C (Famille, corps et portrait) : a) \emph{primos}
+Q37 C (Famille, corps et portrait) : a) la bouche
+Q38 C (Famille, corps et portrait) : d) les cheveux
+Q39 C (Famille, corps et portrait) : d) \emph{divertido}
+Q40 C (Famille, corps et portrait) : a) \emph{perezoso}
+Q41 C (Famille, corps et portrait) : c) \emph{inteligente}
+Q42 C (Famille, corps et portrait) : d) \emph{morenas}
+Q43 C (Famille, corps et portrait) : c) Tu es triste.
+Q44 C (Famille, corps et portrait) : b) Il est en colère.
+Q45 C (Famille, corps et portrait) : b) bleu
+Q46 C (Famille, corps et portrait) : a) blanc
+Q47 C (Famille, corps et portrait) : d) \emph{Tiene barba.}
+Q48 C (Famille, corps et portrait) : b) \emph{Tengo el pelo corto.}
+Q49 C (École et vie quotidienne) : c) le stylo
+Q50 C (École et vie quotidienne) : b) la gomme
+Q51 C (École et vie quotidienne) : b) l'anglais
+Q52 C (École et vie quotidienne) : a) les arts plastiques
+Q53 C (École et vie quotidienne) : c) \emph{gustan}
+Q54 C (École et vie quotidienne) : d) \emph{gusta}
+Q55 C (École et vie quotidienne) : c) nager
+Q56 C (École et vie quotidienne) : c) faire les magasins
+Q57 C (École et vie quotidienne) : d) le lit
+Q58 C (École et vie quotidienne) : b) la fenêtre
+Q59 C (École et vie quotidienne) : b) la pomme
+Q60 C (École et vie quotidienne) : c) le poisson
+Q61 C (École et vie quotidienne) : c) Je mange à la cantine.
+Q62 C (École et vie quotidienne) : c) Je fais mes devoirs.
+Q63 C (École et vie quotidienne) : a) le marché
+Q64 C (École et vie quotidienne) : d) l'église
+Q65 C (Grammaire) : b) \emph{sois}
+Q66 C (Grammaire) : c) \emph{son}
+Q67 C (Grammaire) : a) \emph{tenéis}
+Q68 C (Grammaire) : c) \emph{tienen}
+Q69 C (Grammaire) : a) \emph{trabajáis}
+Q70 C (Grammaire) : d) \emph{escuchan}
+Q71 C (Grammaire) : c) \emph{escribís}
+Q72 C (Grammaire) : b) \emph{aprenden}
+Q73 C (Grammaire) : b) \emph{la}
+Q74 C (Grammaire) : a) \emph{el}
+Q75 C (Grammaire) : a) \emph{las ciudades}
+Q76 C (Grammaire) : d) \emph{los peces}
+Q77 C (Grammaire) : a) \emph{nuestra}
+Q78 C (Grammaire) : d) \emph{vuestros}
+Q79 C (Grammaire) : c) \emph{Cuándo}
+Q80 C (Grammaire) : d) \emph{Qué}
+Q81 C (Le monde hispanique) : d) Bogota
+Q82 C (Le monde hispanique) : d) Santiago
+Q83 C (Le monde hispanique) : c) l'Équateur
+Q84 C (Le monde hispanique) : b) le Costa Rica
+Q85 C (Le monde hispanique) : b) Valence
+Q86 C (Le monde hispanique) : b) 12 grains de raisin
+Q87 C (Le monde hispanique) : a) une omelette aux pommes de terre
+Q88 C (Le monde hispanique) : d) du Pérou
+Q89 C (Le monde hispanique) : a) en Argentine et en Uruguay
+Q90 C (Le monde hispanique) : c) Barcelone
+Q91 C (Le monde hispanique) : a) la France et le Portugal
+Q92 C (Le monde hispanique) : d) la mer Méditerranée
+Q93 C (Le monde hispanique) : a) \emph{los cubanos}
+Q94 C (Le monde hispanique) : a) \emph{los argentinos}
+Q95 C (Le monde hispanique) : b) le peso
+Q96 C (Le monde hispanique) : a) Felipe VI
+Q1 D (Saluer et se présenter) : a) \emph{Muchas gracias}
+Q2 D (Saluer et se présenter) : c) \emph{Por favor}
+Q3 D (Saluer et se présenter) : b) De rien
+Q4 D (Saluer et se présenter) : c) Quand est ton anniversaire ?
+Q5 D (Saluer et se présenter) : c) \emph{Sí, un poco.}
+Q6 D (Saluer et se présenter) : c) \emph{Sí, tengo una hermana.}
+Q7 D (Saluer et se présenter) : b) \emph{Vivo en Nouméa.}
+Q8 D (Saluer et se présenter) : d) \emph{¿Eres colombiana?}
+Q9 D (Saluer et se présenter) : a) \emph{calle}
+Q10 D (Saluer et se présenter) : b) \emph{playa}
+Q11 D (Saluer et se présenter) : a) Je suis désolé.
+Q12 D (Saluer et se présenter) : b) Silence, s'il vous plaît !
+Q13 D (Saluer et se présenter) : d) \emph{vive}
+Q14 D (Saluer et se présenter) : d) \emph{somos}
+Q15 D (Saluer et se présenter) : b) \emph{¡Feliz cumpleaños!}
+Q16 D (Saluer et se présenter) : c) \emph{¡Buena suerte!}
+Q17 D (Nombres, dates et heure) : b) 60
+Q18 D (Nombres, dates et heure) : d) 91
+Q19 D (Nombres, dates et heure) : c) \emph{catorce}
+Q20 D (Nombres, dates et heure) : d) \emph{veintinueve}
+Q21 D (Nombres, dates et heure) : b) \emph{veinte}
+Q22 D (Nombres, dates et heure) : d) \emph{treinta}
+Q23 D (Nombres, dates et heure) : b) \emph{lunes}
+Q24 D (Nombres, dates et heure) : d) \emph{el fin de semana}
+Q25 D (Nombres, dates et heure) : b) \emph{la Navidad}
+Q26 D (Nombres, dates et heure) : a) \emph{la primavera}
+Q27 D (Nombres, dates et heure) : b) 7 h 20
+Q28 D (Nombres, dates et heure) : d) 8 h 35
+Q29 D (Nombres, dates et heure) : c) \emph{Es mediodía.}
+Q30 D (Nombres, dates et heure) : c) \emph{Son las ocho en punto.}
+Q31 D (Nombres, dates et heure) : c) Demain, c'est samedi.
+Q32 D (Nombres, dates et heure) : d) Mon frère a 11 ans.
+Q33 D (Famille, corps et portrait) : d) la mère
+Q34 D (Famille, corps et portrait) : c) l'oncle
+Q35 D (Famille, corps et portrait) : d) \emph{abuelos}
+Q36 D (Famille, corps et portrait) : a) \emph{primo}
+Q37 D (Famille, corps et portrait) : c) la main
+Q38 D (Famille, corps et portrait) : b) le nez
+Q39 D (Famille, corps et portrait) : d) Il a les cheveux longs.
+Q40 D (Famille, corps et portrait) : a) Elle est rousse.
+Q41 D (Famille, corps et portrait) : a) \emph{divertido}
+Q42 D (Famille, corps et portrait) : d) \emph{jóvenes}
+Q43 D (Famille, corps et portrait) : a) Je m'ennuie.
+Q44 D (Famille, corps et portrait) : c) Ils sont inquiets.
+Q45 D (Famille, corps et portrait) : d) le tee-shirt
+Q46 D (Famille, corps et portrait) : a) les chaussures
+Q47 D (Famille, corps et portrait) : b) \emph{Mi hermano es moreno.}
+Q48 D (Famille, corps et portrait) : c) \emph{Son simpáticos.}
+Q49 D (École et vie quotidienne) : c) les ciseaux
+Q50 D (École et vie quotidienne) : d) le tableau
+Q51 D (École et vie quotidienne) : a) \emph{las matemáticas}
+Q52 D (École et vie quotidienne) : d) la géographie
+Q53 D (École et vie quotidienne) : a) \emph{gusta}
+Q54 D (École et vie quotidienne) : b) \emph{gusta}
+Q55 D (École et vie quotidienne) : a) lire un livre
+Q56 D (École et vie quotidienne) : b) promener le chien
+Q57 D (École et vie quotidienne) : b) le jardin
+Q58 D (École et vie quotidienne) : b) la table
+Q59 D (École et vie quotidienne) : d) le fromage
+Q60 D (École et vie quotidienne) : a) le lait
+Q61 D (École et vie quotidienne) : d) Je me couche à 10 h.
+Q62 D (École et vie quotidienne) : b) Je rentre à la maison à 4 h.
+Q63 D (École et vie quotidienne) : c) le parc
+Q64 D (École et vie quotidienne) : c) Dans mon quartier, il y a un cinéma.
+Q65 D (Grammaire) : a) \emph{es}
+Q66 D (Grammaire) : b) \emph{son}
+Q67 D (Grammaire) : c) \emph{tiene}
+Q68 D (Grammaire) : b) \emph{tenemos}
+Q69 D (Grammaire) : b) \emph{miro}
+Q70 D (Grammaire) : b) \emph{juego}
+Q71 D (Grammaire) : c) \emph{abres}
+Q72 D (Grammaire) : b) \emph{corremos}
+Q73 D (Grammaire) : c) \emph{el}
+Q74 D (Grammaire) : a) \emph{las}
+Q75 D (Grammaire) : a) \emph{los autobuses}
+Q76 D (Grammaire) : d) \emph{las mujeres}
+Q77 D (Grammaire) : d) \emph{sus}
+Q78 D (Grammaire) : c) \emph{tus}
+Q79 D (Grammaire) : d) \emph{Cuántas}
+Q80 D (Grammaire) : c) \emph{Por qué}
+Q81 D (Le monde hispanique) : d) La Havane
+Q82 D (Le monde hispanique) : d) Caracas
+Q83 D (Le monde hispanique) : c) la Bolivie
+Q84 D (Le monde hispanique) : a) le Paraguay
+Q85 D (Le monde hispanique) : a) au Pérou
+Q86 D (Le monde hispanique) : c) Séville
+Q87 D (Le monde hispanique) : d) de l'Argentine
+Q88 D (Le monde hispanique) : c) de petites portions à partager
+Q89 D (Le monde hispanique) : c) surréaliste espagnol
+Q90 D (Le monde hispanique) : b) au Pérou
+Q91 D (Le monde hispanique) : b) l'Atlantique et le Pacifique
+Q92 D (Le monde hispanique) : b) au Chili
+Q93 D (Le monde hispanique) : a) \emph{los ecuatorianos}
+Q94 D (Le monde hispanique) : a) \emph{los mexicanos}
+Q95 D (Le monde hispanique) : a) le castillan
+Q96 D (Le monde hispanique) : b) le catalan, le basque et le galicien

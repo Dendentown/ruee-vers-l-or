@@ -70,7 +70,7 @@
 
   // mixed subjects: level key "mix:5e,h3"; question n of level number i becomes (i + 1) * 10000 + n
   const LKEYS = Object.keys(D.LEVELS);
-  const tagOf = k => (D.LEVELS[k].subject === "maths" ? "Maths " : "Histoire ") + D.LEVELS[k].label;
+  const tagOf = k => (D.LEVELS[k].subject === "maths" ? "Maths" : D.SUBJECTS[D.LEVELS[k].subject]) + " " + D.LEVELS[k].label;
   const isMix = key => String(key).startsWith("mix:");
   const mixKeys = key => String(key).slice(4).split(",").filter(k => D.LEVELS[k]);
   const gidLevel = n => D.LEVELS[LKEYS[Math.floor(n / 10000) - 1]];
