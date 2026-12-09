@@ -80,7 +80,7 @@
     const mat = `<div class="seg" id="mat" role="group">${Object.keys(D.SUBJECTS).map(sb => `<button type="button" class="sbt" data-v="${sb}" aria-pressed="${subs.includes(sb)}" style="--sc:${subCol(sb)}">${D.SUBJECTS[sb]}</button>`).join("")}</div>`;
     const boxes = Object.keys(D.SUBJECTS).filter(sb => subs.includes(sb)).map(sb => {
       const lvs = LKEYS.filter(k => D.LEVELS[k].subject === sb);
-      const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(D.LEVELS[k].label)}</div><div class="checks">${D.LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<label><input type="checkbox" data-th="${id}" ${ths[id] ? "checked" : ""}> ${esc(t.label)}</label>`; }).join("")}</div></div>`).join("");
+      const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(D.LEVELS[k].label)}</div><div class="checks">${D.LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<div class="throw"><label><input type="checkbox" data-th="${id}" ${ths[id] ? "checked" : ""}> ${esc(t.label)}</label><button type="button" class="thl" data-k="${k}" data-t="${t.id}" title="Voir les questions" aria-label="Voir les questions : ${esc(t.label)}">☰</button></div>`; }).join("")}</div></div>`).join("");
       return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${D.SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => D.LEVELS[k].label)}${th}</div>`;
     }).join("");
     return `<label class="f">Matières ${mat}</label>${boxes}`;
@@ -164,6 +164,47 @@
       <div class="rule item"><span class="big"></span><span><strong>Objets</strong><br>${icon("lampe")} Lampe : donne une astuce pour la question.<br>${icon("pioche")} Pioche : augmente la récompense pour une question.<br>${icon("tamis")} Tamis : retire deux mauvaises réponses.</span></div>
     </div>`;
   }
+
+  /* ---------- list of a theme's questions, series by series ---------- */
+  function themeViewer(L, th, load) {
+    const T = L.themes.find(t => t.id === th) || { label: th };
+    const S = ["A", "B", "C", "D"], half = L.half;
+    const by = S.map((_, s) => L.qs.filter(q => q[1] === th && Math.floor((q[0] - 1) / half) === s));
+    const ov = document.createElement("div");
+    ov.className = "tv"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true");
+    const h = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    ov.innerHTML = `<div class="tvp"><div class="tvh"><div><div class="tvs">${h((D.SUBJECTS[L.subject] || "") + " · " + L.label)}</div><h2>${h(T.label)}</h2></div>
+      <button type="button" class="tvx" aria-label="Fermer">×</button></div>
+      <div class="tvbar"><div class="seg tvser">${S.map((x, s) => `<button type="button" data-s="${s}" aria-pressed="${s === 0}">Série ${x} <small>${by[s].length}</small></button>`).join("")}</div>
+      <label class="tvrep"><input type="checkbox"> Réponses</label></div>
+      <div class="tvg"></div></div>`;
+    document.body.appendChild(ov);
+    const grid = ov.querySelector(".tvg");
+    let tok = 0;
+    const show = s => {
+      ov.querySelectorAll(".tvser button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.s === s));
+      const my = ++tok;
+      grid.innerHTML = by[s].length ? by[s].map(q => `<figure><img alt="Question ${q[0] - s * half} ${S[s]}" width="1197" height="1048" data-n="${q[0]}"><figcaption>Réponse : <b>${q[2].toUpperCase()}</b></figcaption></figure>`).join("") : "<p>Aucune question dans cette série.</p>";
+      grid.scrollTop = 0;
+      // load the images in order, pack by pack
+      let p = Promise.resolve();
+      grid.querySelectorAll("img").forEach(im => {
+        const n = +im.dataset.n, key = L.img + "_" + Math.floor((n - 1) / 10);
+        p = p.then(() => my === tok && load(key).then(() => { im.src = window.IMGPACK[key][n]; }).catch(() => {}));
+      });
+    };
+    const close = () => { tok++; ov.remove(); document.removeEventListener("keydown", kd); };
+    const kd = e => { if (e.key === "Escape") close(); };
+    document.addEventListener("keydown", kd);
+    ov.onclick = e => { if (e.target === ov) close(); };
+    ov.querySelector(".tvx").onclick = close;
+    ov.querySelectorAll(".tvser button").forEach(b => { b.onclick = () => show(+b.dataset.s); });
+    ov.querySelector(".tvrep input").onchange = e => ov.classList.toggle("rep", e.target.checked);
+    show(0);
+    ov.querySelector(".tvx").focus();
+  }
+
+  document.addEventListener("click", e => { const b = e.target.closest && e.target.closest(".thl"); if (!b || b.closest(".ro")) return; e.preventDefault(); themeViewer(D.LEVELS[b.dataset.k], b.dataset.t, loadPack); });
 
   /* ---------- question images (packs of 10, loaded on demand) ---------- */
   const packWait = {};

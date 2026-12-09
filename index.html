@@ -258,6 +258,24 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 .primary:disabled { opacity: .6; cursor: wait; transform: none; box-shadow: 0 4px 0 #6b420a; }
 [hidden] { display: none !important; }
+.throw { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.thl { flex: none; border: 1px solid currentColor; background: transparent; color: inherit; opacity: .65; border-radius: 6px; width: 26px; height: 24px; padding: 0; cursor: pointer; font-size: 14px; line-height: 1; }
+.thl:hover, .thl:focus-visible { opacity: 1; }
+.ro .thl { display: none; }
+.tv { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.tvp { background: #1d1a14; color: #f4ecd8; border-radius: 14px; width: min(1200px, 100%); max-height: 100%; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.tvh { display: flex; justify-content: space-between; align-items: flex-start; padding: 14px 18px 6px; gap: 12px; }
+.tvh h2 { margin: 2px 0 0; font-size: 20px; }
+.tvs { font-size: 13px; opacity: .7; }
+.tvx { background: transparent; border: 0; color: inherit; font-size: 30px; line-height: 1; cursor: pointer; padding: 0 4px; }
+.tvbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 18px 12px; border-bottom: 1px solid rgba(255,255,255,.12); }
+.tvbar small { opacity: .7; margin-left: 4px; }
+.tvrep { display: flex; gap: 6px; align-items: center; font-size: 15px; cursor: pointer; }
+.tvg { overflow: auto; padding: 14px 18px 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.tvg figure { margin: 0; }
+.tvg img { width: 100%; height: auto; border-radius: 8px; background: #fff; display: block; aspect-ratio: 1197 / 1048; }
+.tvg figcaption { font-size: 14px; margin-top: 4px; visibility: hidden; }
+.tv.rep .tvg figcaption { visibility: visible; }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -370,10 +388,10 @@ body.hasfbar { padding-bottom: 170px; }
 @media (max-width: 600px) { .mebar .sc { font-size: 20px; } .mebar .nm { font-size: 15px; } .codebig { letter-spacing: 4px; } }
 </style>
 <div class="wrap" id="app"></div>
-<script src="lib/firebase-app-compat.js?v=20261210002622"></script>
-<script src="lib/firebase-database-compat.js?v=20261210002622"></script>
-<script src="lib/qrcode.js?v=20261210002622"></script>
-<script src="data.js?v=20261210002622"></script>
-<script src="app.js?v=20261210002622"></script>
+<script src="lib/firebase-app-compat.js?v=20261210063850"></script>
+<script src="lib/firebase-database-compat.js?v=20261210063850"></script>
+<script src="lib/qrcode.js?v=20261210063850"></script>
+<script src="data.js?v=20261210063850"></script>
+<script src="app.js?v=20261210063850"></script>
 </body>
 </html>

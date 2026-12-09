@@ -81,6 +81,24 @@
 .backbtn:focus-visible { outline: 3px solid #fff4c4; outline-offset: 2px; }
 .backbtn.armed { background: linear-gradient(#ff9f7a, var(--bad)); color: #2a0b05; }
 @media (max-width: 600px) { .backbtn { padding: 6px 10px 6px 8px; font-size: 14px; border-radius: 10px; } .backbtn svg { width: 18px; height: 18px; } .ttl { gap: 8px; } }
+.throw { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.thl { flex: none; border: 1px solid currentColor; background: transparent; color: inherit; opacity: .65; border-radius: 6px; width: 26px; height: 24px; padding: 0; cursor: pointer; font-size: 14px; line-height: 1; }
+.thl:hover, .thl:focus-visible { opacity: 1; }
+.ro .thl { display: none; }
+.tv { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.tvp { background: #1d1a14; color: #f4ecd8; border-radius: 14px; width: min(1200px, 100%); max-height: 100%; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.tvh { display: flex; justify-content: space-between; align-items: flex-start; padding: 14px 18px 6px; gap: 12px; }
+.tvh h2 { margin: 2px 0 0; font-size: 20px; }
+.tvs { font-size: 13px; opacity: .7; }
+.tvx { background: transparent; border: 0; color: inherit; font-size: 30px; line-height: 1; cursor: pointer; padding: 0 4px; }
+.tvbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 18px 12px; border-bottom: 1px solid rgba(255,255,255,.12); }
+.tvbar small { opacity: .7; margin-left: 4px; }
+.tvrep { display: flex; gap: 6px; align-items: center; font-size: 15px; cursor: pointer; }
+.tvg { overflow: auto; padding: 14px 18px 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.tvg figure { margin: 0; }
+.tvg img { width: 100%; height: auto; border-radius: 8px; background: #fff; display: block; aspect-ratio: 1197 / 1048; }
+.tvg figcaption { font-size: 14px; margin-top: 4px; visibility: hidden; }
+.tv.rep .tvg figcaption { visibility: visible; }
 </style>
 </head>
 <body>
@@ -464,7 +482,7 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
     const mat = `<div class="seg" id="mat">${Object.keys(SUBJECTS).map(sb => `<button type="button" class="sbt" data-v="${sb}" aria-pressed="${subs.includes(sb)}" style="--sc:${subCol(sb)}">${SUBJECTS[sb]}</button>`).join("")}</div>`;
     const boxes = Object.keys(SUBJECTS).filter(sb => subs.includes(sb)).map(sb => {
       const lvs = LKEYS.filter(k => LEVELS[k].subject === sb);
-      const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(LEVELS[k].label)}</div><div class="checks">${LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<label><input type="checkbox" id="th-${id}" ${S.themes[id] ? "checked" : ""}> ${esc(t.label)}</label>`; }).join("")}</div></div>`).join("");
+      const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(LEVELS[k].label)}</div><div class="checks">${LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<div class="throw"><label><input type="checkbox" id="th-${id}" ${S.themes[id] ? "checked" : ""}> ${esc(t.label)}</label><button type="button" class="thl" data-k="${k}" data-t="${t.id}" title="Voir les questions" aria-label="Voir les questions : ${esc(t.label)}">☰</button></div>`; }).join("")}</div></div>`).join("");
       return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => LEVELS[k].label)}${th}</div>`;
     }).join("");
     return `<label class="f">Matières ${mat}</label>${boxes}`;
@@ -1436,6 +1454,46 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
     });
     return packWait[key];
   }
+  /* ---------- list of a theme's questions, series by series ---------- */
+  function themeViewer(L, th, load) {
+    const T = L.themes.find(t => t.id === th) || { label: th };
+    const S = ["A", "B", "C", "D"], half = L.half;
+    const by = S.map((_, s) => L.qs.filter(q => q[1] === th && Math.floor((q[0] - 1) / half) === s));
+    const ov = document.createElement("div");
+    ov.className = "tv"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true");
+    const h = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    ov.innerHTML = `<div class="tvp"><div class="tvh"><div><div class="tvs">${h((SUBJECTS[L.subject] || "") + " · " + L.label)}</div><h2>${h(T.label)}</h2></div>
+      <button type="button" class="tvx" aria-label="Fermer">×</button></div>
+      <div class="tvbar"><div class="seg tvser">${S.map((x, s) => `<button type="button" data-s="${s}" aria-pressed="${s === 0}">Série ${x} <small>${by[s].length}</small></button>`).join("")}</div>
+      <label class="tvrep"><input type="checkbox"> Réponses</label></div>
+      <div class="tvg"></div></div>`;
+    document.body.appendChild(ov);
+    const grid = ov.querySelector(".tvg");
+    let tok = 0;
+    const show = s => {
+      ov.querySelectorAll(".tvser button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.s === s));
+      const my = ++tok;
+      grid.innerHTML = by[s].length ? by[s].map(q => `<figure><img alt="Question ${q[0] - s * half} ${S[s]}" width="1197" height="1048" data-n="${q[0]}"><figcaption>Réponse : <b>${q[2].toUpperCase()}</b></figcaption></figure>`).join("") : "<p>Aucune question dans cette série.</p>";
+      grid.scrollTop = 0;
+      // load the images in order, pack by pack
+      let p = Promise.resolve();
+      grid.querySelectorAll("img").forEach(im => {
+        const n = +im.dataset.n, key = L.img + "_" + Math.floor((n - 1) / 10);
+        p = p.then(() => my === tok && load(key).then(() => { im.src = window.IMGPACK[key][n]; }).catch(() => {}));
+      });
+    };
+    const close = () => { tok++; ov.remove(); document.removeEventListener("keydown", kd); };
+    const kd = e => { if (e.key === "Escape") close(); };
+    document.addEventListener("keydown", kd);
+    ov.onclick = e => { if (e.target === ov) close(); };
+    ov.querySelector(".tvx").onclick = close;
+    ov.querySelectorAll(".tvser button").forEach(b => { b.onclick = () => show(+b.dataset.s); });
+    ov.querySelector(".tvrep input").onchange = e => ov.classList.toggle("rep", e.target.checked);
+    show(0);
+    ov.querySelector(".tvx").focus();
+  }
+
+  document.addEventListener("click", e => { const b = e.target.closest && e.target.closest(".thl"); if (!b) return; e.preventDefault(); themeViewer(LEVELS[b.dataset.k], b.dataset.t, loadPack); });
   const packOf = q => { const [pre, n] = imgRef(q); return pre + "_" + Math.floor((n - 1) / 10); };
   function fillImgs() {
     document.querySelectorAll("img[data-q]:not([src])").forEach(im => {
