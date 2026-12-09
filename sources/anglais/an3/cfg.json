@@ -1,0 +1,64 @@
+{
+ "key": "an3",
+ "var": "AN3",
+ "subject": "ang",
+ "label": "3ème",
+ "sub": "Anglais 3ème",
+ "img": "an3",
+ "themes": [
+  [
+   "a1",
+   "À la rencontre de l'autre",
+   "À la rencontre de l'autre",
+   "C0392B"
+  ],
+  [
+   "a2",
+   "Travailler hier, aujourd'hui, demain",
+   "Travailler hier, aujourd'hui, demain",
+   "D35400"
+  ],
+  [
+   "a3",
+   "Voyages et migrations",
+   "Voyages et migrations",
+   "B9770E"
+  ],
+  [
+   "a4",
+   "Langages et médias",
+   "Langages et médias",
+   "8E44AD"
+  ],
+  [
+   "a5",
+   "Formes de l'engagement",
+   "Formes de l'engagement",
+   "1F6FA8"
+  ],
+  [
+   "a6",
+   "Les États-Unis",
+   "Les États-Unis",
+   "117A65"
+  ],
+  [
+   "gra",
+   "Grammaire",
+   "Grammaire",
+   "34495E"
+  ],
+  [
+   "pho",
+   "Phonologie et prosodie",
+   "Phonologie et prosodie",
+   "6A4C93"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/an3/build"
+ ],
+ "remove": [],
+ "before": null
+}
