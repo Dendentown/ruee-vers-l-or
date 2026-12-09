@@ -1,0 +1,400 @@
+Q97 (Nombres, calcul et résolution de problèmes) : a) $10$
+Q98 (Nombres, calcul et résolution de problèmes) : b) $1\,000$
+Q99 (Nombres, calcul et résolution de problèmes) : d) $\dfrac{30}{100}$
+Q100 (Nombres, calcul et résolution de problèmes) : d) $1 + \dfrac{1}{2}$
+Q101 (Nombres, calcul et résolution de problèmes) : d) $18{,}02$
+Q102 (Nombres, calcul et résolution de problèmes) : c) $13{,}25$
+Q103 (Nombres, calcul et résolution de problèmes) : d) $18{,}05 < 18{,}45 < 18{,}57 < 18{,}7$
+Q104 (Nombres, calcul et résolution de problèmes) : d) $2{,}18 < 2{,}19 < 2{,}5 < 2{,}69$
+Q105 (Nombres, calcul et résolution de problèmes) : c) $0{,}0271$
+Q106 (Nombres, calcul et résolution de problèmes) : d) $53{,}35$
+Q107 (Nombres, calcul et résolution de problèmes) : a) $80$
+Q108 (Nombres, calcul et résolution de problèmes) : b) $360$
+Q109 (Nombres, calcul et résolution de problèmes) : c) $3{,}7\text{ €}$
+Q110 (Nombres, calcul et résolution de problèmes) : c) $13{,}26\text{ €}$
+Q111 (Nombres, calcul et résolution de problèmes) : d) $3$
+Q112 (Nombres, calcul et résolution de problèmes) : c) $8$
+Q113 (Nombres, calcul et résolution de problèmes) : b) $\dfrac{1}{4}$
+Q114 (Nombres, calcul et résolution de problèmes) : d) $\dfrac{1}{4}$
+Q115 (Nombres, calcul et résolution de problèmes) : d) $\dfrac{3}{8}$
+Q116 (Nombres, calcul et résolution de problèmes) : b) $\dfrac{4}{10}$
+Q117 (Nombres, calcul et résolution de problèmes) : a) un nombre entier
+Q118 (Nombres, calcul et résolution de problèmes) : d) un nombre décimal non entier
+Q119 (Nombres, calcul et résolution de problèmes) : b) $\dfrac{8}{6}$
+Q120 (Nombres, calcul et résolution de problèmes) : b) $\dfrac{16}{9}$
+Q121 (Nombres, calcul et résolution de problèmes) : d) $3 \text{ et } 4$
+Q122 (Nombres, calcul et résolution de problèmes) : b) $2 \text{ et } 3$
+Q123 (Nombres, calcul et résolution de problèmes) : b) $\dfrac{48}{8}$
+Q124 (Nombres, calcul et résolution de problèmes) : a) $\dfrac{35}{7}$
+Q125 (Nombres, calcul et résolution de problèmes) : b) $12$
+Q126 (Nombres, calcul et résolution de problèmes) : c) $40$
+Q127 (Nombres, calcul et résolution de problèmes) : a) $28\,\%$
+Q128 (Nombres, calcul et résolution de problèmes) : d) $75\,\%$
+Q129 (Nombres, calcul et résolution de problèmes) : a) $45$
+Q130 (Nombres, calcul et résolution de problèmes) : b) $20$
+Q131 (Nombres, calcul et résolution de problèmes) : d) $21$
+Q132 (Nombres, calcul et résolution de problèmes) : d) $10$
+Q133 (Grandeurs et mesures) : d) $1\,000$
+Q134 (Grandeurs et mesures) : b) $\dfrac{1}{1\,000}$
+Q135 (Grandeurs et mesures) : d) $60\text{ cm}$
+Q136 (Grandeurs et mesures) : a) $110\text{ cm}$
+Q137 (Grandeurs et mesures) : b) d'un carré de 1 cm de côté
+Q138 (Grandeurs et mesures) : b) $100\text{ dm}^2$
+Q139 (Grandeurs et mesures) : c) $7\text{ cm}$
+Q140 (Grandeurs et mesures) : d) $14\text{ cm}$
+Q141 (Grandeurs et mesures) : d) ne change pas
+Q142 (Grandeurs et mesures) : c) la même aire
+Q143 (Grandeurs et mesures) : d) d'un cube de 1 cm d'arête
+Q144 (Grandeurs et mesures) : a) $12\text{ cm}^3$
+Q145 (Grandeurs et mesures) : b) $11\text{ h } 20$
+Q146 (Grandeurs et mesures) : a) $10\text{ h } 30$
+Q147 (Grandeurs et mesures) : b) $24$
+Q148 (Grandeurs et mesures) : d) $60$
+Q149 (Grandeurs et mesures) : a) $2\text{ h } 37\text{ min}$
+Q150 (Grandeurs et mesures) : d) $4\text{ h } 18\text{ min}$
+Q151 (Espace et géométrie) : d) $M \in [AB]$ et $MA = MB$
+Q152 (Espace et géométrie) : c) $4{,}5$ cm
+Q153 (Espace et géométrie) : b) situés à 3 cm de O exactement
+Q154 (Espace et géométrie) : d) situés à 3 cm ou moins de O
+Q155 (Espace et géométrie) : d) la droite perpendiculaire à [AB] en son milieu
+Q156 (Espace et géométrie) : d) sur la médiatrice de [AB]
+Q157 (Espace et géométrie) : c) la même mesure
+Q158 (Espace et géométrie) : b) $180^{\circ}$
+Q159 (Espace et géométrie) : c) sur le sommet de l'angle
+Q160 (Espace et géométrie) : b) sur un des côtés de l'angle
+Q161 (Espace et géométrie) : c) $30^{\circ}$
+Q162 (Espace et géométrie) : c) $75^{\circ}$
+Q163 (Espace et géométrie) : a) la règle et le compas
+Q164 (Espace et géométrie) : c) non
+Q165 (Espace et géométrie) : a) $7^{\circ}$
+Q166 (Espace et géométrie) : b) $57^{\circ}$
+Q167 (Espace et géométrie) : a) $60^{\circ}$
+Q168 (Espace et géométrie) : d) les angles à la base
+Q169 (Espace et géométrie) : c) la médiatrice de [MM']
+Q170 (Espace et géométrie) : b) $4$ cm
+Q171 (Espace et géométrie) : a) d'une boule
+Q172 (Espace et géométrie) : b) d'un cylindre
+Q173 (Espace et géométrie) : c) $8$ cubes
+Q174 (Espace et géométrie) : c) $15$ cubes
+Q175 (Données et probabilités) : b) $28$
+Q176 (Données et probabilités) : c) $29$
+Q177 (Données et probabilités) : d) poser une question précise à chaque élève
+Q178 (Données et probabilités) : a) un tableau
+Q179 (Données et probabilités) : a) comprise entre 0 et 1
+Q180 (Données et probabilités) : c) $1{,}2$
+Q181 (Données et probabilités) : d) $500$ fois
+Q182 (Données et probabilités) : b) $100$ fois
+Q183 (La proportionnalité) : a) $23$
+Q184 (La proportionnalité) : c) $9$
+Q185 (La proportionnalité) : b) $48$ billes
+Q186 (La proportionnalité) : b) $60$ €
+Q187 (La proportionnalité) : a) multipliée par 3
+Q188 (La proportionnalité) : b) au nombre de litres
+Q189 (Initiation à la pensée informatique) : b) « avance d'une case »
+Q190 (Initiation à la pensée informatique) : a) une suite d'instructions exécutées dans l'ordre
+Q191 (Initiation à la pensée informatique) : d) $(-4\,;\,-3)$
+Q192 (Initiation à la pensée informatique) : b) $(-2\,;\,1)$
+Q193 (Initiation à la pensée informatique) : d) $(6\,;\,2)$
+Q194 (Initiation à la pensée informatique) : a) $(2\,;\,6)$
+Q195 (Initiation à la pensée informatique) : c) « avance de 50, tourne de 90° »
+Q196 (Initiation à la pensée informatique) : b) « avance de 100, tourne de 90°, avance de 50, tourne de 90° »
+Q97 B (Nombres, calcul et résolution de problèmes) : a) $0{,}01$
+Q98 B (Nombres, calcul et résolution de problèmes) : d) $0{,}001$
+Q99 B (Nombres, calcul et résolution de problèmes) : a) $3 + \dfrac{1}{2}$
+Q100 B (Nombres, calcul et résolution de problèmes) : b) $25\,\%$
+Q101 B (Nombres, calcul et résolution de problèmes) : d) $9$
+Q102 B (Nombres, calcul et résolution de problèmes) : d) $20{,}5$
+Q103 B (Nombres, calcul et résolution de problèmes) : b) $13{,}08 < 13{,}23 < 13{,}5 < 13{,}63$
+Q104 B (Nombres, calcul et résolution de problèmes) : c) $15{,}1 < 15{,}19 < 15{,}8 < 15{,}89$
+Q105 B (Nombres, calcul et résolution de problèmes) : a) $0{,}0948$
+Q106 B (Nombres, calcul et résolution de problèmes) : c) $0{,}789$
+Q107 B (Nombres, calcul et résolution de problèmes) : d) $800$
+Q108 B (Nombres, calcul et résolution de problèmes) : a) $360$
+Q109 B (Nombres, calcul et résolution de problèmes) : c) $6{,}1\text{ €}$
+Q110 B (Nombres, calcul et résolution de problèmes) : c) $12{,}92\text{ €}$
+Q111 B (Nombres, calcul et résolution de problèmes) : d) $2$
+Q112 B (Nombres, calcul et résolution de problèmes) : d) $1$
+Q113 B (Nombres, calcul et résolution de problèmes) : a) $\dfrac{1}{4}$
+Q114 B (Nombres, calcul et résolution de problèmes) : a) $1{,}5$
+Q115 B (Nombres, calcul et résolution de problèmes) : d) $\dfrac{3}{2}$
+Q116 B (Nombres, calcul et résolution de problèmes) : d) $\dfrac{4}{2}$
+Q117 B (Nombres, calcul et résolution de problèmes) : a) un nombre non décimal
+Q118 B (Nombres, calcul et résolution de problèmes) : d) $0{,}333\ldots$ sans fin
+Q119 B (Nombres, calcul et résolution de problèmes) : b) $\dfrac{11}{6}$
+Q120 B (Nombres, calcul et résolution de problèmes) : d) $\dfrac{3}{3}$
+Q121 B (Nombres, calcul et résolution de problèmes) : a) $3 \text{ et } 4$
+Q122 B (Nombres, calcul et résolution de problèmes) : a) $4 \text{ et } 5$
+Q123 B (Nombres, calcul et résolution de problèmes) : a) $\dfrac{8}{7}$
+Q124 B (Nombres, calcul et résolution de problèmes) : b) $\dfrac{15}{2}$
+Q125 B (Nombres, calcul et résolution de problèmes) : d) $16$
+Q126 B (Nombres, calcul et résolution de problèmes) : a) $36$
+Q127 B (Nombres, calcul et résolution de problèmes) : d) $16\,\%$
+Q128 B (Nombres, calcul et résolution de problèmes) : c) $40\,\%$
+Q129 B (Nombres, calcul et résolution de problèmes) : d) $28$
+Q130 B (Nombres, calcul et résolution de problèmes) : c) $24$
+Q131 B (Nombres, calcul et résolution de problèmes) : b) $13$
+Q132 B (Nombres, calcul et résolution de problèmes) : a) $29$
+Q133 B (Grandeurs et mesures) : d) $\dfrac{1}{100}$
+Q134 B (Grandeurs et mesures) : b) $10$
+Q135 B (Grandeurs et mesures) : a) $188\text{ cm}$
+Q136 B (Grandeurs et mesures) : c) $44\text{ cm}$
+Q137 B (Grandeurs et mesures) : d) $100\text{ cm}^2$
+Q138 B (Grandeurs et mesures) : a) $\dfrac{1}{100}\text{ dm}^2$
+Q139 B (Grandeurs et mesures) : a) $144\text{ cm}^2$
+Q140 B (Grandeurs et mesures) : c) $13\text{ cm}$
+Q141 B (Grandeurs et mesures) : c) non
+Q142 B (Grandeurs et mesures) : b) la même aire mais des périmètres différents
+Q143 B (Grandeurs et mesures) : a) $30$
+Q144 B (Grandeurs et mesures) : c) un cube de 3 cm d'arête
+Q145 B (Grandeurs et mesures) : d) $3\text{ h } 40$
+Q146 B (Grandeurs et mesures) : c) $1\text{ h } 50$
+Q147 B (Grandeurs et mesures) : b) $3\,600$
+Q148 B (Grandeurs et mesures) : c) $365$
+Q149 B (Grandeurs et mesures) : d) $4\text{ h } 42\text{ min}$
+Q150 B (Grandeurs et mesures) : b) $4\text{ h } 46\text{ min}$
+Q151 B (Espace et géométrie) : b) $6{,}4$ cm
+Q152 B (Espace et géométrie) : b) la longueur du segment qui les joint
+Q153 B (Espace et géométrie) : a) un segment qui joint deux points du cercle
+Q154 B (Espace et géométrie) : b) une corde qui passe par le centre
+Q155 B (Espace et géométrie) : c) $7$ cm
+Q156 B (Espace et géométrie) : a) sur la médiatrice de [AB]
+Q157 B (Espace et géométrie) : c) le même sommet et un côté commun
+Q158 B (Espace et géométrie) : a) supplémentaires
+Q159 B (Espace et géométrie) : b) moins de $90^{\circ}$
+Q160 B (Espace et géométrie) : a) $140^{\circ}$
+Q161 B (Espace et géométrie) : d) $84^{\circ}$
+Q162 B (Espace et géométrie) : a) $45^{\circ}$
+Q163 B (Espace et géométrie) : d) équilatéral
+Q164 B (Espace et géométrie) : d) la règle et le rapporteur
+Q165 B (Espace et géométrie) : b) $32^{\circ}$
+Q166 B (Espace et géométrie) : a) $81^{\circ}$
+Q167 B (Espace et géométrie) : a) $45^{\circ}$
+Q168 B (Espace et géométrie) : b) non
+Q169 B (Espace et géométrie) : c) $35^{\circ}$
+Q170 B (Espace et géométrie) : b) lui-même
+Q171 B (Espace et géométrie) : a) d'un cône
+Q172 B (Espace et géométrie) : c) d'un cube
+Q173 B (Espace et géométrie) : b) un seul carré
+Q174 B (Espace et géométrie) : b) $10$ cubes
+Q175 B (Données et probabilités) : a) $4$
+Q176 B (Données et probabilités) : c) $11$
+Q177 B (Données et probabilités) : d) filtrer les données
+Q178 B (Données et probabilités) : c) compter les lignes du tableau qui ont « janvier »
+Q179 B (Données et probabilités) : c) $\dfrac{1}{2}$
+Q180 B (Données et probabilités) : c) $\dfrac{3}{4}$
+Q181 B (Données et probabilités) : a) possible, le hasard varie sur peu de lancers
+Q182 B (Données et probabilités) : d) se rapproche de sa probabilité
+Q183 B (La proportionnalité) : c) $9$
+Q184 B (La proportionnalité) : a) $7$
+Q185 B (La proportionnalité) : c) $45$
+Q186 B (La proportionnalité) : a) $8$
+Q187 B (La proportionnalité) : a) non
+Q188 B (La proportionnalité) : c) proportionnellement
+Q189 B (Initiation à la pensée informatique) : d) $(3\,;\,2)$
+Q190 B (Initiation à la pensée informatique) : d) l'est
+Q191 B (Initiation à la pensée informatique) : a) $(-4\,;\,0)$
+Q192 B (Initiation à la pensée informatique) : a) $(-3\,;\,-4)$
+Q193 B (Initiation à la pensée informatique) : b) $(3\,;\,3)$
+Q194 B (Initiation à la pensée informatique) : c) $(4\,;\,8)$
+Q195 B (Initiation à la pensée informatique) : a) une suite de déplacements qui contourne le mur
+Q196 B (Initiation à la pensée informatique) : c) $180^{\circ}$
+Q97 C (Nombres, calcul et résolution de problèmes) : a) $0{,}37$
+Q98 C (Nombres, calcul et résolution de problèmes) : b) $4{,}53$
+Q99 C (Nombres, calcul et résolution de problèmes) : d) $\dfrac{3}{4}$
+Q100 C (Nombres, calcul et résolution de problèmes) : a) $\dfrac{1}{3}$
+Q101 C (Nombres, calcul et résolution de problèmes) : d) $7{,}1$
+Q102 C (Nombres, calcul et résolution de problèmes) : c) $20{,}5$
+Q103 C (Nombres, calcul et résolution de problèmes) : b) $11{,}1 < 11{,}63 < 11{,}66 < 11{,}9$
+Q104 C (Nombres, calcul et résolution de problèmes) : b) $11 < 11{,}55 < 11{,}6 < 11{,}76$
+Q105 C (Nombres, calcul et résolution de problèmes) : b) $7{,}487$
+Q106 C (Nombres, calcul et résolution de problèmes) : a) $7{,}66$
+Q107 C (Nombres, calcul et résolution de problèmes) : b) $350$
+Q108 C (Nombres, calcul et résolution de problèmes) : c) $800$
+Q109 C (Nombres, calcul et résolution de problèmes) : b) $9{,}02\text{ €}$
+Q110 C (Nombres, calcul et résolution de problèmes) : a) $2{,}1\text{ €}$
+Q111 C (Nombres, calcul et résolution de problèmes) : c) $5$
+Q112 C (Nombres, calcul et résolution de problèmes) : c) $4$
+Q113 C (Nombres, calcul et résolution de problèmes) : a) $2{,}5$
+Q114 C (Nombres, calcul et résolution de problèmes) : d) $2$
+Q115 C (Nombres, calcul et résolution de problèmes) : c) $\dfrac{12}{5}$
+Q116 C (Nombres, calcul et résolution de problèmes) : c) $\dfrac{10}{4}$
+Q117 C (Nombres, calcul et résolution de problèmes) : b) $4$
+Q118 C (Nombres, calcul et résolution de problèmes) : c) un nombre décimal
+Q119 C (Nombres, calcul et résolution de problèmes) : c) $\dfrac{13}{9}$
+Q120 C (Nombres, calcul et résolution de problèmes) : d) $\dfrac{5}{4}$
+Q121 C (Nombres, calcul et résolution de problèmes) : c) $2 \text{ et } 3$
+Q122 C (Nombres, calcul et résolution de problèmes) : a) $4 \text{ et } 5$
+Q123 C (Nombres, calcul et résolution de problèmes) : d) $\dfrac{20}{6}$
+Q124 C (Nombres, calcul et résolution de problèmes) : a) $\dfrac{15}{2}$
+Q125 C (Nombres, calcul et résolution de problèmes) : a) $12$
+Q126 C (Nombres, calcul et résolution de problèmes) : d) $10$
+Q127 C (Nombres, calcul et résolution de problèmes) : d) $15\,\%$
+Q128 C (Nombres, calcul et résolution de problèmes) : a) $63\,\%$
+Q129 C (Nombres, calcul et résolution de problèmes) : c) $38$
+Q130 C (Nombres, calcul et résolution de problèmes) : d) $26$
+Q131 C (Nombres, calcul et résolution de problèmes) : c) $31$
+Q132 C (Nombres, calcul et résolution de problèmes) : b) $28$
+Q133 C (Grandeurs et mesures) : b) $1\,000$
+Q134 C (Grandeurs et mesures) : a) $100$
+Q135 C (Grandeurs et mesures) : d) $24\text{ cm}$
+Q136 C (Grandeurs et mesures) : b) $12\text{ cm}$
+Q137 C (Grandeurs et mesures) : c) $500\text{ dm}^2$
+Q138 C (Grandeurs et mesures) : b) $3\text{ dm}^2$
+Q139 C (Grandeurs et mesures) : b) $9\text{ cm}$
+Q140 C (Grandeurs et mesures) : a) $10\text{ cm}$
+Q141 C (Grandeurs et mesures) : c) égale à la moitié de celle du rectangle
+Q142 C (Grandeurs et mesures) : d) un carré de 5 cm de côté
+Q143 C (Grandeurs et mesures) : c) $8$
+Q144 C (Grandeurs et mesures) : c) $\text{cm}^3$
+Q145 C (Grandeurs et mesures) : d) $8\text{ h } 10$
+Q146 C (Grandeurs et mesures) : b) $1\text{ h } 15$
+Q147 C (Grandeurs et mesures) : b) $100$
+Q148 C (Grandeurs et mesures) : c) $1\,000$
+Q149 C (Grandeurs et mesures) : c) $3\text{ h } 50\text{ min}$
+Q150 C (Grandeurs et mesures) : c) $6\text{ min } 16\text{ s}$
+Q151 C (Espace et géométrie) : a) non, il faut aussi qu'il soit sur [AB]
+Q152 C (Espace et géométrie) : d) le segment d'extrémités A et B
+Q153 C (Espace et géométrie) : b) à l'extérieur
+Q154 C (Espace et géométrie) : c) oui
+Q155 C (Espace et géométrie) : a) se coupent en un même point
+Q156 C (Espace et géométrie) : c) du cercle circonscrit (qui passe par les 3 sommets)
+Q157 C (Espace et géométrie) : a) $135^{\circ}$
+Q158 C (Espace et géométrie) : d) $115^{\circ}$
+Q159 C (Espace et géométrie) : c) un côté, puis on place le rapporteur sur son origine
+Q160 C (Espace et géométrie) : b) le degré
+Q161 C (Espace et géométrie) : b) le sommet de l'angle
+Q162 C (Espace et géométrie) : a) perpendiculaire aux côtés
+Q163 C (Espace et géométrie) : a) l'équerre
+Q164 C (Espace et géométrie) : d) $80^{\circ}$
+Q165 C (Espace et géométrie) : a) $38^{\circ}$
+Q166 C (Espace et géométrie) : d) $19^{\circ}$
+Q167 C (Espace et géométrie) : c) équilatéral
+Q168 C (Espace et géométrie) : d) obtusangle
+Q169 C (Espace et géométrie) : d) une droite
+Q170 C (Espace et géométrie) : d) alignés
+Q171 C (Espace et géométrie) : c) $5$
+Q172 C (Espace et géométrie) : b) triangles
+Q173 C (Espace et géométrie) : b) $27$ cubes
+Q174 C (Espace et géométrie) : b) $7$
+Q175 C (Données et probabilités) : a) $7$
+Q176 C (Données et probabilités) : d) $9$
+Q177 C (Données et probabilités) : a) la date et la température dans un tableau
+Q178 C (Données et probabilités) : c) deux critères (par exemple classe et sport)
+Q179 C (Données et probabilités) : a) $0$
+Q180 C (Données et probabilités) : d) $\dfrac{1}{4}$
+Q181 C (Données et probabilités) : a) $\dfrac{1}{4}$
+Q182 C (Données et probabilités) : a) le dé est peut-être truqué
+Q183 C (La proportionnalité) : b) $25$
+Q184 C (La proportionnalité) : a) $20$
+Q185 C (La proportionnalité) : a) $17$
+Q186 C (La proportionnalité) : c) $24$ kg
+Q187 C (La proportionnalité) : b) $3 \times m$ €
+Q188 C (La proportionnalité) : c) oui, 2 roues par vélo
+Q189 C (Initiation à la pensée informatique) : c) le sud
+Q190 C (Initiation à la pensée informatique) : c) peut changer
+Q191 C (Initiation à la pensée informatique) : b) $(4\,;\,1)$
+Q192 C (Initiation à la pensée informatique) : d) $(-3\,;\,2)$
+Q193 C (Initiation à la pensée informatique) : a) $(6\,;\,18)$
+Q194 C (Initiation à la pensée informatique) : b) $(9\,;\,9)$
+Q195 C (Initiation à la pensée informatique) : a) $120^{\circ}$
+Q196 C (Initiation à la pensée informatique) : b) faire demi-tour puis avancer de 3 cases
+Q97 D (Nombres, calcul et résolution de problèmes) : d) $2 + \dfrac{7}{100}$
+Q98 D (Nombres, calcul et résolution de problèmes) : d) $0{,}125$
+Q99 D (Nombres, calcul et résolution de problèmes) : b) toute la quantité
+Q100 D (Nombres, calcul et résolution de problèmes) : c) $2{,}75$
+Q101 D (Nombres, calcul et résolution de problèmes) : b) $16$
+Q102 D (Nombres, calcul et résolution de problèmes) : d) $3{,}09$
+Q103 D (Nombres, calcul et résolution de problèmes) : c) $13{,}3 < 13{,}41 < 13{,}5 < 13{,}61$
+Q104 D (Nombres, calcul et résolution de problèmes) : d) $12{,}05 < 12{,}13 < 12{,}49 < 12{,}7$
+Q105 D (Nombres, calcul et résolution de problèmes) : b) $6{,}712$
+Q106 D (Nombres, calcul et résolution de problèmes) : d) $515{,}6$
+Q107 D (Nombres, calcul et résolution de problèmes) : b) $80$
+Q108 D (Nombres, calcul et résolution de problèmes) : d) $480$
+Q109 D (Nombres, calcul et résolution de problèmes) : b) $3{,}8\text{ €}$
+Q110 D (Nombres, calcul et résolution de problèmes) : a) $25{,}38\text{ €}$
+Q111 D (Nombres, calcul et résolution de problèmes) : b) $4$
+Q112 D (Nombres, calcul et résolution de problèmes) : d) $16$
+Q113 D (Nombres, calcul et résolution de problèmes) : c) $4$
+Q114 D (Nombres, calcul et résolution de problèmes) : c) $0{,}25$
+Q115 D (Nombres, calcul et résolution de problèmes) : c) $\dfrac{1}{2}$
+Q116 D (Nombres, calcul et résolution de problèmes) : d) $\dfrac{4}{5}$
+Q117 D (Nombres, calcul et résolution de problèmes) : d) $\dfrac{15}{5}$
+Q118 D (Nombres, calcul et résolution de problèmes) : c) $0{,}33$
+Q119 D (Nombres, calcul et résolution de problèmes) : d) $\dfrac{7}{5}$
+Q120 D (Nombres, calcul et résolution de problèmes) : a) $\dfrac{4}{3}$
+Q121 D (Nombres, calcul et résolution de problèmes) : c) $3 \text{ et } 4$
+Q122 D (Nombres, calcul et résolution de problèmes) : b) $2 \text{ et } 3$
+Q123 D (Nombres, calcul et résolution de problèmes) : d) $\dfrac{25}{7}$
+Q124 D (Nombres, calcul et résolution de problèmes) : a) $\dfrac{21}{6}$
+Q125 D (Nombres, calcul et résolution de problèmes) : a) $24$
+Q126 D (Nombres, calcul et résolution de problèmes) : d) $8$
+Q127 D (Nombres, calcul et résolution de problèmes) : a) $65\,\%$
+Q128 D (Nombres, calcul et résolution de problèmes) : c) $99\,\%$
+Q129 D (Nombres, calcul et résolution de problèmes) : d) $49$
+Q130 D (Nombres, calcul et résolution de problèmes) : a) $21$
+Q131 D (Nombres, calcul et résolution de problèmes) : b) $28$
+Q132 D (Nombres, calcul et résolution de problèmes) : c) $18$
+Q133 D (Grandeurs et mesures) : c) $3\,500\text{ m}$
+Q134 D (Grandeurs et mesures) : d) $2{,}5\text{ m}$
+Q135 D (Grandeurs et mesures) : a) $56\text{ cm}$
+Q136 D (Grandeurs et mesures) : d) $52\text{ cm}$
+Q137 D (Grandeurs et mesures) : a) $12\text{ cm}^2$
+Q138 D (Grandeurs et mesures) : b) $10\text{ cm}^2$
+Q139 D (Grandeurs et mesures) : a) $49\text{ cm}^2$
+Q140 D (Grandeurs et mesures) : b) $169\text{ cm}^2$
+Q141 D (Grandeurs et mesures) : b) compter les carreaux de chacune
+Q142 D (Grandeurs et mesures) : b) un rectangle de 1 cm × 9 cm
+Q143 D (Grandeurs et mesures) : d) le même volume
+Q144 D (Grandeurs et mesures) : a) $30\,000\text{ cm}^3$
+Q145 D (Grandeurs et mesures) : d) $12\text{ h } 20$
+Q146 D (Grandeurs et mesures) : b) $11\text{ h } 50$
+Q147 D (Grandeurs et mesures) : c) $45$ min
+Q148 D (Grandeurs et mesures) : c) $30$ min
+Q149 D (Grandeurs et mesures) : a) $48\text{ h}$
+Q150 D (Grandeurs et mesures) : b) $4\text{ min } 35\text{ s}$
+Q151 D (Espace et géométrie) : c) la droite passant par A et B
+Q152 D (Espace et géométrie) : b) la longueur du segment [AB]
+Q153 D (Espace et géométrie) : b) un cercle de centre l'antenne
+Q154 D (Espace et géométrie) : b) un diamètre
+Q155 D (Espace et géométrie) : c) A et B
+Q156 D (Espace et géométrie) : b) en son milieu, à angle droit
+Q157 D (Espace et géométrie) : c) $360^{\circ}$
+Q158 D (Espace et géométrie) : a) $0^{\circ}$
+Q159 D (Espace et géométrie) : a) obtus
+Q160 D (Espace et géométrie) : d) le rapporteur
+Q161 D (Espace et géométrie) : d) un arc de centre le sommet
+Q162 D (Espace et géométrie) : c) deux angles égaux
+Q163 D (Espace et géométrie) : d) plus court que la somme des deux autres
+Q164 D (Espace et géométrie) : c) le côté de $6$ cm
+Q165 D (Espace et géométrie) : d) $38^{\circ}$
+Q166 D (Espace et géométrie) : d) $12^{\circ}$
+Q167 D (Espace et géométrie) : c) l'hypoténuse
+Q168 D (Espace et géométrie) : a) isocèle
+Q169 D (Espace et géométrie) : a) l'équerre et la règle graduée (ou le compas)
+Q170 D (Espace et géométrie) : c) un cercle de rayon 3 cm
+Q171 D (Espace et géométrie) : d) d'un pavé droit
+Q172 D (Espace et géométrie) : c) la boule
+Q173 D (Espace et géométrie) : c) 6 carrés
+Q174 D (Espace et géométrie) : b) 4 carrés en forme de L
+Q175 D (Données et probabilités) : b) $16$
+Q176 D (Données et probabilités) : b) $3$
+Q177 D (Données et probabilités) : a) à l'intersection de la ligne 6e A et de la colonne foot
+Q178 D (Données et probabilités) : a) interroger assez de personnes, de la même façon
+Q179 D (Données et probabilités) : a) $\dfrac{2}{10}$
+Q180 D (Données et probabilités) : b) $1$
+Q181 D (Données et probabilités) : b) nombre de fois obtenu ÷ nombre total d'essais
+Q182 D (Données et probabilités) : c) $3$ fois
+Q183 D (La proportionnalité) : a) $300$ g
+Q184 D (La proportionnalité) : a) $3$ €
+Q185 D (La proportionnalité) : a) $5\,000$ L
+Q186 D (La proportionnalité) : b) diviser par 5
+Q187 D (La proportionnalité) : d) $25$
+Q188 D (La proportionnalité) : b) $0$
+Q189 D (Initiation à la pensée informatique) : a) $5$ déplacements d'une case
+Q190 D (Initiation à la pensée informatique) : b) $4$ cases
+Q191 D (Initiation à la pensée informatique) : d) $(-1\,;\,-2)$
+Q192 D (Initiation à la pensée informatique) : c) $(-1\,;\,5)$
+Q193 D (Initiation à la pensée informatique) : d) $(6\,;\,4)$
+Q194 D (Initiation à la pensée informatique) : c) $(4\,;\,4)$
+Q195 D (Initiation à la pensée informatique) : c) un carré
+Q196 D (Initiation à la pensée informatique) : d) « avance de 3 vers la droite »
