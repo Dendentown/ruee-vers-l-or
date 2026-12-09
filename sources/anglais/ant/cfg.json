@@ -1,0 +1,64 @@
+{
+ "key": "ant",
+ "var": "ANT",
+ "subject": "ang",
+ "label": "Terminale",
+ "sub": "Anglais Terminale",
+ "img": "ant",
+ "themes": [
+  [
+   "a1",
+   "Espace privé et espace public",
+   "Espace privé et espace public",
+   "C0392B"
+  ],
+  [
+   "a2",
+   "Territoire et mémoire",
+   "Territoire et mémoire",
+   "D35400"
+  ],
+  [
+   "a3",
+   "Fictions et réalités",
+   "Fictions et réalités",
+   "B9770E"
+  ],
+  [
+   "a4",
+   "Enjeux et formes de la communication",
+   "Enjeux et formes de la communication",
+   "8E44AD"
+  ],
+  [
+   "a5",
+   "Citoyenneté et mondes virtuels",
+   "Citoyenneté et mondes virtuels",
+   "1F6FA8"
+  ],
+  [
+   "a6",
+   "Le Royaume-Uni et ses nations",
+   "Le Royaume-Uni et ses nations",
+   "117A65"
+  ],
+  [
+   "gra",
+   "Grammaire",
+   "Grammaire",
+   "34495E"
+  ],
+  [
+   "pho",
+   "Phonologie et prosodie",
+   "Phonologie et prosodie",
+   "6A4C93"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/ant/build"
+ ],
+ "remove": [],
+ "before": null
+}
