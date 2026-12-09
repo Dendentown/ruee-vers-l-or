@@ -14,9 +14,9 @@ const { chromium } = require('playwright');
  console.log('local OK');
  // same screen toggle with the settings
  await q.goto('http://127.0.0.1:8775/index.html?vite=1&local=1&exp'); await q.waitForTimeout(400);
- await q.click('#mat button[data-v="geo"]'); await q.waitForTimeout(200);
+ await q.click('#mat button[data-v="hg"]'); await q.waitForTimeout(200);
  await q.click('#hshare'); await q.waitForSelector('#addp', { timeout: 8000 }); await q.click('#addp'); await q.waitForTimeout(200);
  await q.screenshot({ path: '/tmp/t1.png', fullPage: true });
- const geo = await q.$eval('#mat button[data-v="geo"]', b => b.getAttribute('aria-pressed'));
+ const geo = await q.$eval('#mat button[data-v="hg"]', b => b.getAttribute('aria-pressed'));
  await q.click('#go'); await q.waitForTimeout(1500);
  console.log('même écran, géo cochée:', geo, '| errs', errs); await b.close(); })();
