@@ -1,0 +1,384 @@
+Q1 (La croissance démographique) : a) la différence entre les naissances et les décès
+Q2 (La croissance démographique) : b) le nombre moyen d'enfants par femme
+Q3 (La croissance démographique) : d) le passage de fortes natalité et mortalité à de faibles natalité et mortalité
+Q4 (La croissance démographique) : d) la mortalité qui baisse
+Q5 (La croissance démographique) : d) le Niger
+Q6 (La croissance démographique) : c) 2,3 enfants par femme
+Q7 (La croissance démographique) : d) Chine
+Q8 (La croissance démographique) : d) 2015
+Q9 (La croissance démographique) : c) scolariser tous les enfants
+Q10 (La croissance démographique) : d) une force de travail importante
+Q11 (La croissance démographique) : a) 20 ‰
+Q12 (La croissance démographique) : b) 5 ‰
+Q13 (La croissance démographique) : c) un graphique qui montre la répartition de la population par âge et par sexe
+Q14 (La croissance démographique) : c) à gauche
+Q15 (La croissance démographique) : d) 340 millions d'habitants
+Q16 (La croissance démographique) : c) l'Indonésie
+Q17 (Richesse et pauvreté) : b) la richesse produite dans un pays divisée par le nombre d'habitants
+Q18 (Richesse et pauvreté) : d) 0 et 1
+Q19 (Richesse et pauvreté) : d) pays les moins avancés
+Q20 (Richesse et pauvreté) : b) en Afrique subsaharienne
+Q21 (Richesse et pauvreté) : a) vivre avec moins que le minimum pour satisfaire ses besoins vitaux
+Q22 (Richesse et pauvreté) : d) l'Afrique subsaharienne et l'Asie du Sud
+Q23 (Richesse et pauvreté) : b) sur la façade littorale de l'Est
+Q24 (Richesse et pauvreté) : b) le Sud-Est (São Paulo, Rio)
+Q25 (Richesse et pauvreté) : d) elle fabrique une grande partie des produits industriels mondiaux
+Q26 (Richesse et pauvreté) : b) Bangalore (Bengaluru)
+Q27 (Richesse et pauvreté) : b) faire baisser la fécondité et améliorer la santé des familles
+Q28 (Richesse et pauvreté) : a) le paludisme
+Q29 (Richesse et pauvreté) : b) un commerce qui garantit un prix juste aux producteurs
+Q30 (Richesse et pauvreté) : c) l'argent envoyé par les émigrés à leur famille
+Q31 (Richesse et pauvreté) : a) le nickel
+Q32 (Richesse et pauvreté) : d) l'Australie
+Q33 (L'énergie, une ressource à gérer) : a) le charbon
+Q34 (L'énergie, une ressource à gérer) : b) l'énergie éolienne
+Q35 (L'énergie, une ressource à gérer) : d) la Chine
+Q36 (L'énergie, une ressource à gérer) : d) des pays exportateurs de pétrole
+Q37 (L'énergie, une ressource à gérer) : d) le nucléaire
+Q38 (L'énergie, une ressource à gérer) : b) les deux tiers de l'électricité
+Q39 (L'énergie, une ressource à gérer) : d) Yaté
+Q40 (L'énergie, une ressource à gérer) : a) de combustibles fossiles importés
+Q41 (L'énergie, une ressource à gérer) : b) en Afrique subsaharienne
+Q42 (L'énergie, une ressource à gérer) : b) environ 700 millions
+Q43 (L'énergie, une ressource à gérer) : c) la Chine
+Q44 (L'énergie, une ressource à gérer) : d) un habitant des États-Unis
+Q45 (L'énergie, une ressource à gérer) : d) une installation en mer pour extraire pétrole ou gaz
+Q46 (L'énergie, une ressource à gérer) : c) une mine exploitée en surface, sans galeries
+Q47 (L'énergie, une ressource à gérer) : d) mieux l'isoler
+Q48 (L'énergie, une ressource à gérer) : a) sa batterie demande des métaux à extraire
+Q49 (L'eau, une ressource essentielle) : b) environ 97 %
+Q50 (L'eau, une ressource essentielle) : a) dans les glaciers et calottes glaciaires
+Q51 (L'eau, une ressource essentielle) : b) l'agriculture
+Q52 (L'eau, une ressource essentielle) : d) 70 % de l'eau utilisée dans le monde
+Q53 (L'eau, une ressource essentielle) : a) une situation où l'eau disponible ne suffit pas aux besoins
+Q54 (L'eau, une ressource essentielle) : d) le Moyen-Orient
+Q55 (L'eau, une ressource essentielle) : d) la transformation de l'eau de mer en eau douce
+Q56 (L'eau, une ressource essentielle) : c) l'Arabie saoudite et Israël
+Q57 (L'eau, une ressource essentielle) : b) de l'irrigation des champs de coton
+Q58 (L'eau, une ressource essentielle) : d) Asie centrale (Kazakhstan, Ouzbékistan)
+Q59 (L'eau, une ressource essentielle) : d) l'évacuation et le traitement des eaux usées et des excréments
+Q60 (L'eau, une ressource essentielle) : d) l'eau contaminée
+Q61 (L'eau, une ressource essentielle) : c) des fuites dans les canalisations
+Q62 (L'eau, une ressource essentielle) : b) un lieu où l'on prélève l'eau (source, forage, rivière)
+Q63 (L'eau, une ressource essentielle) : c) dans une lentille d'eau souterraine
+Q64 (L'eau, une ressource essentielle) : b) l'eau douce flotte sur l'eau salée et peut être polluée
+Q65 (Nourrir l'humanité) : c) le fait de ne pas manger assez de calories
+Q66 (Nourrir l'humanité) : c) une alimentation mal équilibrée (carences ou excès)
+Q67 (Nourrir l'humanité) : a) un excès de poids important dangereux pour la santé
+Q68 (Nourrir l'humanité) : c) des aliments transformés très sucrés et gras et de la sédentarité
+Q69 (Nourrir l'humanité) : a) l'augmentation des rendements agricoles grâce aux semences, engrais et irrigation
+Q70 (Nourrir l'humanité) : b) 1960-1970
+Q71 (Nourrir l'humanité) : a) la Russie
+Q72 (Nourrir l'humanité) : d) l'Inde
+Q73 (Nourrir l'humanité) : c) le fait de devoir importer une grande partie de sa nourriture
+Q74 (Nourrir l'humanité) : b) la Côte d'Ivoire
+Q75 (Nourrir l'humanité) : a) environ un tiers
+Q76 (Nourrir l'humanité) : b) une agriculture sans pesticides ni engrais chimiques de synthèse
+Q77 (Nourrir l'humanité) : c) une pêche trop intensive qui menace le renouvellement des poissons
+Q78 (Nourrir l'humanité) : c) l'Asie
+Q79 (Nourrir l'humanité) : b) 5 tonnes par hectare
+Q80 (Nourrir l'humanité) : c) 2 000 à 2 500 calories
+Q81 (Changement global et risques) : d) le phénomène par lequel certains gaz retiennent la chaleur près de la Terre
+Q82 (Changement global et risques) : a) le dioxyde de carbone (CO2)
+Q83 (Changement global et risques) : a) la fonte des glaciers
+Q84 (Changement global et risques) : c) une période de très forte chaleur
+Q85 (Changement global et risques) : d) un phénomène naturel ou technologique qui peut se produire
+Q86 (Changement global et risques) : b) les personnes et les biens qui peuvent être touchés
+Q87 (Changement global et risques) : a) 1986
+Q88 (Changement global et risques) : c) Inde
+Q89 (Changement global et risques) : b) l'ensemble des mesures prises pour limiter les dégâts avant une catastrophe
+Q90 (Changement global et risques) : b) interdire ou encadrer les constructions dans les zones dangereuses
+Q91 (Changement global et risques) : a) l'érosion et l'envasement des rivières
+Q92 (Changement global et risques) : b) une fuite d'acide dans un creek
+Q93 (Changement global et risques) : b) la réduction des émissions de gaz à effet de serre
+Q94 (Changement global et risques) : a) les mesures pour vivre avec les effets du réchauffement
+Q95 (Changement global et risques) : d) l'océan Indien (Indonésie, Thaïlande, Sri Lanka)
+Q96 (Changement global et risques) : b) Haïti
+Q1 B (La croissance démographique) : d) le nombre de naissances pour 1 000 habitants en un an
+Q2 B (La croissance démographique) : a) le nombre de décès pour 1 000 habitants en un an
+Q3 B (La croissance démographique) : c) augmente rapidement
+Q4 B (La croissance démographique) : b) faible
+Q5 B (La croissance démographique) : a) la Corée du Sud
+Q6 B (La croissance démographique) : d) 1,7 enfant par femme
+Q7 B (La croissance démographique) : a) une politique qui cherche à réduire les naissances
+Q8 B (La croissance démographique) : b) une politique qui encourage les naissances
+Q9 B (La croissance démographique) : d) l'avantage économique d'avoir beaucoup d'adultes en âge de travailler
+Q10 B (La croissance démographique) : d) financer les retraites et la dépendance
+Q11 B (La croissance démographique) : b) 50 %
+Q12 B (La croissance démographique) : c) 2
+Q13 B (La croissance démographique) : a) une population vieillissante
+Q14 B (La croissance démographique) : c) d'un triangle à base très large
+Q15 B (La croissance démographique) : d) 215 millions d'habitants
+Q16 B (La croissance démographique) : a) 240 millions d'habitants
+Q17 B (Richesse et pauvreté) : c) un développement très élevé
+Q18 B (Richesse et pauvreté) : c) la Suisse
+Q19 B (Richesse et pauvreté) : d) le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud
+Q20 B (Richesse et pauvreté) : d) un pays en forte croissance qui s'intègre à l'économie mondiale
+Q21 B (Richesse et pauvreté) : a) le fait de faire travailler des enfants au lieu de les scolariser
+Q22 B (Richesse et pauvreté) : a) éliminer la pauvreté
+Q23 B (Richesse et pauvreté) : d) Mumbai
+Q24 B (Richesse et pauvreté) : d) les quartiers d'une même ville
+Q25 B (Richesse et pauvreté) : a) soja, viande, minerai de fer
+Q26 B (Richesse et pauvreté) : d) l'apparition de nouvelles classes moyennes
+Q27 B (Richesse et pauvreté) : b) un moustique
+Q28 B (Richesse et pauvreté) : d) de la santé
+Q29 B (Richesse et pauvreté) : a) l'argent placé par une entreprise d'un autre pays
+Q30 B (Richesse et pauvreté) : a) une aide d'urgence (nourriture, soins) lors d'une crise
+Q31 B (Richesse et pauvreté) : a) du tourisme et de l'agriculture
+Q32 B (Richesse et pauvreté) : b) un IDH faible
+Q33 B (L'énergie, une ressource à gérer) : d) l'uranium
+Q34 B (L'énergie, une ressource à gérer) : a) une énergie formée en des millions d'années à partir d'êtres vivants, qui s'épuise
+Q35 B (L'énergie, une ressource à gérer) : d) pétrole
+Q36 B (L'énergie, une ressource à gérer) : c) les États-Unis
+Q37 B (L'énergie, une ressource à gérer) : d) une centrale qui produit de l'électricité en brûlant un combustible
+Q38 B (L'énergie, une ressource à gérer) : c) un ouvrage qui retient l'eau pour produire de l'électricité
+Q39 B (L'énergie, une ressource à gérer) : b) la métallurgie demande de très hautes températures
+Q40 B (L'énergie, une ressource à gérer) : a) les fermes solaires
+Q41 B (L'énergie, une ressource à gérer) : d) du dioxyde de carbone (CO2)
+Q42 B (L'énergie, une ressource à gérer) : b) s'épuiseront un jour
+Q43 B (L'énergie, une ressource à gérer) : a) au niveau de développement
+Q44 B (L'énergie, une ressource à gérer) : c) de la croissance des pays émergents
+Q45 B (L'énergie, une ressource à gérer) : d) un ensemble de panneaux solaires produisant de l'électricité
+Q46 B (L'énergie, une ressource à gérer) : a) un port qui reçoit du gaz naturel liquéfié
+Q47 B (L'énergie, une ressource à gérer) : a) les batteries des véhicules électriques
+Q48 B (L'énergie, une ressource à gérer) : c) la conservation de l'électricité produite pour plus tard (batteries)
+Q49 B (L'eau, une ressource essentielle) : c) moins de 1 %
+Q50 B (L'eau, une ressource essentielle) : b) une réserve d'eau souterraine
+Q51 B (L'eau, une ressource essentielle) : a) 150 litres d'eau
+Q52 B (L'eau, une ressource essentielle) : c) la douche ou le bain
+Q53 B (L'eau, une ressource essentielle) : d) un manque d'eau
+Q54 B (L'eau, une ressource essentielle) : c) une longue période sans assez de pluie
+Q55 B (L'eau, une ressource essentielle) : b) sa forte consommation d'énergie
+Q56 B (L'eau, une ressource essentielle) : c) le déplacement d'eau d'une région à une autre par canaux ou conduites
+Q57 B (L'eau, une ressource essentielle) : d) Éthiopie
+Q58 B (L'eau, une ressource essentielle) : b) Turquie
+Q59 B (L'eau, une ressource essentielle) : b) vont chercher l'eau à pied, parfois très loin
+Q60 B (L'eau, une ressource essentielle) : b) un droit humain
+Q61 B (L'eau, une ressource essentielle) : a) d'arroser le jardin sans utiliser l'eau potable
+Q62 B (L'eau, une ressource essentielle) : b) l'usage des pesticides et engrais
+Q63 B (L'eau, une ressource essentielle) : c) de captages et barrages de la chaîne (Dumbéa)
+Q64 B (L'eau, une ressource essentielle) : a) de septembre à novembre
+Q65 B (Nourrir l'humanité) : c) 700 à 800 millions
+Q66 B (Nourrir l'humanité) : a) l'Afrique subsaharienne et l'Asie du Sud
+Q67 B (Nourrir l'humanité) : b) le manque d'activité physique
+Q68 B (Nourrir l'humanité) : a) la coexistence de la faim et de l'obésité
+Q69 B (Nourrir l'humanité) : d) l'Inde
+Q70 B (Nourrir l'humanité) : a) un organisme génétiquement modifié
+Q71 B (Nourrir l'humanité) : d) le Brésil
+Q72 B (Nourrir l'humanité) : d) les États-Unis
+Q73 B (Nourrir l'humanité) : b) le Brésil
+Q74 B (Nourrir l'humanité) : a) une grande partie de son alimentation
+Q75 B (Nourrir l'humanité) : a) une vente directe ou avec un seul intermédiaire entre producteur et consommateur
+Q76 B (Nourrir l'humanité) : b) une agriculture qui s'appuie sur le fonctionnement de la nature
+Q77 B (Nourrir l'humanité) : c) la Chine
+Q78 B (Nourrir l'humanité) : b) une quantité maximale de poisson que l'on a le droit de pêcher
+Q79 B (Nourrir l'humanité) : a) 75 % de son riz
+Q80 B (Nourrir l'humanité) : c) 10 000 m²
+Q81 B (Changement global et risques) : b) le groupe d'experts sur l'évolution du climat
+Q82 B (Changement global et risques) : b) 1,2 °C
+Q83 B (Changement global et risques) : a) Tuvalu et Kiribati
+Q84 B (Changement global et risques) : c) une personne qui doit partir à cause des effets du climat
+Q85 B (Changement global et risques) : d) la fragilité d'un territoire face à un aléa
+Q86 B (Changement global et risques) : c) il n'y a ni habitants ni biens exposés
+Q87 B (Changement global et risques) : c) Toulouse
+Q88 B (Changement global et risques) : c) un séisme suivi d'un tsunami
+Q89 B (Changement global et risques) : a) qu'il faut rester à l'abri
+Q90 B (Changement global et risques) : d) apprendre les bons gestes en cas d'accident ou d'alerte
+Q91 B (Changement global et risques) : c) la replantation de végétaux sur un site dégradé
+Q92 B (Changement global et risques) : a) de santé respiratoire
+Q93 B (Changement global et risques) : c) d'adaptation
+Q94 B (Changement global et risques) : a) d'atténuation
+Q95 B (Changement global et risques) : a) le Bangladesh
+Q96 B (Changement global et risques) : c) de volcans et de séismes autour du Pacifique
+Q1 C (La croissance démographique) : d) les décès d'enfants de moins d'un an
+Q2 C (La croissance démographique) : d) 20 pour 1 000
+Q3 C (La croissance démographique) : a) les progrès de la médecine, de l'hygiène et de l'alimentation
+Q4 C (La croissance démographique) : a) la scolarisation des filles et l'urbanisation
+Q5 C (La croissance démographique) : b) une forte part de moins de 20 ans
+Q6 C (La croissance démographique) : c) la hausse de la part des personnes âgées
+Q7 C (La croissance démographique) : a) les allocations familiales
+Q8 C (La croissance démographique) : c) un vieillissement rapide et un déséquilibre garçons-filles
+Q9 C (La croissance démographique) : a) 2,5 milliards d'habitants
+Q10 C (La croissance démographique) : b) le Nigeria
+Q11 C (La croissance démographique) : d) 25 ‰
+Q12 C (La croissance démographique) : a) -3 ‰
+Q13 C (La croissance démographique) : d) une base étroite et un sommet large
+Q14 C (La croissance démographique) : c) une guerre ou une baisse des naissances
+Q15 C (La croissance démographique) : b) 124 millions d'habitants
+Q16 C (La croissance démographique) : b) 450 millions d'habitants
+Q17 C (Richesse et pauvreté) : b) les inégalités à l'intérieur d'un pays
+Q18 C (Richesse et pauvreté) : a) l'amélioration des conditions de vie de la population
+Q19 C (Richesse et pauvreté) : b) un pays riche et développé
+Q20 C (Richesse et pauvreté) : c) développés
+Q21 C (Richesse et pauvreté) : b) 2030
+Q22 C (Richesse et pauvreté) : a) les sans-abri et les travailleurs pauvres
+Q23 C (Richesse et pauvreté) : c) de l'apartheid
+Q24 C (Richesse et pauvreté) : c) certains quartiers des grandes villes et zones rurales
+Q25 C (Richesse et pauvreté) : a) la pollution et les fortes inégalités
+Q26 C (Richesse et pauvreté) : d) le déplacement d'une activité vers un pays où produire coûte moins cher
+Q27 C (Richesse et pauvreté) : c) des enfants
+Q28 C (Richesse et pauvreté) : c) aux diarrhées liées à l'eau insalubre
+Q29 C (Richesse et pauvreté) : b) le café ou le cacao
+Q30 C (Richesse et pauvreté) : c) des matières premières (minerais, produits agricoles)
+Q31 C (Richesse et pauvreté) : c) du cours mondial du nickel
+Q32 C (Richesse et pauvreté) : d) le franc CFP (franc pacifique)
+Q33 C (L'énergie, une ressource à gérer) : c) l'énergie produite grâce à la force de l'eau
+Q34 C (L'énergie, une ressource à gérer) : a) l'énergie tirée de la chaleur de la Terre
+Q35 C (L'énergie, une ressource à gérer) : d) le Kazakhstan
+Q36 C (L'énergie, une ressource à gérer) : a) du gaz et du pétrole
+Q37 C (L'énergie, une ressource à gérer) : a) le barrage des Trois-Gorges (Chine)
+Q38 C (L'énergie, une ressource à gérer) : d) la gestion des déchets radioactifs
+Q39 C (L'énergie, une ressource à gérer) : d) des importations d'hydrocarbures par bateau
+Q40 C (L'énergie, une ressource à gérer) : a) un fort ensoleillement
+Q41 C (L'énergie, une ressource à gérer) : c) le fait de devoir importer son énergie
+Q42 C (L'énergie, une ressource à gérer) : d) le fait de réduire sa consommation d'énergie
+Q43 C (L'énergie, une ressource à gérer) : c) des produits pétroliers
+Q44 C (L'énergie, une ressource à gérer) : b) Russie
+Q45 C (L'énergie, une ressource à gérer) : b) un gaz extrait de roches profondes par fracturation
+Q46 C (L'énergie, une ressource à gérer) : a) à ciel ouvert sur les massifs
+Q47 C (L'énergie, une ressource à gérer) : d) le vélo
+Q48 C (L'énergie, une ressource à gérer) : b) un bâtiment qui produit plus d'énergie qu'il n'en consomme
+Q49 C (L'eau, une ressource essentielle) : c) le circuit de l'eau : évaporation, nuages, pluie, ruissellement
+Q50 C (L'eau, une ressource essentielle) : b) le territoire drainé par un cours d'eau et ses affluents
+Q51 C (L'eau, une ressource essentielle) : b) l'eau utilisée pour produire un bien (nourriture, vêtement)
+Q52 C (L'eau, une ressource essentielle) : a) beaucoup d'eau (plusieurs milliers de litres)
+Q53 C (L'eau, une ressource essentielle) : c) le Brésil
+Q54 C (L'eau, une ressource essentielle) : d) de sécheresses
+Q55 C (L'eau, une ressource essentielle) : c) un lac créé par un barrage
+Q56 C (L'eau, une ressource essentielle) : c) les eaux sales rejetées après usage
+Q57 C (L'eau, une ressource essentielle) : d) transfrontalier
+Q58 C (L'eau, une ressource essentielle) : b) du Nil
+Q59 C (L'eau, une ressource essentielle) : b) fournir de l'eau potable à tous
+Q60 C (L'eau, une ressource essentielle) : c) l'eau propre et l'assainissement pour tous
+Q61 C (L'eau, une ressource essentielle) : c) une utilisation qui préserve la ressource pour l'avenir
+Q62 C (L'eau, une ressource essentielle) : c) arrosant les espaces verts la nuit et avec parcimonie
+Q63 C (L'eau, une ressource essentielle) : a) l'envasement des rivières et du lagon
+Q64 C (L'eau, une ressource essentielle) : d) les sols dénudés retiennent moins l'eau
+Q65 C (Nourrir l'humanité) : b) un manque extrême de nourriture qui provoque de nombreux morts
+Q66 C (Nourrir l'humanité) : c) un accès de tous à une nourriture suffisante et saine
+Q67 C (Nourrir l'humanité) : a) l'obésité et le diabète
+Q68 C (Nourrir l'humanité) : c) fruits et légumes
+Q69 C (Nourrir l'humanité) : a) un produit qui enrichit le sol pour faire pousser les plantes
+Q70 C (Nourrir l'humanité) : d) un produit qui tue les insectes ou les maladies des plantes
+Q71 C (Nourrir l'humanité) : c) le grenier à blé de l'Europe
+Q72 C (Nourrir l'humanité) : b) agricole
+Q73 C (Nourrir l'humanité) : b) une culture destinée à être vendue à l'étranger
+Q74 C (Nourrir l'humanité) : a) des émeutes de la faim
+Q75 C (Nourrir l'humanité) : a) la culture de légumes en ville (toits, jardins partagés)
+Q76 C (Nourrir l'humanité) : d) acheter uniquement ce dont on a besoin
+Q77 C (Nourrir l'humanité) : a) la crevette
+Q78 C (Nourrir l'humanité) : d) le thon germon et le thon jaune
+Q79 C (Nourrir l'humanité) : c) 3
+Q80 C (Nourrir l'humanité) : d) 333 kg
+Q81 C (Changement global et risques) : d) 2 °C
+Q82 C (Changement global et risques) : d) l'élevage des ruminants
+Q83 C (Changement global et risques) : c) les récifs coralliens
+Q84 C (Changement global et risques) : b) 20 cm
+Q85 C (Changement global et risques) : b) un risque lié aux activités humaines (usines, transport de produits dangereux)
+Q86 C (Changement global et risques) : b) un événement qui cause d'importants dégâts humains et matériels
+Q87 C (Changement global et risques) : a) Seveso
+Q88 C (Changement global et risques) : d) Rouen
+Q89 C (Changement global et risques) : a) la capacité d'un territoire à se relever après une catastrophe
+Q90 C (Changement global et risques) : c) mieux résister aux vents violents
+Q91 C (Changement global et risques) : a) les coraux du lagon
+Q92 C (Changement global et risques) : d) technologique
+Q93 C (Changement global et risques) : a) d'adaptation
+Q94 C (Changement global et risques) : a) déplacés à cause de la montée des eaux
+Q95 C (Changement global et risques) : b) des océans tropicaux chauds
+Q96 C (Changement global et risques) : a) un ouragan
+Q1 D (La croissance démographique) : a) 2,1 enfants par femme
+Q2 D (La croissance démographique) : c) négatif
+Q3 D (La croissance démographique) : b) au XXe siècle
+Q4 D (La croissance démographique) : c) l'Afrique subsaharienne
+Q5 D (La croissance démographique) : c) le Japon
+Q6 D (La croissance démographique) : c) une population jeune
+Q7 D (La croissance démographique) : b) la limitation des naissances (planning familial)
+Q8 D (La croissance démographique) : d) encourager les naissances
+Q9 D (La croissance démographique) : a) le développement de bidonvilles
+Q10 D (La croissance démographique) : b) à l'immigration de travailleurs
+Q11 D (La croissance démographique) : a) pour mille
+Q12 D (La croissance démographique) : b) 15 ‰ ou 1,5 %
+Q13 D (La croissance démographique) : d) les personnes les plus âgées
+Q14 D (La croissance démographique) : d) 1946-1964 environ
+Q15 D (La croissance démographique) : b) 145 millions d'habitants
+Q16 D (La croissance démographique) : c) 27 millions d'habitants
+Q17 D (Richesse et pauvreté) : b) la part de la population qui sait lire et écrire
+Q18 D (Richesse et pauvreté) : d) l'espérance de vie
+Q19 D (Richesse et pauvreté) : c) du continent américain
+Q20 D (Richesse et pauvreté) : d) une ligne imaginaire séparant pays riches et pays pauvres
+Q21 D (Richesse et pauvreté) : b) l'aide financière des États riches aux pays pauvres
+Q22 D (Richesse et pauvreté) : d) une organisation non gouvernementale (association) qui agit pour une cause
+Q23 D (Richesse et pauvreté) : b) le Grand Nouméa et une partie de la Brousse et des îles
+Q24 D (Richesse et pauvreté) : d) le coefficient de Gini
+Q25 D (Richesse et pauvreté) : b) une zone qui attire les entreprises étrangères grâce à des avantages
+Q26 D (Richesse et pauvreté) : a) une métropole de plus de 10 millions d'habitants
+Q27 D (Richesse et pauvreté) : b) le nombre de médecins pour 10 000 habitants
+Q28 D (Richesse et pauvreté) : d) la variole
+Q29 D (Richesse et pauvreté) : c) l'argent qu'un pays ou une personne doit rembourser
+Q30 D (Richesse et pauvreté) : c) financières internationales
+Q31 D (Richesse et pauvreté) : c) le vatu
+Q32 D (Richesse et pauvreté) : d) Prony / Goro
+Q33 D (L'énergie, une ressource à gérer) : d) l'énergie tirée de matières organiques (bois, déchets agricoles)
+Q34 D (L'énergie, une ressource à gérer) : c) environ 80 %
+Q35 D (L'énergie, une ressource à gérer) : d) oléoducs et pétroliers
+Q36 D (L'énergie, une ressource à gérer) : a) une conduite qui transporte le gaz
+Q37 D (L'énergie, une ressource à gérer) : c) une production qui dépend du vent
+Q38 D (L'énergie, une ressource à gérer) : b) un ensemble d'éoliennes
+Q39 D (L'énergie, une ressource à gérer) : d) aux cyclones
+Q40 D (L'énergie, une ressource à gérer) : a) le passage des énergies fossiles vers des énergies moins polluantes
+Q41 D (L'énergie, une ressource à gérer) : a) éteindre les appareils en veille
+Q42 D (L'énergie, une ressource à gérer) : d) le Moyen-Orient
+Q43 D (L'énergie, une ressource à gérer) : a) le kilowattheure (kWh)
+Q44 D (L'énergie, une ressource à gérer) : c) beaucoup d'électricité
+Q45 D (L'énergie, une ressource à gérer) : d) des sables contenant du pétrole lourd, exploités au Canada
+Q46 D (L'énergie, une ressource à gérer) : a) la lumière du soleil en électricité
+Q47 D (L'énergie, une ressource à gérer) : b) réduire les émissions de gaz à effet de serre
+Q48 D (L'énergie, une ressource à gérer) : c) mieux équilibrer production et consommation
+Q49 D (L'eau, une ressource essentielle) : c) une eau que l'on peut boire sans danger
+Q50 D (L'eau, une ressource essentielle) : d) renouvelable mais inégalement répartie
+Q51 D (L'eau, une ressource essentielle) : a) un arrosage économe qui apporte l'eau directement aux racines
+Q52 D (L'eau, une ressource essentielle) : d) prendre une douche courte
+Q53 D (L'eau, une ressource essentielle) : a) pendant les sécheresses de saison sèche
+Q54 D (L'eau, une ressource essentielle) : b) aggraver les sécheresses dans certaines régions
+Q55 D (L'eau, une ressource essentielle) : a) une installation qui nettoie les eaux usées
+Q56 D (L'eau, une ressource essentielle) : b) arroser les cultures ou les golfs
+Q57 D (L'eau, une ressource essentielle) : b) une opposition entre utilisateurs qui veulent la même eau
+Q58 D (L'eau, une ressource essentielle) : b) réduire l'eau disponible pour les pays en aval
+Q59 D (L'eau, une ressource essentielle) : d) achetée cher à des revendeurs
+Q60 D (L'eau, une ressource essentielle) : a) de tuer de nombreux microbes
+Q61 D (L'eau, une ressource essentielle) : d) peu d'arrosage
+Q62 D (L'eau, une ressource essentielle) : b) la protection des ressources et la dépollution
+Q63 D (L'eau, une ressource essentielle) : c) la contamination des réseaux
+Q64 D (L'eau, une ressource essentielle) : c) protéger les sources et limiter l'érosion
+Q65 D (Nourrir l'humanité) : a) la pauvreté, les guerres et les crises climatiques
+Q66 D (Nourrir l'humanité) : b) l'alimentation et l'agriculture
+Q67 D (Nourrir l'humanité) : c) une alimentation de mauvaise qualité (trop grasse, sucrée, salée)
+Q68 D (Nourrir l'humanité) : b) la qualité nutritionnelle d'un aliment
+Q69 D (Nourrir l'humanité) : b) la pollution des sols et de l'eau
+Q70 D (Nourrir l'humanité) : b) l'utilisation de machines (tracteurs, moissonneuses)
+Q71 D (Nourrir l'humanité) : c) Asie
+Q72 D (Nourrir l'humanité) : b) le bétail en Chine et en Europe
+Q73 D (Nourrir l'humanité) : c) l'ensemble des grandes entreprises de l'agriculture et de l'alimentation
+Q74 D (Nourrir l'humanité) : a) d'Amérique latine et des Antilles
+Q75 D (Nourrir l'humanité) : a) les circuits courts
+Q76 D (Nourrir l'humanité) : d) l'igname, le taro et la patate douce
+Q77 D (Nourrir l'humanité) : d) protéines
+Q78 D (Nourrir l'humanité) : c) une pêche qui préserve les stocks de poissons
+Q79 D (Nourrir l'humanité) : d) 100 hectares
+Q80 D (Nourrir l'humanité) : c) 5 km²
+Q81 D (Changement global et risques) : d) la conférence annuelle des pays sur le climat
+Q82 D (Changement global et risques) : d) les arbres absorbent le CO2
+Q83 D (Changement global et risques) : c) le corail du lagon et le littoral
+Q84 D (Changement global et risques) : a) un phénomène très violent ou exceptionnel (canicule, cyclone, inondation)
+Q85 D (Changement global et risques) : a) il a des moyens de prévention et de secours
+Q86 D (Changement global et risques) : c) le cyclone
+Q87 D (Changement global et risques) : d) Ukraine
+Q88 D (Changement global et risques) : c) 2011
+Q89 D (Changement global et risques) : c) l'organisation du départ des habitants d'une zone menacée
+Q90 D (Changement global et risques) : b) informer et protéger la population
+Q91 D (Changement global et risques) : b) la gestion des eaux et la réhabilitation des sites
+Q92 D (Changement global et risques) : b) il abrite une forte biodiversité endémique
+Q93 D (Changement global et risques) : a) un équilibre entre les émissions et l'absorption de CO2
+Q94 D (Changement global et risques) : a) la quantité de gaz à effet de serre émise par une personne ou une activité
+Q95 D (Changement global et risques) : a) un typhon
+Q96 D (Changement global et risques) : b) l'échelle de Richter
