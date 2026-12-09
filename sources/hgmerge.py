@@ -81,7 +81,7 @@ overlay={{\\fill[c{th}] (frame.north west) rectangle ([yshift=-1.25cm]frame.nort
 \\newpage""")
 tex = ("\\documentclass{article}\n\\usepackage[paperwidth=16cm,paperheight=14cm,margin=0cm]{geometry}\n"
        "\\usepackage[utf8]{inputenc}\\usepackage[T1]{fontenc}\n\\usepackage{mathpazo}\\usepackage{amsmath,amssymb}\n"
-       "\\usepackage[most]{tcolorbox}\n\\pagestyle{empty}\\setlength{\\parindent}{0pt}\n"
+       "\\usepackage[most]{tcolorbox}\n\\pagestyle{empty}\\setlength{\\parindent}{0pt}\\hyphenpenalty=10000\\exhyphenpenalty=10000\n"
        + "".join(f"\\definecolor{{c{t}}}{{HTML}}{{{c}}}\n" for t, c in col.items())
        + "\\begin{document}\n" + "\n".join(pages) + "\n\\end{document}\n")
 open(f"{tmp}/h.tex", "w").write(tex)
