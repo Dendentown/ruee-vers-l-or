@@ -1,0 +1,384 @@
+Q1 (Achats, vêtements et argent) : a) la jupe
+Q2 (Achats, vêtements et argent) : b) le jean
+Q3 (Achats, vêtements et argent) : d) Combien ça coûte ?
+Q4 (Achats, vêtements et argent) : d) Quelle taille fais-tu ?
+Q5 (Achats, vêtements et argent) : d) 42 euros
+Q6 (Achats, vêtements et argent) : c) 120 euros
+Q7 (Achats, vêtements et argent) : d) \emph{Esta}
+Q8 (Achats, vêtements et argent) : d) \emph{Estos}
+Q9 (Achats, vêtements et argent) : c) \emph{negras}
+Q10 (Achats, vêtements et argent) : d) \emph{blanca}
+Q11 (Achats, vêtements et argent) : a) \emph{más caro que}
+Q12 (Achats, vêtements et argent) : b) \emph{menos grande que}
+Q13 (Achats, vêtements et argent) : c) \emph{quedan}
+Q14 (Achats, vêtements et argent) : c) \emph{queda}
+Q15 (Achats, vêtements et argent) : d) \emph{¿Cuánto cuesta?}
+Q16 (Achats, vêtements et argent) : c) \emph{¿Tiene una talla más grande?}
+Q17 (Ville, transports et météo) : b) la gare
+Q18 (Ville, transports et météo) : d) l'aéroport
+Q19 (Ville, transports et météo) : d) Tourne à droite.
+Q20 (Ville, transports et météo) : b) Continue tout droit.
+Q21 (Ville, transports et météo) : a) \emph{en tren}
+Q22 (Ville, transports et météo) : d) \emph{a pie}
+Q23 (Ville, transports et météo) : b) Il fait chaud.
+Q24 (Ville, transports et météo) : b) Il pleut.
+Q25 (Ville, transports et météo) : d) \emph{Hace buen tiempo.}
+Q26 (Ville, transports et météo) : b) \emph{Hace mal tiempo.}
+Q27 (Ville, transports et météo) : b) \emph{al lado de}
+Q28 (Ville, transports et météo) : a) \emph{enfrente de}
+Q29 (Ville, transports et météo) : b) \emph{al}
+Q30 (Ville, transports et météo) : c) \emph{a la}
+Q31 (Ville, transports et météo) : a) Je vais voyager au Mexique.
+Q32 (Ville, transports et météo) : d) Nous faisons une excursion.
+Q33 (Corps, santé et sport) : a) \emph{duele}
+Q34 (Corps, santé et sport) : b) \emph{duelen}
+Q35 (Corps, santé et sport) : d) J'ai de la fièvre.
+Q36 (Corps, santé et sport) : d) Je suis enrhumé.
+Q37 (Corps, santé et sport) : d) l'épaule
+Q38 (Corps, santé et sport) : b) le genou
+Q39 (Corps, santé et sport) : d) le basket
+Q40 (Corps, santé et sport) : a) la natation
+Q41 (Corps, santé et sport) : b) \emph{Bebe agua.}
+Q42 (Corps, santé et sport) : b) \emph{Duerme bien.}
+Q43 (Corps, santé et sport) : c) \emph{Hay que comer equilibrado.}
+Q44 (Corps, santé et sport) : d) \emph{Tengo que entrenar.}
+Q45 (Corps, santé et sport) : d) souvent
+Q46 (Corps, santé et sport) : c) jamais
+Q47 (Corps, santé et sport) : d) \emph{Juego al baloncesto los miércoles.}
+Q48 (Corps, santé et sport) : a) \emph{Corre todas las mañanas.}
+Q49 (Verbes au présent) : b) \emph{quiero}
+Q50 (Verbes au présent) : a) \emph{piensas}
+Q51 (Verbes au présent) : b) \emph{puedo}
+Q52 (Verbes au présent) : d) \emph{duermes}
+Q53 (Verbes au présent) : a) \emph{pido}
+Q54 (Verbes au présent) : d) \emph{sirve}
+Q55 (Verbes au présent) : d) \emph{hago}
+Q56 (Verbes au présent) : c) \emph{pongo}
+Q57 (Verbes au présent) : b) \emph{voy}
+Q58 (Verbes au présent) : d) \emph{vas}
+Q59 (Verbes au présent) : d) \emph{te levantas}
+Q60 (Verbes au présent) : d) \emph{se ducha}
+Q61 (Verbes au présent) : c) \emph{es}
+Q62 (Verbes au présent) : b) \emph{está}
+Q63 (Verbes au présent) : c) \emph{Estoy comiendo.}
+Q64 (Verbes au présent) : b) \emph{Está leyendo.}
+Q65 (Grammaire) : c) \emph{Voy a comer.}
+Q66 (Grammaire) : c) \emph{Vamos a viajar.}
+Q67 (Grammaire) : a) \emph{he}
+Q68 (Grammaire) : c) \emph{Has}
+Q69 (Grammaire) : a) \emph{hablado}
+Q70 (Grammaire) : b) \emph{comido}
+Q71 (Grammaire) : a) \emph{Lo}
+Q72 (Grammaire) : d) \emph{La}
+Q73 (Grammaire) : c) \emph{mucho}
+Q74 (Grammaire) : b) \emph{muy}
+Q75 (Grammaire) : a) \emph{No veo a nadie.}
+Q76 (Grammaire) : b) \emph{No hay nada.}
+Q77 (Grammaire) : c) mais
+Q78 (Grammaire) : c) parce que
+Q79 (Grammaire) : b) \emph{el primero}
+Q80 (Grammaire) : c) \emph{el segundo}
+Q81 (Civilisations, Espagne et Amérique latine) : d) les Incas
+Q82 (Civilisations, Espagne et Amérique latine) : a) des Aztèques
+Q83 (Civilisations, Espagne et Amérique latine) : a) Grenade
+Q84 (Civilisations, Espagne et Amérique latine) : c) Madrid
+Q85 (Civilisations, Espagne et Amérique latine) : d) le Brésil
+Q86 (Civilisations, Espagne et Amérique latine) : b) la Bolivie
+Q87 (Civilisations, Espagne et Amérique latine) : a) tennis
+Q88 (Civilisations, Espagne et Amérique latine) : c) argentin
+Q89 (Civilisations, Espagne et Amérique latine) : b) en Colombie
+Q90 (Civilisations, Espagne et Amérique latine) : b) mexicaine
+Q91 (Civilisations, Espagne et Amérique latine) : a) d'avocat
+Q92 (Civilisations, Espagne et Amérique latine) : b) une saucisse épicée
+Q93 (Civilisations, Espagne et Amérique latine) : b) 21 h ou 22 h
+Q94 (Civilisations, Espagne et Amérique latine) : a) la semaine de Pâques
+Q95 (Civilisations, Espagne et Amérique latine) : d) Grenade
+Q96 (Civilisations, Espagne et Amérique latine) : b) Ferdinand d'Aragon
+Q1 B (Achats, vêtements et argent) : d) la veste
+Q2 B (Achats, vêtements et argent) : a) le manteau
+Q3 B (Achats, vêtements et argent) : c) Je l'essaie.
+Q4 B (Achats, vêtements et argent) : b) C'est trop cher.
+Q5 B (Achats, vêtements et argent) : a) 15,20 euros
+Q6 B (Achats, vêtements et argent) : d) 99 euros
+Q7 B (Achats, vêtements et argent) : a) \emph{Este}
+Q8 B (Achats, vêtements et argent) : b) \emph{Estas}
+Q9 B (Achats, vêtements et argent) : d) \emph{azules}
+Q10 B (Achats, vêtements et argent) : d) \emph{verde}
+Q11 B (Achats, vêtements et argent) : b) \emph{tan bonito como}
+Q12 B (Achats, vêtements et argent) : c) \emph{mejor que}
+Q13 B (Achats, vêtements et argent) : a) \emph{encantan}
+Q14 B (Achats, vêtements et argent) : c) \emph{gusta}
+Q15 B (Achats, vêtements et argent) : d) \emph{Es demasiado caro.}
+Q16 B (Achats, vêtements et argent) : a) \emph{¿Dónde están los probadores?}
+Q17 B (Ville, transports et météo) : c) la pharmacie
+Q18 B (Ville, transports et météo) : c) le commissariat
+Q19 B (Ville, transports et météo) : d) Traverse la rue.
+Q20 B (Ville, transports et météo) : d) C'est à côté de la banque.
+Q21 B (Ville, transports et météo) : a) \emph{en avión}
+Q22 B (Ville, transports et météo) : a) \emph{en bici}
+Q23 B (Ville, transports et météo) : d) Il fait froid.
+Q24 B (Ville, transports et météo) : d) Il y a du soleil.
+Q25 B (Ville, transports et météo) : a) \emph{Hace treinta grados.}
+Q26 B (Ville, transports et météo) : d) \emph{¿Qué tiempo hace?}
+Q27 B (Ville, transports et météo) : b) \emph{detrás de}
+Q28 B (Ville, transports et météo) : d) \emph{delante de}
+Q29 B (Ville, transports et météo) : a) \emph{en}
+Q30 B (Ville, transports et météo) : a) \emph{del}
+Q31 B (Ville, transports et météo) : a) Je réserve une chambre.
+Q32 B (Ville, transports et météo) : b) J'ai le billet d'avion.
+Q33 B (Corps, santé et sport) : d) \emph{duele}
+Q34 B (Corps, santé et sport) : a) \emph{duelen}
+Q35 B (Corps, santé et sport) : d) Je tousse.
+Q36 B (Corps, santé et sport) : c) J'ai mal à une dent.
+Q37 B (Corps, santé et sport) : d) le cou
+Q38 B (Corps, santé et sport) : c) le dos
+Q39 B (Corps, santé et sport) : b) le handball
+Q40 B (Corps, santé et sport) : a) le cyclisme
+Q41 B (Corps, santé et sport) : d) \emph{Come fruta.}
+Q42 B (Corps, santé et sport) : b) \emph{Haz deporte.}
+Q43 B (Corps, santé et sport) : a) \emph{Tienes que dormir.}
+Q44 B (Corps, santé et sport) : c) \emph{No hay que fumar.}
+Q45 B (Corps, santé et sport) : d) toujours
+Q46 B (Corps, santé et sport) : a) parfois
+Q47 B (Corps, santé et sport) : a) \emph{Nadamos en la piscina.}
+Q48 B (Corps, santé et sport) : c) \emph{Mi equipo ha ganado.}
+Q49 B (Verbes au présent) : c) \emph{empieza}
+Q50 B (Verbes au présent) : b) \emph{preferimos}
+Q51 B (Verbes au présent) : a) \emph{vuelve}
+Q52 B (Verbes au présent) : c) \emph{podemos}
+Q53 B (Verbes au présent) : d) \emph{repites}
+Q54 B (Verbes au présent) : c) \emph{me visto}
+Q55 B (Verbes au présent) : b) \emph{salgo}
+Q56 B (Verbes au présent) : c) \emph{tengo}
+Q57 B (Verbes au présent) : d) \emph{vamos}
+Q58 B (Verbes au présent) : b) \emph{van}
+Q59 B (Verbes au présent) : b) \emph{me acuesto}
+Q60 B (Verbes au présent) : b) \emph{nos vestimos}
+Q61 B (Verbes au présent) : a) \emph{está}
+Q62 B (Verbes au présent) : b) \emph{estamos}
+Q63 B (Verbes au présent) : c) \emph{Estamos jugando.}
+Q64 B (Verbes au présent) : a) \emph{Estás durmiendo.}
+Q65 B (Grammaire) : c) \emph{Vas a jugar.}
+Q66 B (Grammaire) : a) \emph{Va a estudiar.}
+Q67 B (Grammaire) : b) \emph{ha}
+Q68 B (Grammaire) : a) \emph{hemos}
+Q69 B (Grammaire) : d) \emph{vivido}
+Q70 B (Grammaire) : a) \emph{hecho}
+Q71 B (Grammaire) : d) \emph{Los}
+Q72 B (Grammaire) : d) \emph{Las}
+Q73 B (Grammaire) : b) \emph{mucha}
+Q74 B (Grammaire) : a) \emph{muchas}
+Q75 B (Grammaire) : a) \emph{Nunca voy al cine.}
+Q76 B (Grammaire) : b) \emph{Nadie viene.}
+Q77 B (Grammaire) : c) aussi
+Q78 B (Grammaire) : b) quand
+Q79 B (Grammaire) : a) \emph{el tercero}
+Q80 B (Grammaire) : c) \emph{el cuarto}
+Q81 B (Civilisations, Espagne et Amérique latine) : b) les Mayas
+Q82 B (Civilisations, Espagne et Amérique latine) : b) inca
+Q83 B (Civilisations, Espagne et Amérique latine) : a) Bilbao
+Q84 B (Civilisations, Espagne et Amérique latine) : c) Galice
+Q85 B (Civilisations, Espagne et Amérique latine) : d) à l'Équateur
+Q86 B (Civilisations, Espagne et Amérique latine) : c) le Chili
+Q87 B (Civilisations, Espagne et Amérique latine) : c) colombienne
+Q88 B (Civilisations, Espagne et Amérique latine) : c) chilien
+Q89 B (Civilisations, Espagne et Amérique latine) : a) Cuba
+Q90 B (Civilisations, Espagne et Amérique latine) : d) Porto Rico
+Q91 B (Civilisations, Espagne et Amérique latine) : c) des chaussons farcis
+Q92 B (Civilisations, Espagne et Amérique latine) : a) une confiserie aux amandes
+Q93 B (Civilisations, Espagne et Amérique latine) : c) la fête nationale
+Q94 B (Civilisations, Espagne et Amérique latine) : a) des tours humaines
+Q95 B (Civilisations, Espagne et Amérique latine) : a) 8 siècles
+Q96 B (Civilisations, Espagne et Amérique latine) : c) Franco
+Q1 C (Achats, vêtements et argent) : d) la casquette
+Q2 C (Achats, vêtements et argent) : d) les chaussettes
+Q3 C (Achats, vêtements et argent) : a) C'est en soldes.
+Q4 C (Achats, vêtements et argent) : a) Je peux payer par carte ?
+Q5 C (Achats, vêtements et argent) : b) 200 euros
+Q6 C (Achats, vêtements et argent) : c) 350 euros
+Q7 C (Achats, vêtements et argent) : a) \emph{Ese}
+Q8 C (Achats, vêtements et argent) : c) \emph{Esa}
+Q9 C (Achats, vêtements et argent) : a) \emph{rojos}
+Q10 C (Achats, vêtements et argent) : b) \emph{amarillas}
+Q11 C (Achats, vêtements et argent) : d) \emph{peor que}
+Q12 C (Achats, vêtements et argent) : a) \emph{el más caro}
+Q13 C (Achats, vêtements et argent) : d) \emph{encantan}
+Q14 C (Achats, vêtements et argent) : c) \emph{gusta}
+Q15 C (Achats, vêtements et argent) : b) \emph{Pago en efectivo.}
+Q16 C (Achats, vêtements et argent) : b) \emph{Solo estoy mirando.}
+Q17 C (Ville, transports et météo) : b) le musée
+Q18 C (Ville, transports et météo) : a) le supermarché
+Q19 C (Ville, transports et météo) : b) C'est en face de l'école.
+Q20 C (Ville, transports et météo) : c) Tourne à gauche.
+Q21 C (Ville, transports et météo) : b) \emph{en coche}
+Q22 C (Ville, transports et météo) : a) \emph{en barco}
+Q23 C (Ville, transports et météo) : c) Il neige.
+Q24 C (Ville, transports et météo) : c) Il y a du vent.
+Q25 C (Ville, transports et météo) : a) \emph{Hace mucho calor.}
+Q26 C (Ville, transports et météo) : d) \emph{Hay niebla.}
+Q27 C (Ville, transports et météo) : c) \emph{entre}
+Q28 C (Ville, transports et météo) : c) \emph{cerca de}
+Q29 C (Ville, transports et météo) : b) \emph{de}
+Q30 C (Ville, transports et météo) : c) \emph{en}
+Q31 C (Ville, transports et météo) : c) Nous visitons le centre historique.
+Q32 C (Ville, transports et météo) : d) Je me baigne dans la mer.
+Q33 C (Corps, santé et sport) : c) \emph{duele}
+Q34 C (Corps, santé et sport) : a) \emph{duelen}
+Q35 C (Corps, santé et sport) : d) Je dois aller chez le médecin.
+Q36 C (Corps, santé et sport) : a) Je me suis cassé le bras.
+Q37 C (Corps, santé et sport) : a) le pied
+Q38 C (Corps, santé et sport) : d) le doigt
+Q39 C (Corps, santé et sport) : d) l'athlétisme
+Q40 C (Corps, santé et sport) : a) la voile
+Q41 C (Corps, santé et sport) : c) \emph{Descansa.}
+Q42 C (Corps, santé et sport) : d) \emph{Ve al médico.}
+Q43 C (Corps, santé et sport) : c) \emph{Tenemos que correr.}
+Q44 C (Corps, santé et sport) : b) \emph{Hay que beber agua.}
+Q45 C (Corps, santé et sport) : b) tous les jours
+Q46 C (Corps, santé et sport) : a) une fois par semaine
+Q47 C (Corps, santé et sport) : d) \emph{Monta en bici.}
+Q48 C (Corps, santé et sport) : b) \emph{¿Te gusta el deporte?}
+Q49 C (Verbes au présent) : c) \emph{cierran}
+Q50 C (Verbes au présent) : b) \emph{entiendo}
+Q51 C (Verbes au présent) : b) \emph{cuentan}
+Q52 C (Verbes au présent) : a) \emph{encuentro}
+Q53 C (Verbes au présent) : c) \emph{pedimos}
+Q54 C (Verbes au présent) : d) \emph{siguen}
+Q55 C (Verbes au présent) : c) \emph{vengo}
+Q56 C (Verbes au présent) : c) \emph{traigo}
+Q57 C (Verbes au présent) : d) \emph{estoy}
+Q58 C (Verbes au présent) : b) \emph{doy}
+Q59 C (Verbes au présent) : b) \emph{se llaman}
+Q60 C (Verbes au présent) : c) \emph{os laváis}
+Q61 C (Verbes au présent) : c) \emph{es}
+Q62 C (Verbes au présent) : c) \emph{es}
+Q63 C (Verbes au présent) : a) \emph{Están escribiendo.}
+Q64 C (Verbes au présent) : d) \emph{Estoy hablando.}
+Q65 C (Grammaire) : b) \emph{Van a bailar.}
+Q66 C (Grammaire) : c) \emph{Vais a salir.}
+Q67 C (Grammaire) : a) \emph{Habéis}
+Q68 C (Grammaire) : c) \emph{han}
+Q69 C (Grammaire) : a) \emph{visto}
+Q70 C (Grammaire) : d) \emph{escrito}
+Q71 C (Grammaire) : c) \emph{Le}
+Q72 C (Grammaire) : b) \emph{Les}
+Q73 C (Grammaire) : b) \emph{muy}
+Q74 C (Grammaire) : a) \emph{muchos}
+Q75 C (Grammaire) : a) \emph{No tengo ningún libro.}
+Q76 C (Grammaire) : d) \emph{Yo tampoco.}
+Q77 C (Grammaire) : a) ensuite
+Q78 C (Grammaire) : d) cependant
+Q79 C (Grammaire) : c) \emph{el quinto}
+Q80 C (Grammaire) : d) \emph{el décimo}
+Q81 C (Civilisations, Espagne et Amérique latine) : d) Hernán Cortés
+Q82 C (Civilisations, Espagne et Amérique latine) : d) Francisco Pizarro
+Q83 C (Civilisations, Espagne et Amérique latine) : c) Barcelone
+Q84 C (Civilisations, Espagne et Amérique latine) : b) au sud
+Q85 C (Civilisations, Espagne et Amérique latine) : b) au Mexique
+Q86 C (Civilisations, Espagne et Amérique latine) : b) en Bolivie
+Q87 C (Civilisations, Espagne et Amérique latine) : a) colombien
+Q88 C (Civilisations, Espagne et Amérique latine) : d) \emph{Las Meninas}
+Q89 C (Civilisations, Espagne et Amérique latine) : a) Catalogne
+Q90 C (Civilisations, Espagne et Amérique latine) : c) l'Aragon
+Q91 C (Civilisations, Espagne et Amérique latine) : a) maïs
+Q92 C (Civilisations, Espagne et Amérique latine) : d) une confiture de lait
+Q93 C (Civilisations, Espagne et Amérique latine) : a) les 15 ans d'une jeune fille
+Q94 C (Civilisations, Espagne et Amérique latine) : a) 1er avril
+Q95 C (Civilisations, Espagne et Amérique latine) : b) 1936 à 1939
+Q96 C (Civilisations, Espagne et Amérique latine) : a) une démocratie
+Q1 D (Achats, vêtements et argent) : a) la chemise
+Q2 D (Achats, vêtements et argent) : c) la robe
+Q3 D (Achats, vêtements et argent) : b) C'est trop grand pour moi.
+Q4 D (Achats, vêtements et argent) : c) Autre chose ?
+Q5 D (Achats, vêtements et argent) : c) 0,75 euro
+Q6 D (Achats, vêtements et argent) : c) 500 euros
+Q7 D (Achats, vêtements et argent) : b) \emph{Esos}
+Q8 D (Achats, vêtements et argent) : d) \emph{Esas}
+Q9 D (Achats, vêtements et argent) : a) \emph{gris}
+Q10 D (Achats, vêtements et argent) : b) \emph{marrones}
+Q11 D (Achats, vêtements et argent) : a) \emph{tan alto como}
+Q12 D (Achats, vêtements et argent) : b) \emph{menos caro que}
+Q13 D (Achats, vêtements et argent) : d) \emph{quedan}
+Q14 D (Achats, vêtements et argent) : d) \emph{gustan}
+Q15 D (Achats, vêtements et argent) : b) \emph{¿Lo tiene en otro color?}
+Q16 D (Achats, vêtements et argent) : c) \emph{¿Me da el tique?}
+Q17 D (Ville, transports et météo) : b) le stade
+Q18 D (Ville, transports et météo) : d) le magasin
+Q19 D (Ville, transports et météo) : c) C'est très loin.
+Q20 D (Ville, transports et météo) : d) C'est derrière le musée.
+Q21 D (Ville, transports et météo) : b) \emph{en metro}
+Q22 D (Ville, transports et météo) : d) \emph{en autobús}
+Q23 D (Ville, transports et météo) : b) C'est nuageux.
+Q24 D (Ville, transports et météo) : d) Il y a un orage.
+Q25 D (Ville, transports et météo) : b) \emph{Llueve mucho.}
+Q26 D (Ville, transports et météo) : a) \emph{En invierno, nieva.}
+Q27 D (Ville, transports et météo) : b) \emph{lejos de}
+Q28 D (Ville, transports et météo) : d) \emph{debajo de}
+Q29 D (Ville, transports et météo) : c) \emph{a}
+Q30 D (Ville, transports et météo) : c) \emph{al}
+Q31 D (Ville, transports et météo) : c) Je prends beaucoup de photos.
+Q32 D (Ville, transports et météo) : d) Nous faisons la valise.
+Q33 D (Corps, santé et sport) : d) \emph{duele}
+Q34 D (Corps, santé et sport) : c) \emph{duelen}
+Q35 D (Corps, santé et sport) : d) Prends ce sirop.
+Q36 D (Corps, santé et sport) : a) Qu'est-ce qui t'arrive ?
+Q37 D (Corps, santé et sport) : c) l'oreille
+Q38 D (Corps, santé et sport) : b) les dents
+Q39 D (Corps, santé et sport) : d) les échecs
+Q40 D (Corps, santé et sport) : a) la plongée
+Q41 D (Corps, santé et sport) : a) \emph{Ponte un jersey.}
+Q42 D (Corps, santé et sport) : d) \emph{Sal con tus amigos.}
+Q43 D (Corps, santé et sport) : a) \emph{Tenéis que descansar.}
+Q44 D (Corps, santé et sport) : c) \emph{Tiene que ir al médico.}
+Q45 D (Corps, santé et sport) : d) deux fois par mois
+Q46 D (Corps, santé et sport) : a) presque jamais
+Q47 D (Corps, santé et sport) : b) \emph{El partido empieza a las cinco.}
+Q48 D (Corps, santé et sport) : c) \emph{Soy aficionado al fútbol.}
+Q49 D (Verbes au présent) : c) \emph{queréis}
+Q50 D (Verbes au présent) : d) \emph{me despierto}
+Q51 D (Verbes au présent) : a) \emph{juegan}
+Q52 D (Verbes au présent) : d) \emph{dormís}
+Q53 D (Verbes au présent) : a) \emph{elijo}
+Q54 D (Verbes au présent) : b) \emph{digo}
+Q55 D (Verbes au présent) : a) \emph{oigo}
+Q56 D (Verbes au présent) : b) \emph{conozco}
+Q57 D (Verbes au présent) : b) \emph{sé}
+Q58 D (Verbes au présent) : b) \emph{veo}
+Q59 D (Verbes au présent) : d) \emph{me peino}
+Q60 D (Verbes au présent) : a) \emph{te despiertas}
+Q61 D (Verbes au présent) : d) \emph{están}
+Q62 D (Verbes au présent) : b) \emph{son}
+Q63 D (Verbes au présent) : c) \emph{Está corriendo.}
+Q64 D (Verbes au présent) : c) \emph{Estáis cantando.}
+Q65 D (Grammaire) : a) \emph{Voy a levantarme temprano.}
+Q66 D (Grammaire) : b) \emph{Va a llover.}
+Q67 D (Grammaire) : c) \emph{he}
+Q68 D (Grammaire) : b) \emph{habéis}
+Q69 D (Grammaire) : b) \emph{dicho}
+Q70 D (Grammaire) : b) \emph{vuelto}
+Q71 D (Grammaire) : c) \emph{Lo}
+Q72 D (Grammaire) : b) \emph{La}
+Q73 D (Grammaire) : c) \emph{muy}
+Q74 D (Grammaire) : a) \emph{mucho}
+Q75 D (Grammaire) : a) \emph{alguien}
+Q76 D (Grammaire) : d) \emph{algo}
+Q77 D (Grammaire) : d) de plus
+Q78 D (Grammaire) : c) alors
+Q79 D (Grammaire) : d) \emph{el último}
+Q80 D (Grammaire) : c) \emph{el sexto}
+Q81 D (Civilisations, Espagne et Amérique latine) : d) l'Amérique
+Q82 D (Civilisations, Espagne et Amérique latine) : d) du Yucatán
+Q83 D (Civilisations, Espagne et Amérique latine) : c) de la France
+Q84 D (Civilisations, Espagne et Amérique latine) : a) Cordoue
+Q85 D (Civilisations, Espagne et Amérique latine) : a) au Chili
+Q86 D (Civilisations, Espagne et Amérique latine) : c) en Colombie
+Q87 D (Civilisations, Espagne et Amérique latine) : d) un architecte
+Q88 D (Civilisations, Espagne et Amérique latine) : c) Simón Bolívar
+Q89 D (Civilisations, Espagne et Amérique latine) : c) une cornemuse
+Q90 D (Civilisations, Espagne et Amérique latine) : b) des Andes
+Q91 D (Civilisations, Espagne et Amérique latine) : b) un jambon sec
+Q92 D (Civilisations, Espagne et Amérique latine) : b) une infusion
+Q93 D (Civilisations, Espagne et Amérique latine) : a) Noël
+Q94 D (Civilisations, Espagne et Amérique latine) : a) un petit repos après le déjeuner
+Q95 D (Civilisations, Espagne et Amérique latine) : a) 1986
+Q96 D (Civilisations, Espagne et Amérique latine) : b) les Rois catholiques
