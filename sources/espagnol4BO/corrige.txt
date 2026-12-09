@@ -1,0 +1,144 @@
+Q97 (Sport et société) : a) le supporter, le fan
+Q98 (Sport et société) : b) l'entraîneur
+Q99 (Voyages et exploration) : d) le plan de la ville
+Q100 (Voyages et exploration) : d) la boussole
+Q101 (Villes, villages, quartiers) : d) le quartier
+Q102 (Villes, villages, quartiers) : c) le gratte-ciel
+Q103 (Inventer, innover, créer) : d) la serpillière à manche
+Q104 (Inventer, innover, créer) : d) Salvador Dalí
+Q105 (Inventer, innover, créer) : c) le chercheur
+Q106 (Inventer, innover, créer) : d) concevoir, dessiner (un objet)
+Q107 (Inventer, innover, créer) : a) les neurones
+Q108 (Inventer, innover, créer) : b) livre électronique
+Q109 (Langages et messages artistiques) : c) le tableau
+Q110 (Langages et messages artistiques) : c) le portrait
+Q111 (Langages et messages artistiques) : d) dénoncer
+Q112 (Langages et messages artistiques) : c) le bombardement d'une ville basque en 1937
+Q113 (L'Andalousie, terre de merveilles) : b) Séville
+Q114 (L'Andalousie, terre de merveilles) : d) le Guadalquivir
+Q115 (L'Andalousie, terre de merveilles) : d) 711
+Q116 (L'Andalousie, terre de merveilles) : b) Grenade
+Q117 (L'Andalousie, terre de merveilles) : a) Andalousie
+Q118 (L'Andalousie, terre de merveilles) : d) les battements de mains
+Q119 (Grammaire) : b) \emph{hablaré}
+Q120 (Grammaire) : b) \emph{tendré}
+Q121 (Grammaire) : d) \emph{hablé}
+Q122 (Grammaire) : b) \emph{comió}
+Q123 (Grammaire) : b) \emph{entiendas}
+Q124 (Grammaire) : a) \emph{sea}
+Q125 (Grammaire) : b) je relis le livre
+Q126 (Grammaire) : c) la ville a été fondée en 1565
+Q127 (Grammaire) : a) \emph{a}
+Q128 (Grammaire) : d) \emph{de}
+Q129 (Phonologie et orthographe) : a) \emph{¿Cómo te llamas?}
+Q130 (Phonologie et orthographe) : b) toi / tu (pronom)
+Q131 (Phonologie et orthographe) : d) \emph{teléfono}
+Q132 (Phonologie et orthographe) : d) \emph{también}
+Q97 B (Sport et société) : d) l'arbitre
+Q98 B (Sport et société) : b) la médaille d'or
+Q99 B (Voyages et exploration) : d) découvrir
+Q100 B (Voyages et exploration) : a) le sud
+Q101 B (Villes, villages, quartiers) : b) l'embouteillage
+Q102 B (Villes, villages, quartiers) : b) la campagne
+Q103 B (Inventer, innover, créer) : c) le baby-foot
+Q104 B (Inventer, innover, créer) : d) sous-marins électriques
+Q105 B (Inventer, innover, créer) : d) l'imprimante
+Q106 B (Inventer, innover, créer) : c) le scientifique
+Q107 B (Inventer, innover, créer) : d) une biologiste espagnole
+Q108 B (Inventer, innover, créer) : a) médecine
+Q109 B (Langages et messages artistiques) : b) Velázquez
+Q110 B (Langages et messages artistiques) : a) Picasso
+Q111 B (Langages et messages artistiques) : b) l'exécution de civils espagnols par les soldats de Napoléon
+Q112 B (Langages et messages artistiques) : d) chilien
+Q113 B (L'Andalousie, terre de merveilles) : a) Grenade
+Q114 B (L'Andalousie, terre de merveilles) : d) dans le sud de l'Espagne
+Q115 B (L'Andalousie, terre de merveilles) : d) 1492
+Q116 B (L'Andalousie, terre de merveilles) : c) Cordoue
+Q117 B (L'Andalousie, terre de merveilles) : b) Séville
+Q118 B (L'Andalousie, terre de merveilles) : d) la côte autour de Malaga
+Q119 B (Grammaire) : d) \emph{hará}
+Q120 B (Grammaire) : d) \emph{podremos}
+Q121 B (Grammaire) : c) \emph{fui}
+Q122 B (Grammaire) : b) \emph{hice}
+Q123 B (Grammaire) : c) \emph{¡No hables!}
+Q124 B (Grammaire) : b) \emph{tenga}
+Q125 B (Grammaire) : c) \emph{casita}
+Q126 B (Grammaire) : c) \emph{perrito}
+Q127 B (Grammaire) : a) \emph{por}
+Q128 B (Grammaire) : c) \emph{Desde... hasta}
+Q129 B (Phonologie et orthographe) : a) l'article « le »
+Q130 B (Phonologie et orthographe) : b) oui
+Q131 B (Phonologie et orthographe) : a) \emph{América}
+Q132 B (Phonologie et orthographe) : d) \emph{examen}
+Q97 C (Sport et société) : c) 1992
+Q98 C (Sport et société) : b) le championnat
+Q99 C (Voyages et exploration) : a) l'ouest
+Q100 C (Voyages et exploration) : b) la frontière
+Q101 C (Villes, villages, quartiers) : c) le bruit
+Q102 C (Villes, villages, quartiers) : c) le village
+Q103 C (Inventer, innover, créer) : b) le sous-marin
+Q104 C (Inventer, innover, créer) : c) l'autogire
+Q105 C (Inventer, innover, créer) : d) l'invention (l'objet inventé)
+Q106 C (Inventer, innover, créer) : a) créer
+Q107 C (Inventer, innover, créer) : a) espagnol
+Q108 C (Inventer, innover, créer) : c) le prix Nobel
+Q109 C (Langages et messages artistiques) : d) fresques murales (muralisme)
+Q110 C (Langages et messages artistiques) : b) au premier plan
+Q111 C (Langages et messages artistiques) : a) transmettre un message
+Q112 C (Langages et messages artistiques) : c) l'artiste engagé
+Q113 C (L'Andalousie, terre de merveilles) : b) ses oliviers et son huile d'olive
+Q114 C (L'Andalousie, terre de merveilles) : b) 8 provinces
+Q115 C (L'Andalousie, terre de merveilles) : a) Isabelle de Castille et Ferdinand d'Aragon
+Q116 C (L'Andalousie, terre de merveilles) : b) chrétiens, juifs et musulmans
+Q117 C (L'Andalousie, terre de merveilles) : b) des villages aux maisons blanchies à la chaux
+Q118 C (L'Andalousie, terre de merveilles) : a) l'UNESCO
+Q119 C (Grammaire) : d) \emph{habrá}
+Q120 C (Grammaire) : b) \emph{saldrás}
+Q121 C (Grammaire) : d) \emph{tuvo}
+Q122 C (Grammaire) : a) \emph{viajaron}
+Q123 C (Grammaire) : c) \emph{vengas}
+Q124 C (Grammaire) : b) \emph{coma}
+Q125 C (Grammaire) : a) \emph{vuelve a llover}
+Q126 C (Grammaire) : d) le tableau a été peint par Goya
+Q127 C (Grammaire) : a) \emph{en}
+Q128 C (Grammaire) : b) \emph{hacia}
+Q129 C (Phonologie et orthographe) : d) \emph{¡Qué bonito!}
+Q130 C (Phonologie et orthographe) : d) c'est un interrogatif
+Q131 C (Phonologie et orthographe) : b) \emph{nación}
+Q132 C (Phonologie et orthographe) : c) \emph{fácil}
+Q97 D (Sport et société) : a) marquer un but
+Q98 D (Sport et société) : c) l'égalité entre hommes et femmes dans le sport
+Q99 D (Voyages et exploration) : d) à l'est de l'Australie
+Q100 D (Voyages et exploration) : a) explorer
+Q101 D (Villes, villages, quartiers) : c) la pollution
+Q102 D (Villes, villages, quartiers) : c) à la campagne, on vit plus tranquillement
+Q103 D (Inventer, innover, créer) : d) une sucette
+Q104 D (Inventer, innover, créer) : d) inventer
+Q105 D (Inventer, innover, créer) : a) l'outil
+Q106 D (Inventer, innover, créer) : a) fonctionner
+Q107 D (Inventer, innover, créer) : d) le cerveau
+Q108 D (Inventer, innover, créer) : d) une femme scientifique
+Q109 D (Langages et messages artistiques) : a) à l'arrière-plan, au fond
+Q110 D (Langages et messages artistiques) : d) le peintre
+Q111 D (Langages et messages artistiques) : b) l'œuvre
+Q112 D (Langages et messages artistiques) : d) exprimer ses sentiments
+Q113 D (L'Andalousie, terre de merveilles) : a) Almería
+Q114 D (L'Andalousie, terre de merveilles) : a) du Maroc
+Q115 D (L'Andalousie, terre de merveilles) : a) le minaret d'une mosquée
+Q116 D (L'Andalousie, terre de merveilles) : b) la reprise de la péninsule par les royaumes chrétiens
+Q117 D (L'Andalousie, terre de merveilles) : d) \emph{las sevillanas}
+Q118 D (L'Andalousie, terre de merveilles) : a) le chant
+Q119 D (Grammaire) : d) \emph{diré}
+Q120 D (Grammaire) : c) \emph{iremos}
+Q121 D (Grammaire) : d) \emph{dije}
+Q122 D (Grammaire) : c) \emph{vivimos}
+Q123 D (Grammaire) : b) \emph{vaya}
+Q124 D (Grammaire) : a) \emph{¡No comas!}
+Q125 D (Grammaire) : d) un petit garçon
+Q126 D (Grammaire) : b) \emph{fueron}
+Q127 D (Grammaire) : a) \emph{cualquier}
+Q128 D (Grammaire) : c) \emph{hasta}
+Q129 D (Phonologie et orthographe) : d) plus, davantage
+Q130 D (Phonologie et orthographe) : a) monte à la fin
+Q131 D (Phonologie et orthographe) : a) \emph{luz}
+Q132 D (Phonologie et orthographe) : c) \emph{naciones}
