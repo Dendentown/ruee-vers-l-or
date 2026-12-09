@@ -1,0 +1,152 @@
+Q97 (Algèbre et géométrie) : a) $60$
+Q98 (Algèbre et géométrie) : b) $5\,040$
+Q99 (Algèbre et géométrie) : d) $1$
+Q100 (Algèbre et géométrie) : d) $\binom{10}{7}$
+Q101 (Algèbre et géométrie) : d) non coplanaires
+Q102 (Algèbre et géométrie) : c) une droite
+Q103 (Algèbre et géométrie) : d) $\begin{cases} x = 2 + 2t \\ y = -1 + 2t \\ z = -2 + 1t \end{cases}$
+Q104 (Algèbre et géométrie) : d) $\begin{cases} x = 3 + 0t \\ y = 1 - 2t \\ z = 0 - 2t \end{cases}$
+Q105 (Algèbre et géométrie) : c) $\dfrac{13}{5}$
+Q106 (Algèbre et géométrie) : d) $\dfrac{11}{7}$
+Q107 (Analyse) : a) $+\infty$
+Q108 (Analyse) : b) $0$ (gendarmes)
+Q109 (Analyse) : c) $0$
+Q110 (Analyse) : c) $+\infty$
+Q111 (Analyse) : d) convexe
+Q112 (Analyse) : c) convexe sur $\mathbb{R}$
+Q113 (Analyse) : b) au moins une solution dans $[0\,;\,2]$
+Q114 (Analyse) : d) strictement monotone
+Q115 (Analyse) : d) $0$
+Q116 (Analyse) : b) $1$
+Q117 (Analyse) : a) $+\infty$
+Q118 (Analyse) : d) $-\infty$
+Q119 (Analyse) : b) $\cos x$
+Q120 (Analyse) : b) $-\sin x$
+Q121 (Analyse) : d) $\int_1^5 f$
+Q122 (Analyse) : b) $2\int_a^b f + \int_a^b g$
+Q123 (Analyse) : b) $y(x) = e^{2x} - 2$
+Q124 (Analyse) : a) $y(x) = -1e^{-3x} + 2$
+Q125 (Probabilités) : b) $8$
+Q126 (Probabilités) : c) $9$
+Q127 (Probabilités) : a) $P(|X - E(X)| \geqslant \delta)$ par $\dfrac{V(X)}{\delta^2}$
+Q128 (Probabilités) : d) $0{,}25$
+Q129 (Probabilités) : a) deux issues
+Q130 (Probabilités) : b) identiques et indépendantes
+Q131 (Algorithmique et programmation) : d) $2$
+Q132 (Algorithmique et programmation) : d) $10^{-3}$
+Q133 (Vocabulaire ensembliste et logique) : d) l'initialisation et l'hérédité
+Q134 (Vocabulaire ensembliste et logique) : b) au premier rang $n_0$
+Q97 B (Algèbre et géométrie) : d) $128$
+Q98 B (Algèbre et géométrie) : a) $720$
+Q99 B (Algèbre et géométrie) : b) $\binom{6}{3}$
+Q100 B (Algèbre et géométrie) : b) $15$
+Q101 B (Algèbre et géométrie) : c) $\vec{w} = a\vec{u} + b\vec{v}$ pour des réels $a, b$ (avec $\vec{u}, \vec{v}$ non colinéaires)
+Q102 B (Algèbre et géométrie) : d) orthogonal à un vecteur normal du plan
+Q103 B (Algèbre et géométrie) : d) $\begin{cases} x = 3 + 2t \\ y = -1 - 2t \\ z = 2 - 1t \end{cases}$
+Q104 B (Algèbre et géométrie) : c) $\begin{cases} x = 2 + 0t \\ y = 1 + 2t \\ z = 1 - 1t \end{cases}$
+Q105 B (Algèbre et géométrie) : d) $\dfrac{2}{3}$
+Q106 B (Algèbre et géométrie) : a) $\dfrac{16}{7}$
+Q107 B (Analyse) : b) converge
+Q108 B (Analyse) : a) tend vers $+\infty$
+Q109 B (Analyse) : b) $3$
+Q110 B (Analyse) : d) une asymptote horizontale d'équation $y = 2$
+Q111 B (Analyse) : a) convexe sur $\mathbb{R}$
+Q112 B (Analyse) : d) concave sur $]0\,;\,+\infty[$
+Q113 B (Analyse) : d) continue sur l'intervalle
+Q114 B (Analyse) : c) une unique solution dans $]0\,;\,1[$
+Q115 B (Analyse) : b) $\ln 2 + \ln 3$
+Q116 B (Analyse) : d) $5$
+Q117 B (Analyse) : d) $0$
+Q118 B (Analyse) : d) $0$
+Q119 B (Analyse) : c) $3\cos(3x)$
+Q120 B (Analyse) : b) $-2\sin(2x + 1)$
+Q121 B (Analyse) : c) positive (c'est une aire)
+Q122 B (Analyse) : b) $0$
+Q123 B (Analyse) : c) $y(x) = -4e^{3x} + 2$
+Q124 B (Analyse) : c) $y(x) = -1e^{3x} + 2$
+Q125 B (Probabilités) : a) $2E(X) - 3E(Y)$
+Q126 B (Probabilités) : c) Bernoulli indépendantes de paramètre $p$
+Q127 B (Probabilités) : a) $0{,}25$
+Q128 B (Probabilités) : b) diminue
+Q129 B (Probabilités) : a) la loi binomiale $\mathcal{B}(n, p)$
+Q130 B (Probabilités) : d) $0{,}8^5$
+Q131 B (Algorithmique et programmation) : c) \texttt{while}
+Q132 B (Algorithmique et programmation) : b) la solution d'une équation différentielle
+Q133 B (Vocabulaire ensembliste et logique) : a) $P(n + 1)$
+Q134 B (Vocabulaire ensembliste et logique) : b) l'hypothèse de récurrence
+Q97 C (Algèbre et géométrie) : c) $12$
+Q98 C (Algèbre et géométrie) : c) $64$
+Q99 C (Algèbre et géométrie) : b) $n$
+Q100 C (Algèbre et géométrie) : c) $16$
+Q101 C (Algèbre et géométrie) : d) colinéaire à un vecteur normal du plan
+Q102 C (Algèbre et géométrie) : a) trois vecteurs non coplanaires
+Q103 C (Algèbre et géométrie) : a) $\begin{cases} x = 3 + 2t \\ y = 0 + 3t \\ z = -3 + 3t \end{cases}$
+Q104 C (Algèbre et géométrie) : c) $\begin{cases} x = 3 - 3t \\ y = -1 - 1t \\ z = 2 + 1t \end{cases}$
+Q105 C (Algèbre et géométrie) : d) $\dfrac{2}{3}$
+Q106 C (Algèbre et géométrie) : b) $\dfrac{5}{3}$
+Q107 C (Analyse) : a) converge vers une limite $\geqslant 0$
+Q108 C (Analyse) : c) $0$
+Q109 C (Analyse) : b) indéterminée qu'on lève en factorisant : $+\infty$
+Q110 C (Analyse) : b) $x = 3$
+Q111 C (Analyse) : a) au-dessus de ses tangentes
+Q112 C (Analyse) : b) $0$
+Q113 C (Analyse) : b) continue
+Q114 C (Analyse) : a) non
+Q115 C (Analyse) : d) $7$
+Q116 C (Analyse) : b) $\dfrac{1}{x}$
+Q117 C (Analyse) : d) $+\infty$
+Q118 C (Analyse) : a) $e^x$
+Q119 C (Analyse) : c) $1$
+Q120 C (Analyse) : b) $\sin x$
+Q121 C (Analyse) : a) $-\int_a^b f$
+Q122 C (Analyse) : d) $1$
+Q123 C (Analyse) : a) $y(x) = 7e^{2x} - 3$
+Q124 C (Analyse) : b) $y(x) = e^{-3x} - 3$
+Q125 C (Probabilités) : d) $\dfrac{V(X)}{n}$
+Q126 C (Probabilités) : d) $E(X)$
+Q127 C (Probabilités) : b) se rapproche de l'espérance quand $n$ devient grand
+Q128 C (Probabilités) : c) une majoration assez grossière
+Q129 C (Probabilités) : a) $3$
+Q130 C (Probabilités) : c) identiques et indépendants
+Q131 C (Algorithmique et programmation) : d) $f(x + h) \approx f(x) + h f'(x)$
+Q132 C (Algorithmique et programmation) : a) le triangle de Pascal
+Q133 C (Vocabulaire ensembliste et logique) : c) n'est pas valable
+Q134 C (Vocabulaire ensembliste et logique) : c) $1 + 2 + \ldots + n = \dfrac{n(n + 1)}{2}$ pour tout $n \geqslant 1$
+Q97 D (Algèbre et géométrie) : d) $32$
+Q98 D (Algèbre et géométrie) : d) $120$
+Q99 D (Algèbre et géométrie) : a) 1, 4, 6, 4, 1
+Q100 D (Algèbre et géométrie) : a) les parties à $k$ éléments d'un ensemble à $n$ éléments
+Q101 D (Algèbre et géométrie) : d) parallèles (ou confondus)
+Q102 D (Algèbre et géométrie) : d) perpendiculaires
+Q103 D (Algèbre et géométrie) : a) $\begin{cases} x = 3 - 3t \\ y = 2 - 3t \\ z = -2 - 3t \end{cases}$
+Q104 D (Algèbre et géométrie) : d) $\begin{cases} x = -3 + 1t \\ y = 3 - 1t \\ z = 1 + 3t \end{cases}$
+Q105 D (Algèbre et géométrie) : b) $\dfrac{4}{5}$
+Q106 D (Algèbre et géométrie) : d) $\dfrac{6}{5}$
+Q107 D (Analyse) : a) $+\infty$
+Q108 D (Analyse) : a) $0$
+Q109 D (Analyse) : a) $0$
+Q110 D (Analyse) : b) $\dfrac{\infty}{\infty}$
+Q111 D (Analyse) : d) croissante
+Q112 D (Analyse) : a) $e^x \geqslant x + 1$
+Q113 D (Analyse) : d) $f(\ell) = \ell$
+Q114 D (Analyse) : c) la dichotomie
+Q115 D (Analyse) : d) $x > 0$
+Q116 D (Analyse) : c) $\dfrac{1}{2}$
+Q117 D (Analyse) : b) $0$
+Q118 D (Analyse) : a) $\dfrac{u'}{u}$
+Q119 D (Analyse) : d) $-\cos x$
+Q120 D (Analyse) : b) $\pi$
+Q121 D (Analyse) : a) $F(b) - F(a)$
+Q122 D (Analyse) : c) $\int_a^b uv' = [uv]_a^b - \int_a^b u'v$
+Q123 D (Analyse) : d) $y(x) = 6e^{3x} - 3$
+Q124 D (Analyse) : a) $y(x) = 5e^{2x} - 1$
+Q125 D (Probabilités) : a) $36$
+Q126 D (Probabilités) : c) indépendantes
+Q127 D (Probabilités) : c) $1 - \dfrac{V(X)}{\delta^2}$
+Q128 D (Probabilités) : b) $2\,000$
+Q129 D (Probabilités) : a) $\dfrac{6}{16}$
+Q130 D (Probabilités) : c) $\binom{n}{k}$
+Q131 D (Algorithmique et programmation) : d) deux boucles imbriquées
+Q132 D (Algorithmique et programmation) : c) une somme d'aires de rectangles
+Q133 D (Vocabulaire ensembliste et logique) : b) $u_n \leqslant 2 \Rightarrow \dfrac{u_n + 2}{2} \leqslant 2$
+Q134 D (Vocabulaire ensembliste et logique) : c) pour tous les entiers à partir d'un rang
