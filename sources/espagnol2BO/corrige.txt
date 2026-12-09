@@ -1,0 +1,112 @@
+Q97 (Représentation de soi et rapport à autrui) : a) appartenir à un groupe
+Q98 (Représentation de soi et rapport à autrui) : b) la langue maternelle
+Q99 (Vivre entre générations) : d) les petits-enfants
+Q100 (Vivre entre générations) : d) le fossé des générations
+Q101 (Le passé dans le présent) : d) 1978
+Q102 (Le passé dans le présent) : c) 12 octobre
+Q103 (Défis et transitions) : d) le tourisme durable
+Q104 (Défis et transitions) : d) le surtourisme
+Q105 (Créer et recréer) : c) Velázquez
+Q106 (Créer et recréer) : d) volumineuses
+Q107 (Créer et recréer) : a) le podium, le défilé de mode
+Q108 (Créer et recréer) : b) couturier
+Q109 (Créer et recréer) : c) mexicaine
+Q110 (Créer et recréer) : c) pleure ses enfants perdus
+Q111 (L'Espagne au-delà des clichés) : d) 48 millions d'habitants
+Q112 (L'Espagne au-delà des clichés) : c) 17 communautés autonomes
+Q113 (L'Espagne au-delà des clichés) : b) \emph{los madrileños}
+Q114 (L'Espagne au-delà des clichés) : d) la Puerta del Sol
+Q115 (L'Espagne au-delà des clichés) : d) une buvette de plage
+Q116 (L'Espagne au-delà des clichés) : b) la Galice
+Q117 (Grammaire) : a) \emph{me gustaría}
+Q118 (Grammaire) : d) \emph{tendría}
+Q119 (Grammaire) : b) je continue à étudier l'espagnol
+Q120 (Grammaire) : b) cela fait deux ans que je vis ici
+Q121 (Grammaire) : d) \emph{¡Hablad!}
+Q122 (Grammaire) : b) \emph{¡Entre, señor!}
+Q123 (Phonologie et orthographe) : b) \emph{día}
+Q124 (Phonologie et orthographe) : a) \emph{país}
+Q97 B (Représentation de soi et rapport à autrui) : b) la fierté
+Q98 B (Représentation de soi et rapport à autrui) : c) les racines
+Q99 B (Vivre entre générations) : a) les arrière-grands-parents
+Q100 B (Vivre entre générations) : d) s'occuper des personnes âgées
+Q101 B (Le passé dans le présent) : a) 16 septembre
+Q102 B (Le passé dans le présent) : b) Miguel Hidalgo
+Q103 B (Défis et transitions) : d) la jeunesse engagée
+Q104 B (Défis et transitions) : d) des mobilisations pour le climat
+Q105 B (Créer et recréer) : d) colombien
+Q106 B (Créer et recréer) : b) réinterpréter une œuvre
+Q107 B (Créer et recréer) : d) Inditex
+Q108 B (Créer et recréer) : a) coudre
+Q109 B (Créer et recréer) : b) une cité d'or mythique
+Q110 B (Créer et recréer) : b) légendes et poèmes (\emph{Leyendas, Rimas})
+Q111 B (L'Espagne au-delà des clichés) : c) la Galice
+Q112 B (L'Espagne au-delà des clichés) : d) l'euskera
+Q113 B (L'Espagne au-delà des clichés) : d) le Prado
+Q114 B (L'Espagne au-delà des clichés) : c) un grand parc de Madrid
+Q115 B (L'Espagne au-delà des clichés) : d) la Méditerranée
+Q116 B (L'Espagne au-delà des clichés) : a) l'Atlantique
+Q117 B (Grammaire) : b) \emph{haría}
+Q118 B (Grammaire) : a) \emph{deberías estudiar}
+Q119 B (Grammaire) : b) je viens d'arriver
+Q120 B (Grammaire) : d) j'ai arrêté de fumer
+Q121 B (Grammaire) : a) \emph{¡No comáis!}
+Q122 B (Grammaire) : d) \emph{¡Vamos!}
+Q123 B (Phonologie et orthographe) : d) \emph{río}
+Q124 B (Phonologie et orthographe) : c) une diphtongue
+Q97 C (Représentation de soi et rapport à autrui) : b) une double identité
+Q98 C (Représentation de soi et rapport à autrui) : d) le bilinguisme
+Q99 C (Vivre entre générations) : d) les liens familiaux
+Q100 C (Vivre entre générations) : d) transmettre des valeurs
+Q101 C (Le passé dans le présent) : c) 6 décembre
+Q102 C (Le passé dans le présent) : b) le récit national
+Q103 C (Défis et transitions) : c) un huitième (environ 12 %)
+Q104 C (Défis et transitions) : b) à la campagne
+Q105 C (Créer et recréer) : c) la version
+Q106 C (Créer et recréer) : c) s'inspirer de
+Q107 C (Créer et recréer) : a) le tissu
+Q108 C (Créer et recréer) : c) la fast fashion
+Q109 C (Créer et recréer) : a) la légende
+Q110 C (Créer et recréer) : b) le fantôme
+Q111 C (L'Espagne au-delà des clichés) : a) le cliché
+Q112 C (L'Espagne au-delà des clichés) : d) rompre avec les stéréotypes
+Q113 C (L'Espagne au-delà des clichés) : c) Philippe II
+Q114 C (L'Espagne au-delà des clichés) : b) le Santiago Bernabéu
+Q115 C (L'Espagne au-delà des clichés) : a) le port
+Q116 C (L'Espagne au-delà des clichés) : b) la pêche (activité)
+Q117 C (Grammaire) : c) \emph{podría}
+Q118 C (Grammaire) : c) \emph{¿Podría ayudarme?}
+Q119 C (Grammaire) : b) la situation s'améliore peu à peu
+Q120 C (Grammaire) : c) \emph{vuelve a trabajar}
+Q121 C (Grammaire) : d) \emph{¡Siéntense!}
+Q122 C (Grammaire) : a) \emph{¡Escribid!}
+Q123 C (Phonologie et orthographe) : a) un hiatus (\emph{dí-a})
+Q124 C (Phonologie et orthographe) : c) \emph{policía}
+Q97 D (Représentation de soi et rapport à autrui) : d) je parle avec l'accent andalou
+Q98 D (Représentation de soi et rapport à autrui) : b) le regard des autres
+Q99 D (Vivre entre générations) : a) des jeunes et des personnes âgées seules
+Q100 D (Vivre entre générations) : c) le troisième âge
+Q101 D (Le passé dans le présent) : b) l'arrivée de Colomb en Amérique (1492)
+Q102 D (Le passé dans le présent) : b) 1812
+Q103 D (Défis et transitions) : a) la ville de demain
+Q104 D (Défis et transitions) : b) l'impact environnemental
+Q105 D (Créer et recréer) : b) \emph{Don Quijote de la Mancha}
+Q106 D (Créer et recréer) : a) la parodie
+Q107 D (Créer et recréer) : d) vénézuélienne
+Q108 D (Créer et recréer) : b) le créateur, le designer
+Q109 D (Créer et recréer) : d) les chèvres
+Q110 D (Créer et recréer) : a) commencer un conte
+Q111 D (L'Espagne au-delà des clichés) : c) les îles Canaries
+Q112 D (L'Espagne au-delà des clichés) : b) andalouse
+Q113 D (L'Espagne au-delà des clichés) : a) 3,4 millions d'habitants
+Q114 D (L'Espagne au-delà des clichés) : d) le Manzanares
+Q115 D (L'Espagne au-delà des clichés) : a) Catalogne
+Q116 D (L'Espagne au-delà des clichés) : b) la houle, les vagues
+Q117 D (Grammaire) : d) \emph{dirían}
+Q118 D (Grammaire) : d) \emph{saldríamos}
+Q119 D (Grammaire) : b) cela fait des mois que je te le dis
+Q120 D (Grammaire) : c) \emph{sigue lloviendo}
+Q121 D (Grammaire) : a) \emph{¡No salgan!}
+Q122 D (Grammaire) : c) \emph{¡Cantemos!}
+Q123 D (Phonologie et orthographe) : d) 2 (\emph{ciu-dad})
+Q124 D (Phonologie et orthographe) : a) \emph{río}
