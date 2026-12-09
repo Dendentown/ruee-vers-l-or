@@ -1,0 +1,120 @@
+Q97 (Espace privé et espace public) : a) 1931
+Q98 (Espace privé et espace public) : b) le droit de vote des femmes
+Q99 (Espace privé et espace public) : d) les régions rurales dépeuplées de l'intérieur
+Q100 (Espace privé et espace public) : d) le dépeuplement
+Q101 (Espace privé et espace public) : d) la vie intime, l'intimité
+Q102 (Espace privé et espace public) : c) le droit à l'oubli
+Q103 (Territoire et mémoire) : d) 2022
+Q104 (Territoire et mémoire) : d) les petits-enfants volés sous la dictature argentine
+Q105 (Fictions et réalités) : c) Guillermo del Toro
+Q106 (Fictions et réalités) : d) argentin
+Q107 (Enjeux et formes de la communication) : a) la publicité, l'annonce
+Q108 (Enjeux et formes de la communication) : b) la marque
+Q109 (Enjeux et formes de la communication) : c) enceinte
+Q110 (Enjeux et formes de la communication) : c) enrhumé
+Q111 (Citoyenneté et mondes virtuels) : d) les cours en ligne
+Q112 (Citoyenneté et mondes virtuels) : c) l'apprentissage des compétences numériques
+Q113 (La richesse des métissages) : b) le métissage
+Q114 (La richesse des métissages) : d) Cuba
+Q115 (La richesse des métissages) : d) Mexique
+Q116 (La richesse des métissages) : b) des cultes africains (yorubas)
+Q117 (La richesse des métissages) : a) 1713
+Q118 (La richesse des métissages) : d) amérindienne (taïno)
+Q119 (Grammaire et lexique) : b) une action (voix passive)
+Q120 (Grammaire et lexique) : b) un état, un résultat
+Q121 (Grammaire et lexique) : d) un claquement de porte
+Q122 (Grammaire et lexique) : b) une masure, une maison misérable
+Q123 (Grammaire et lexique) : b) \emph{si hubiera estudiado, habría aprobado}
+Q124 (Grammaire et lexique) : a) \emph{le pedí que viniera}
+Q125 (Phonologie et orthographe) : b) \emph{busqué}
+Q126 (Phonologie et orthographe) : c) \emph{llegué}
+Q97 B (Espace privé et espace public) : a) Argentine (2015)
+Q98 B (Espace privé et espace public) : d) les violences faites aux femmes (féminicides)
+Q99 B (Espace privé et espace public) : a) l'embourgeoisement d'un quartier populaire
+Q100 B (Espace privé et espace public) : b) la promenade
+Q101 B (Espace privé et espace public) : d) le cyberharcèlement
+Q102 B (Espace privé et espace public) : d) s'exposer
+Q103 B (Territoire et mémoire) : d) les personnes disparues sous les dictatures
+Q104 B (Territoire et mémoire) : b) des fosses communes
+Q105 B (Fictions et réalités) : d) Julio Cortázar
+Q106 B (Fictions et réalités) : a) Carlos Ruiz Zafón
+Q107 B (Enjeux et formes de la communication) : b) persuader
+Q108 B (Enjeux et formes de la communication) : b) la cible, le public visé
+Q109 B (Enjeux et formes de la communication) : c) le succès
+Q110 B (Enjeux et formes de la communication) : d) long
+Q111 B (Citoyenneté et mondes virtuels) : d) la déconnexion numérique
+Q112 B (Citoyenneté et mondes virtuels) : c) l'écran
+Q113 B (La richesse des métissages) : d) Río de la Plata (Buenos Aires, Montevideo)
+Q114 B (La richesse des métissages) : a) colombienne
+Q115 B (La richesse des métissages) : b) du Soleil inca
+Q116 B (La richesse des métissages) : a) 24 juin
+Q117 B (La richesse des métissages) : b) l'arabe
+Q118 B (La richesse des métissages) : d) d'espagnol et d'anglais
+Q119 B (Grammaire et lexique) : a) \emph{el puente fue construido en 1900}
+Q120 B (Grammaire et lexique) : d) \emph{se votó la ley}
+Q121 B (Grammaire et lexique) : d) un grand coup
+Q122 B (Grammaire et lexique) : c) familière ou péjorative (très grand, costaud)
+Q123 B (Grammaire et lexique) : b) \emph{hubiera visto}
+Q124 B (Grammaire et lexique) : d) \emph{si hubiera venido, lo habríamos visto}
+Q125 B (Phonologie et orthographe) : d) \emph{empecé}
+Q126 B (Phonologie et orthographe) : d) \emph{cojo}
+Q97 C (Espace privé et espace public) : c) la parité
+Q98 C (Espace privé et espace public) : b) l'écart de salaire
+Q99 C (Espace privé et espace public) : c) le cœur de la vie sociale
+Q100 C (Espace privé et espace public) : b) les fêtes du village
+Q101 C (Espace privé et espace public) : c) l'empreinte numérique
+Q102 C (Espace privé et espace public) : c) la vie privée
+Q103 C (Territoire et mémoire) : a) 1976 à 1983
+Q104 C (Territoire et mémoire) : c) 2007
+Q105 C (Fictions et réalités) : a) le labyrinthe
+Q106 C (Fictions et réalités) : b) l'après-guerre civile espagnole
+Q107 C (Enjeux et formes de la communication) : a) le consommateur
+Q108 C (Enjeux et formes de la communication) : d) le slogan
+Q109 C (Enjeux et formes de la communication) : c) le doublage
+Q110 C (Enjeux et formes de la communication) : b) les sous-titres
+Q111 C (Citoyenneté et mondes virtuels) : a) l'enseignement à distance
+Q112 C (Citoyenneté et mondes virtuels) : b) télécharger une application
+Q113 C (La richesse des métissages) : c) européenne et amérindienne
+Q114 C (La richesse des métissages) : c) espagnoles et africaines
+Q115 C (La richesse des métissages) : b) le mélange de croyances religieuses
+Q116 C (La richesse des métissages) : c) 1531
+Q117 C (La richesse des métissages) : d) du quechua
+Q118 C (La richesse des métissages) : a) un anglicisme
+Q119 C (Grammaire et lexique) : a) \emph{aquí se venden los libros}
+Q120 C (Grammaire et lexique) : c) \emph{los cuadros fueron pintados por Goya}
+Q121 C (Grammaire et lexique) : d) un homme grand et fort
+Q122 C (Grammaire et lexique) : b) la petitesse ou l'affection
+Q123 C (Grammaire et lexique) : a) il m'a dit de le faire
+Q124 C (Grammaire et lexique) : c) \emph{quería que nos fuéramos}
+Q125 C (Phonologie et orthographe) : b) \emph{venzo}
+Q126 C (Phonologie et orthographe) : b) \emph{averigüé}
+Q97 D (Espace privé et espace public) : a) la journée des droits des femmes (8 mars)
+Q98 D (Espace privé et espace public) : b) le foyer et la famille
+Q99 D (Espace privé et espace public) : b) le voisin
+Q100 D (Espace privé et espace public) : a) la vie commune entre voisins
+Q101 D (Espace privé et espace public) : d) publier / mettre en ligne une photo
+Q102 D (Espace privé et espace public) : b) l'abonné (followers)
+Q103 D (Territoire et mémoire) : d) la mémoire historique
+Q104 D (Territoire et mémoire) : a) exhumer, déterrer
+Q105 D (Fictions et réalités) : c) le roman historique
+Q106 D (Fictions et réalités) : b) le monde imaginaire
+Q107 D (Enjeux et formes de la communication) : a) la publicité mensongère
+Q108 D (Enjeux et formes de la communication) : d) le destinataire
+Q109 D (Enjeux et formes de la communication) : a) la nuance
+Q110 D (Enjeux et formes de la communication) : b) la traduction mot à mot
+Q111 D (Citoyenneté et mondes virtuels) : d) la dépendance aux écrans
+Q112 D (Citoyenneté et mondes virtuels) : d) l'apprentissage autonome
+Q113 D (La richesse des métissages) : b) le mélange des cultures
+Q114 D (La richesse des métissages) : c) l'héritage africain
+Q115 D (La richesse des métissages) : a) des divinités d'origine africaine
+Q116 D (La richesse des métissages) : c) Juan Diego, un indigène
+Q117 D (La richesse des métissages) : d) les académies des pays hispanophones
+Q118 D (La richesse des métissages) : a) les États-Unis
+Q119 D (Grammaire et lexique) : c) \emph{por}
+Q120 D (Grammaire et lexique) : c) \emph{la tienda está abierta}
+Q121 D (Grammaire et lexique) : d) un coup de coude
+Q122 D (Grammaire et lexique) : d) une chambre minable
+Q123 D (Grammaire et lexique) : a) \emph{habría hecho}
+Q124 D (Grammaire et lexique) : a) \emph{si me lo hubieras dicho, habría venido}
+Q125 D (Phonologie et orthographe) : d) \emph{toque}
+Q126 D (Phonologie et orthographe) : d) \emph{pague}
