@@ -1,0 +1,352 @@
+Q97 (Nombres et calculs, algèbre) : a) irrationnel
+Q98 (Nombres et calculs, algèbre) : b) $\mathbb{R}$ mais pas à $\mathbb{Q}$
+Q99 (Nombres et calculs, algèbre) : d) $9$
+Q100 (Nombres et calculs, algèbre) : d) $16$
+Q101 (Nombres et calculs, algèbre) : d) $1{,}73 < \sqrt{3} < 1{,}74$
+Q102 (Nombres et calculs, algèbre) : c) $2{,}2 < \sqrt{5} < 2{,}3$
+Q103 (Nombres et calculs, algèbre) : d) $5$
+Q104 (Nombres et calculs, algèbre) : d) $|a|$
+Q105 (Nombres et calculs, algèbre) : c) $>$
+Q106 (Nombres et calculs, algèbre) : d) $<$
+Q107 (Nombres et calculs, algèbre) : a) $]-6\,;\,2[$
+Q108 (Nombres et calculs, algèbre) : b) $\{-3\,;\,-1\}$
+Q109 (Nombres et calculs, algèbre) : c) $(k + k')a$, donc un multiple de $a$
+Q110 (Nombres et calculs, algèbre) : c) $2(2k^2 + 2k) + 1$, donc impair
+Q111 (Géométrie) : d) $(MH) \perp (d)$
+Q112 (Géométrie) : c) le plus proche de M
+Q113 (Géométrie) : b) $(18\,;\,24)$
+Q114 (Géométrie) : d) $(20\,;\,48)$
+Q115 (Géométrie) : d) $1$
+Q116 (Géométrie) : b) $0{,}8$
+Q117 (Géométrie) : a) $y = 2x - 7$
+Q118 (Géométrie) : d) $y = 2x - 3$
+Q119 (Géométrie) : b) sécantes (pentes différentes)
+Q120 (Géométrie) : b) parallèles (même pente)
+Q121 (Géométrie) : d) non, $\det(\overrightarrow{AB}, \overrightarrow{AC}) \neq 0$
+Q122 (Géométrie) : b) non, $\det(\overrightarrow{AB}, \overrightarrow{AC}) \neq 0$
+Q123 (Fonctions) : b) $\mathbb{R} \setminus \{0\}$
+Q124 (Fonctions) : a) $[0\,;\,+\infty[$
+Q125 (Fonctions) : b) une hyperbole
+Q126 (Fonctions) : c) d'un V
+Q127 (Fonctions) : a) paire
+Q128 (Fonctions) : d) impaire
+Q129 (Fonctions) : a) $x = -3$
+Q130 (Fonctions) : b) $f(-3) \leqslant f(5)$
+Q131 (Fonctions) : d) positif avant $-1$, négatif après
+Q132 (Fonctions) : d) positif avant $5$, négatif après
+Q133 (Statistiques et probabilités) : d) $21$
+Q134 (Statistiques et probabilités) : b) $32$
+Q135 (Statistiques et probabilités) : d) la dispersion autour de la moyenne
+Q136 (Statistiques et probabilités) : a) nul
+Q137 (Statistiques et probabilités) : b) $21{,}7$
+Q138 (Statistiques et probabilités) : b) $[10\,;\,20[$
+Q139 (Statistiques et probabilités) : c) $\dfrac{8}{20}$
+Q140 (Statistiques et probabilités) : d) $\dfrac{7}{22}$
+Q141 (Statistiques et probabilités) : d) probabilité de B sachant A
+Q142 (Statistiques et probabilités) : c) $\dfrac{P(A \cap B)}{P(A)}$
+Q143 (Statistiques et probabilités) : d) $0{,}1$
+Q144 (Statistiques et probabilités) : a) $0{,}05$
+Q145 (Vocabulaire ensembliste et logique) : b) $3 \in \mathbb{N}$
+Q146 (Vocabulaire ensembliste et logique) : a) $\mathbb{N} \subset \mathbb{Z}$
+Q147 (Vocabulaire ensembliste et logique) : b) $6$
+Q148 (Vocabulaire ensembliste et logique) : d) $4$
+Q149 (Vocabulaire ensembliste et logique) : a) fausse
+Q150 (Vocabulaire ensembliste et logique) : d) vraie
+Q151 (Vocabulaire ensembliste et logique) : d) « si $x^2 = 4$, alors $x = 2$ »
+Q152 (Vocabulaire ensembliste et logique) : c) « si $x^2 \neq 4$, alors $x \neq 2$ »
+Q153 (Vocabulaire ensembliste et logique) : b) vraie
+Q154 (Vocabulaire ensembliste et logique) : d) $x = 0{,}5$
+Q155 (Vocabulaire ensembliste et logique) : d) le cas $n$ pair et le cas $n$ impair
+Q156 (Vocabulaire ensembliste et logique) : d) supposer le contraire de ce qu'on veut prouver
+Q157 (Algorithmique et programmation) : c) flottant (float)
+Q158 (Algorithmique et programmation) : b) entier (int)
+Q159 (Algorithmique et programmation) : c) $24$
+Q160 (Algorithmique et programmation) : b) $16$
+Q161 (Algorithmique et programmation) : c) $2$
+Q162 (Algorithmique et programmation) : c) $10$
+Q163 (Algorithmique et programmation) : a) $64$
+Q164 (Algorithmique et programmation) : c) $5$
+Q165 (Algorithmique et programmation) : a) \texttt{def}
+Q166 (Algorithmique et programmation) : b) \texttt{return}
+Q167 (Algorithmique et programmation) : a) un entier aléatoire entre 1 et 6 inclus
+Q168 (Algorithmique et programmation) : d) un flottant aléatoire dans [0 ; 1[
+Q169 (Automatismes) : c) positive, donc le premier est plus grand
+Q170 (Automatismes) : b) négative, donc le premier est plus petit
+Q171 (Automatismes) : a) $0{,}0051\text{ m}^2$
+Q172 (Automatismes) : b) $0{,}0018\text{ m}^2$
+Q173 (Automatismes) : c) $450\,000$
+Q174 (Automatismes) : c) $240\,000$
+Q175 (Automatismes) : b) $R = \dfrac{U}{I}$
+Q176 (Automatismes) : c) $h = \dfrac{2A}{b}$
+Q177 (Automatismes) : d) $x = 5$
+Q178 (Automatismes) : a) $x < 3$
+Q179 (Automatismes) : a) $250$
+Q180 (Automatismes) : c) $375$
+Q181 (Automatismes) : d) $\dfrac{9}{12}$
+Q182 (Automatismes) : b) $\dfrac{6}{8}$
+Q183 (Automatismes) : a) $20\,\%$
+Q184 (Automatismes) : c) $180^{\circ}$
+Q97 B (Nombres et calculs, algèbre) : b) $\mathbb{Q}$ mais pas à $\mathbb{D}$
+Q98 B (Nombres et calculs, algèbre) : b) $\mathbb{Z}$ mais pas à $\mathbb{N}$
+Q99 B (Nombres et calculs, algèbre) : a) $5$
+Q100 B (Nombres et calculs, algèbre) : b) $4$
+Q101 B (Nombres et calculs, algèbre) : b) $0{,}3 < \dfrac{1}{3} < 0{,}4$
+Q102 B (Nombres et calculs, algèbre) : a) $1{,}4 < \sqrt{2} < 1{,}5$
+Q103 B (Nombres et calculs, algèbre) : d) $5$
+Q104 B (Nombres et calculs, algèbre) : b) $10$
+Q105 B (Nombres et calculs, algèbre) : d) $a + c < b + d$
+Q106 B (Nombres et calculs, algèbre) : a) $< -2$
+Q107 B (Nombres et calculs, algèbre) : c) $]-3\,;\,5[$
+Q108 B (Nombres et calculs, algèbre) : b) $\{-5\,;\,-1\}$
+Q109 B (Nombres et calculs, algèbre) : a) impair
+Q110 B (Nombres et calculs, algèbre) : d) paire
+Q111 B (Géométrie) : a) la longueur MH, H projeté orthogonal de M
+Q112 B (Géométrie) : b) le pied de la hauteur issue de A
+Q113 B (Géométrie) : d) $(-12\,;\,16)$
+Q114 B (Géométrie) : d) $10$
+Q115 B (Géométrie) : b) $\dfrac{12}{13}$
+Q116 B (Géométrie) : c) le théorème de Pythagore
+Q117 B (Géométrie) : a) $(-1\,;\,2)$
+Q118 B (Géométrie) : c) $y = 3x + 8$
+Q119 B (Géométrie) : d) parallèles (même pente)
+Q120 B (Géométrie) : a) parallèles (même pente)
+Q121 B (Géométrie) : c) non, $\det(\overrightarrow{AB}, \overrightarrow{AC}) \neq 0$
+Q122 B (Géométrie) : c) non, $\det(\overrightarrow{AB}, \overrightarrow{AC}) \neq 0$
+Q123 B (Fonctions) : d) $\mathbb{R} \setminus \{2\}$
+Q124 B (Fonctions) : d) $\mathbb{R}$
+Q125 B (Fonctions) : a) croissante sur $[0\,;\,+\infty[$
+Q126 B (Fonctions) : a) croissante sur $\mathbb{R}$
+Q127 B (Fonctions) : d) impaire
+Q128 B (Fonctions) : d) paire
+Q129 B (Fonctions) : a) elle est décroissante
+Q130 B (Fonctions) : d) $f(-1) \leqslant f(4)$
+Q131 B (Fonctions) : b) positif avant $3$, négatif après
+Q132 B (Fonctions) : d) négatif avant $6$, positif après
+Q133 B (Statistiques et probabilités) : a) $21$
+Q134 B (Statistiques et probabilités) : a) $28$
+Q135 B (Statistiques et probabilités) : a) plus dispersée
+Q136 B (Statistiques et probabilités) : b) ne change pas
+Q137 B (Statistiques et probabilités) : d) $21{,}2$
+Q138 B (Statistiques et probabilités) : a) $[20\,;\,30[$
+Q139 B (Statistiques et probabilités) : d) $\dfrac{29}{61}$
+Q140 B (Statistiques et probabilités) : c) $\dfrac{6}{28}$
+Q141 B (Statistiques et probabilités) : d) $0{,}2$
+Q142 B (Statistiques et probabilités) : c) $1$
+Q143 B (Statistiques et probabilités) : b) diminue
+Q144 B (Statistiques et probabilités) : a) se rapproche de la probabilité
+Q145 B (Vocabulaire ensembliste et logique) : d) $\mathbb{Z}$ mais pas à $\mathbb{N}$
+Q146 B (Vocabulaire ensembliste et logique) : b) $\varnothing$
+Q147 B (Vocabulaire ensembliste et logique) : a) $(2\,;\,3)$
+Q148 B (Vocabulaire ensembliste et logique) : c) $\{1,\ldots,6\} \times \{1,\ldots,6\}$
+Q149 B (Vocabulaire ensembliste et logique) : d) $x \leqslant 3$
+Q150 B (Vocabulaire ensembliste et logique) : a) « il ne pleut pas ou il ne fait pas froid »
+Q151 B (Vocabulaire ensembliste et logique) : a) fausse ($x = -2$)
+Q152 B (Vocabulaire ensembliste et logique) : c) toujours vraies ou fausses ensemble
+Q153 B (Vocabulaire ensembliste et logique) : c) vraie ($x = \sqrt{2}$)
+Q154 B (Vocabulaire ensembliste et logique) : b) fausse
+Q155 B (Vocabulaire ensembliste et logique) : a) $\sqrt{2}$ est irrationnel
+Q156 B (Vocabulaire ensembliste et logique) : c) impair
+Q157 B (Algorithmique et programmation) : d) booléen (bool)
+Q158 B (Algorithmique et programmation) : c) chaîne de caractères (str)
+Q159 B (Algorithmique et programmation) : b) $6$
+Q160 B (Algorithmique et programmation) : c) $7$
+Q161 B (Algorithmique et programmation) : d) $16$
+Q162 B (Algorithmique et programmation) : b) $22$
+Q163 B (Algorithmique et programmation) : b) $128$
+Q164 B (Algorithmique et programmation) : b) $4$
+Q165 B (Algorithmique et programmation) : a) $11$
+Q166 B (Algorithmique et programmation) : b) $15$
+Q167 B (Algorithmique et programmation) : c) \texttt{randint(0, 1)}
+Q168 B (Algorithmique et programmation) : a) $0{,}3$
+Q169 B (Automatismes) : c) positive, donc le premier est plus grand
+Q170 B (Automatismes) : a) positive, donc le premier est plus grand
+Q171 B (Automatismes) : b) $126\text{ km/h}$
+Q172 B (Automatismes) : a) $118{,}8\text{ km/h}$
+Q173 B (Automatismes) : d) $240\,000$
+Q174 B (Automatismes) : a) $400$
+Q175 B (Automatismes) : d) $r = \dfrac{C}{2\pi}$
+Q176 B (Automatismes) : d) $m = \dfrac{E}{c^2}$
+Q177 B (Automatismes) : b) $x < 8$
+Q178 B (Automatismes) : a) $x < 3$
+Q179 B (Automatismes) : a) $400$
+Q180 B (Automatismes) : b) $800$
+Q181 B (Automatismes) : c) $\dfrac{3}{4}$
+Q182 B (Automatismes) : b) $\dfrac{5}{12}$
+Q183 B (Automatismes) : a) deux variables pour chaque individu
+Q184 B (Automatismes) : c) plus dispersée
+Q97 C (Nombres et calculs, algèbre) : b) $\mathbb{D}$
+Q98 C (Nombres et calculs, algèbre) : b) $\mathbb{N}$
+Q99 C (Nombres et calculs, algèbre) : a) $27$
+Q100 C (Nombres et calculs, algèbre) : c) $5$
+Q101 C (Nombres et calculs, algèbre) : d) $0{,}2 < \dfrac{2}{7} < 0{,}3$
+Q102 C (Nombres et calculs, algèbre) : c) $0{,}28 < \dfrac{2}{7} < 0{,}29$
+Q103 C (Nombres et calculs, algèbre) : c) $\dfrac{7}{2}$
+Q104 C (Nombres et calculs, algèbre) : c) $\sqrt{a + b} < \sqrt{a} + \sqrt{b}$
+Q105 C (Nombres et calculs, algèbre) : a) $3$ et $7$
+Q106 C (Nombres et calculs, algèbre) : d) $-2$ et $1$
+Q107 C (Nombres et calculs, algèbre) : c) $\{-2\,;\,-1\}$
+Q108 C (Nombres et calculs, algèbre) : a) $]-1\,;\,5[$
+Q109 C (Nombres et calculs, algèbre) : c) $3$
+Q110 C (Nombres et calculs, algèbre) : a) $a$ divise $c$
+Q111 C (Géométrie) : a) M lui-même
+Q112 C (Géométrie) : c) $(3\,;\,0)$
+Q113 C (Géométrie) : d) $(8\,;\,8)$
+Q114 C (Géométrie) : d) $(6\,;\,6)$
+Q115 C (Géométrie) : a) $\dfrac{1}{2}$
+Q116 C (Géométrie) : a) $\dfrac{1}{2}$
+Q117 C (Géométrie) : b) $3$
+Q118 C (Géométrie) : c) $y = -2x + 4$
+Q119 C (Géométrie) : a) sécantes (pentes différentes)
+Q120 C (Géométrie) : c) sécantes (pentes différentes)
+Q121 C (Géométrie) : a) oui, $\det(\overrightarrow{AB}, \overrightarrow{AC}) = 0$
+Q122 C (Géométrie) : b) non, $\det(\overrightarrow{AB}, \overrightarrow{AC}) \neq 0$
+Q123 C (Fonctions) : d) $[5\,;\,+\infty[$
+Q124 C (Fonctions) : a) $\mathbb{R}$
+Q125 C (Fonctions) : d) décroissante sur $]0\,;\,+\infty[$
+Q126 C (Fonctions) : c) $x^3 \leqslant x^2$
+Q127 C (Fonctions) : b) ni paire ni impaire
+Q128 C (Fonctions) : b) à l'axe des ordonnées
+Q129 C (Fonctions) : b) $f(-5) \leqslant f(5)$
+Q130 C (Fonctions) : a) elle est décroissante
+Q131 C (Fonctions) : b) négatif avant $-1$, positif après
+Q132 C (Fonctions) : c) négatif avant $-5$, positif après
+Q133 C (Statistiques et probabilités) : b) $31$
+Q134 C (Statistiques et probabilités) : a) $19$
+Q135 C (Statistiques et probabilités) : c) est multiplié par 2
+Q136 C (Statistiques et probabilités) : c) non
+Q137 C (Statistiques et probabilités) : a) $[0\,;\,10[$
+Q138 C (Statistiques et probabilités) : d) $18{,}3$
+Q139 C (Statistiques et probabilités) : c) $\dfrac{21}{52}$
+Q140 C (Statistiques et probabilités) : c) $\dfrac{24}{29}$
+Q141 C (Statistiques et probabilités) : b) multipliant les probabilités des branches
+Q142 C (Statistiques et probabilités) : c) non, ce sont deux probabilités différentes
+Q143 C (Statistiques et probabilités) : c) la fréquence observée sur un échantillon
+Q144 C (Statistiques et probabilités) : d) $0{,}4$ et $0{,}6$
+Q145 C (Vocabulaire ensembliste et logique) : c) $\{3, 4, 5\}$
+Q146 C (Vocabulaire ensembliste et logique) : a) $\{1, 3, 5\}$
+Q147 C (Vocabulaire ensembliste et logique) : d) $36$
+Q148 C (Vocabulaire ensembliste et logique) : a) non, l'ordre compte
+Q149 C (Vocabulaire ensembliste et logique) : a) « $x \neq 0$ et $y \neq 0$ »
+Q150 C (Vocabulaire ensembliste et logique) : d) un énoncé qui est soit vrai, soit faux
+Q151 C (Vocabulaire ensembliste et logique) : d) fausse
+Q152 C (Vocabulaire ensembliste et logique) : a) vraie
+Q153 C (Vocabulaire ensembliste et logique) : c) « il existe $x$ tel que $f(x) \leqslant 0$ »
+Q154 C (Vocabulaire ensembliste et logique) : d) donner l'exemple 2
+Q155 C (Vocabulaire ensembliste et logique) : c) couvrir toutes les possibilités
+Q156 C (Vocabulaire ensembliste et logique) : b) $x \geqslant 0$ et $x < 0$
+Q157 C (Algorithmique et programmation) : b) flottant (3.5)
+Q158 C (Algorithmique et programmation) : a) $3$
+Q159 C (Algorithmique et programmation) : d) $8$
+Q160 C (Algorithmique et programmation) : b) $22$
+Q161 C (Algorithmique et programmation) : c) $16$
+Q162 C (Algorithmique et programmation) : b) $12$
+Q163 C (Algorithmique et programmation) : b) $15$
+Q164 C (Algorithmique et programmation) : a) $21$
+Q165 C (Algorithmique et programmation) : c) \texttt{False}
+Q166 C (Algorithmique et programmation) : d) un ou plusieurs arguments
+Q167 C (Algorithmique et programmation) : c) une fréquence observée de 6
+Q168 C (Algorithmique et programmation) : c) \texttt{for i in range(1000):}
+Q169 C (Automatismes) : d) $23 > 7$
+Q170 C (Automatismes) : b) négative, donc le premier est plus petit
+Q171 C (Automatismes) : b) $21{,}6\text{ km/h}$
+Q172 C (Automatismes) : c) $1{,}4\text{ kg}$
+Q173 C (Automatismes) : c) $320\,000$
+Q174 C (Automatismes) : c) $50\,000$
+Q175 C (Automatismes) : a) $L = \dfrac{P}{2} - \ell$
+Q176 C (Automatismes) : d) $a = \dfrac{F}{m}$
+Q177 C (Automatismes) : b) $x < 1$
+Q178 C (Automatismes) : c) $x = 6$
+Q179 C (Automatismes) : a) $200$
+Q180 C (Automatismes) : c) $50$
+Q181 C (Automatismes) : a) $15$
+Q182 C (Automatismes) : d) $\dfrac{5}{13}$
+Q183 C (Automatismes) : c) au point le plus haut
+Q184 C (Automatismes) : b) l'effectif ou la fréquence de la catégorie
+Q97 D (Nombres et calculs, algèbre) : b) illimitée et périodique
+Q98 D (Nombres et calculs, algèbre) : a) $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{D} \subset \mathbb{Q} \subset \mathbb{R}$
+Q99 D (Nombres et calculs, algèbre) : a) $15$
+Q100 D (Nombres et calculs, algèbre) : d) $1$
+Q101 D (Nombres et calculs, algèbre) : a) $1{,}414 < \sqrt{2} < 1{,}415$
+Q102 D (Nombres et calculs, algèbre) : d) $0{,}333 < \dfrac{1}{3} < 0{,}334$
+Q103 D (Nombres et calculs, algèbre) : c) $7$
+Q104 D (Nombres et calculs, algèbre) : d) $6$
+Q105 D (Nombres et calculs, algèbre) : d) $x < -2$
+Q106 D (Nombres et calculs, algèbre) : d) $>$
+Q107 D (Nombres et calculs, algèbre) : c) $\{-4\,;\,0\}$
+Q108 D (Nombres et calculs, algèbre) : b) $\{4\,;\,5\}$
+Q109 D (Nombres et calculs, algèbre) : b) pair (multiple de 4)
+Q110 D (Nombres et calculs, algèbre) : b) $n^2 + n = n(n + 1)$, produit de deux entiers consécutifs
+Q111 D (Géométrie) : a) $5$
+Q112 D (Géométrie) : d) car MP est l'hypoténuse du triangle MHP rectangle en H
+Q113 D (Géométrie) : a) $\sqrt{5}$
+Q114 D (Géométrie) : c) $5$
+Q115 D (Géométrie) : a) $\dfrac{\sqrt{2}}{2}$
+Q116 D (Géométrie) : d) $\dfrac{\sin\alpha}{\cos\alpha}$
+Q117 D (Géométrie) : a) $y = 3x - 7$
+Q118 D (Géométrie) : a) $-2$
+Q119 D (Géométrie) : b) sécantes (pentes différentes)
+Q120 D (Géométrie) : a) parallèles (même pente)
+Q121 D (Géométrie) : a) oui, $\det(\overrightarrow{AB}, \overrightarrow{AC}) = 0$
+Q122 D (Géométrie) : c) oui, $\det(\overrightarrow{AB}, \overrightarrow{AC}) = 0$
+Q123 D (Fonctions) : b) $\mathbb{R}$
+Q124 D (Fonctions) : c) $\mathbb{R} \setminus \{-3\,;\,3\}$
+Q125 D (Fonctions) : c) $x^3 \geqslant x^2$
+Q126 D (Fonctions) : c) $]-\infty\,;\,0]$
+Q127 D (Fonctions) : b) à l'origine
+Q128 D (Fonctions) : d) $5$
+Q129 D (Fonctions) : a) $x = -4$
+Q130 D (Fonctions) : b) elle est croissante
+Q131 D (Fonctions) : a) négatif avant $-3$, positif après
+Q132 D (Fonctions) : b) positif avant $6$, négatif après
+Q133 D (Statistiques et probabilités) : d) $3$
+Q134 D (Statistiques et probabilités) : d) $27$
+Q135 D (Statistiques et probabilités) : b) sa position et sa dispersion
+Q136 D (Statistiques et probabilités) : c) $[m - 2s\,;\,m + 2s]$
+Q137 D (Statistiques et probabilités) : b) $15$
+Q138 D (Statistiques et probabilités) : d) $[10\,;\,20[$
+Q139 D (Statistiques et probabilités) : c) $\dfrac{22}{53}$
+Q140 D (Statistiques et probabilités) : d) $\dfrac{25}{37}$
+Q141 D (Statistiques et probabilités) : b) peuvent ne pas être malades
+Q142 D (Statistiques et probabilités) : d) $0{,}4$
+Q143 D (Statistiques et probabilités) : b) répétant $n$ fois la même expérience de façon indépendante
+Q144 D (Statistiques et probabilités) : d) $4$
+Q145 D (Vocabulaire ensembliste et logique) : b) $\{3\}$
+Q146 D (Vocabulaire ensembliste et logique) : a) $\varnothing$
+Q147 D (Vocabulaire ensembliste et logique) : b) $0$
+Q148 D (Vocabulaire ensembliste et logique) : d) $12$
+Q149 D (Vocabulaire ensembliste et logique) : c) dépend de la valeur de $x$
+Q150 D (Vocabulaire ensembliste et logique) : c) $2$
+Q151 D (Vocabulaire ensembliste et logique) : c) « implique » (si… alors…)
+Q152 D (Vocabulaire ensembliste et logique) : d) l'implication et sa réciproque
+Q153 D (Vocabulaire ensembliste et logique) : d) d'un contre-exemple ($n = 40$)
+Q154 D (Vocabulaire ensembliste et logique) : c) fausse
+Q155 D (Vocabulaire ensembliste et logique) : d) une contradiction
+Q156 D (Vocabulaire ensembliste et logique) : a) $N + 1$
+Q157 D (Algorithmique et programmation) : c) $1$
+Q158 D (Algorithmique et programmation) : b) booléen (True)
+Q159 D (Algorithmique et programmation) : d) $7$
+Q160 D (Algorithmique et programmation) : a) $6$
+Q161 D (Algorithmique et programmation) : a) $12$
+Q162 D (Algorithmique et programmation) : d) $28$
+Q163 D (Algorithmique et programmation) : a) $10$
+Q164 D (Algorithmique et programmation) : c) $3$
+Q165 D (Algorithmique et programmation) : d) $5{,}5$
+Q166 D (Algorithmique et programmation) : a) \texttt{a \% b == 0}
+Q167 D (Algorithmique et programmation) : b) se rapproche de la probabilité
+Q168 D (Algorithmique et programmation) : c) \texttt{from random import randint}
+Q169 D (Automatismes) : c) positive, donc le premier est plus grand
+Q170 D (Automatismes) : d) $41 > 16$
+Q171 D (Automatismes) : a) $36\text{ km/h}$
+Q172 D (Automatismes) : d) $14\text{ m/s}$
+Q173 D (Automatismes) : a) $60\,000$
+Q174 D (Automatismes) : b) $3\,200$
+Q175 D (Automatismes) : a) $t = \dfrac{d}{v}$
+Q176 D (Automatismes) : b) $h = \dfrac{V}{\pi r^2}$
+Q177 D (Automatismes) : b) $x < 5$
+Q178 D (Automatismes) : b) $x < 7$
+Q179 D (Automatismes) : d) $80$
+Q180 D (Automatismes) : a) $480$
+Q181 D (Automatismes) : d) $\dfrac{8}{15}$
+Q182 D (Automatismes) : b) $13$
+Q183 D (Automatismes) : c) entre 12 et 18
+Q184 D (Automatismes) : c) des boîtes à moustaches
