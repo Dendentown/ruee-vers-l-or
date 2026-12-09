@@ -1,0 +1,64 @@
+{
+ "key": "an5",
+ "var": "AN5",
+ "subject": "ang",
+ "label": "5ème",
+ "sub": "Anglais 5ème",
+ "img": "an5",
+ "themes": [
+  [
+   "a1",
+   "Portrait, autoportrait",
+   "Portrait, autoportrait",
+   "C0392B"
+  ],
+  [
+   "a2",
+   "Le quotidien : lieux, rythmes, saisons",
+   "Le quotidien : lieux, rythmes, saisons",
+   "D35400"
+  ],
+  [
+   "a3",
+   "Le réel et l'imaginaire",
+   "Le réel et l'imaginaire",
+   "8E44AD"
+  ],
+  [
+   "a4",
+   "École et loisirs",
+   "École et loisirs",
+   "B9770E"
+  ],
+  [
+   "a5",
+   "Des langues, des lieux, des histoires",
+   "Des langues, des lieux, des histoires",
+   "1F6FA8"
+  ],
+  [
+   "a6",
+   "Le Royaume-Uni",
+   "Le Royaume-Uni",
+   "117A65"
+  ],
+  [
+   "gra",
+   "Grammaire",
+   "Grammaire",
+   "34495E"
+  ],
+  [
+   "pho",
+   "Phonologie",
+   "Phonologie",
+   "6A4C93"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/an5/build"
+ ],
+ "remove": [],
+ "before": null
+}
