@@ -163,6 +163,14 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
 .checks label { display: flex; gap: 8px; align-items: center; font-size: 15px; }
 .checks input { accent-color: var(--gold); width: 18px; height: 18px; }
 .err { color: #f6b3a7; font-size: 14px; }
+.menu .mgrp { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #b9a88f); margin: 10px 0 -2px; }
+.menu .mgrp:first-of-type { margin-top: 0; }
+.menu .mrow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.menu .primary, .menu .ghost { display: flex; align-items: center; justify-content: center; gap: 10px; text-align: center; text-decoration: none; }
+.menu .mbig { flex-direction: column; gap: 6px; padding: 18px 10px; font-size: 20px; }
+.menu .mbig .mi { width: 34px; height: 34px; }
+.menu .mi { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.menu .mtool { padding: 10px; font-size: 15px; }
 .seg button.sbt { border-color: var(--sc); color: var(--sc); }
 .seg button.sbt[aria-pressed="true"] { background: var(--sc); color: #1a1008; border-color: var(--sc); }
 .sbox { border: 2px solid var(--sc); border-radius: 12px; padding: 10px 12px 12px; margin: 10px 0; background: color-mix(in srgb, var(--sc) 9%, transparent); display: flex; flex-direction: column; gap: 8px; }
@@ -343,10 +351,10 @@ body.hasfbar { padding-bottom: 170px; }
 @media (max-width: 600px) { .mebar .sc { font-size: 20px; } .mebar .nm { font-size: 15px; } .codebig { letter-spacing: 4px; } }
 </style>
 <div class="wrap" id="app"></div>
-<script src="lib/firebase-app-compat.js?v=20261209184301"></script>
-<script src="lib/firebase-database-compat.js?v=20261209184301"></script>
-<script src="lib/qrcode.js?v=20261209184301"></script>
-<script src="data.js?v=20261209184301"></script>
-<script src="app.js?v=20261209184301"></script>
+<script src="lib/firebase-app-compat.js?v=20261209185954"></script>
+<script src="lib/firebase-database-compat.js?v=20261209185954"></script>
+<script src="lib/qrcode.js?v=20261209185954"></script>
+<script src="data.js?v=20261209185954"></script>
+<script src="app.js?v=20261209185954"></script>
 </body>
 </html>

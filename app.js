@@ -81,9 +81,9 @@
     const boxes = Object.keys(D.SUBJECTS).filter(sb => subs.includes(sb)).map(sb => {
       const lvs = LKEYS.filter(k => D.LEVELS[k].subject === sb);
       const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(D.LEVELS[k].label)}</div><div class="checks">${D.LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<label><input type="checkbox" data-th="${id}" ${ths[id] ? "checked" : ""}> ${esc(t.label)}</label>`; }).join("")}</div></div>`).join("");
-      return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${D.SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => D.LEVELS[k].label)}${th || '<p class="sbe">Aucun niveau coché : pas de question dans cette matière.</p>'}</div>`;
+      return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${D.SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => D.LEVELS[k].label)}${th}</div>`;
     }).join("");
-    return `<label class="f">Matières ${mat}</label>${boxes || '<p class="sbe">Coche au moins une matière.</p>'}`;
+    return `<label class="f">Matières ${mat}</label>${boxes}`;
   }
   function level(key) {
     let L;
@@ -197,14 +197,21 @@
           ${rulesHTML()}
         </section>
         <section class="panel menu"><h2>Jouer</h2>
-          <button class="primary" id="mHost">Créer une partie (professeur)</button>
-          <button class="primary" id="mJoin">Rejoindre une partie (élève)</button>
-          <button class="primary purple" id="mPlay">Créer une partie et y jouer</button>
-          <button class="primary blue" id="mSolo">Jouer en solo contre des bots</button>
-          <a class="primary orange" href="tableau.html" style="text-align:center;text-decoration:none">Jouer sur le même appareil</a>
-          <button class="primary green" id="mOff">Télécharger la version hors ligne</button>
+          <div class="mgrp">En classe</div>
+          <div class="mrow">
+            <button class="primary mbig" id="mHost"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3z"/><path d="M8 20h8M12 16v4"/></svg>Professeur</button>
+            <button class="primary mbig" id="mJoin"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Élève</button>
+          </div>
+          <div class="mgrp">Jouer</div>
+          <button class="primary blue" id="mSolo"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>Solo contre des bots</button>
+          <a class="primary orange" href="tableau.html"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/></svg>Même écran</a>
+          <button class="primary purple" id="mPlay"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg>Créer et jouer</button>
+          <div class="mgrp">Outils</div>
+          <div class="mrow">
+            <button class="ghost mtool" id="mOff"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Hors ligne</button>
+            <button class="ghost mtool" id="mInst"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 7v7M9 11l3 3 3-3"/></svg>Installer</button>
+          </div>
           <div id="offst" aria-live="polite"></div>
-          <button class="primary" id="mInst">Installer l'application</button>
           <div id="instst" aria-live="polite"></div>
         </section>
       </div>` + credit;
@@ -221,9 +228,9 @@
     const btn = $("#mInst"), st = $("#instst");
     if (!btn) return;
     const say = t => { st.innerHTML = `<p style="margin-top:6px">${t}</p>`; };
-    const done = () => { btn.disabled = true; btn.textContent = "Application installée"; };
+    const done = () => { btn.disabled = true; btn.lastChild.textContent = "Installée"; };
     if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) return done();
-    if (location.protocol === "file:") { btn.style.display = "none"; btn.nextElementSibling.style.display = "none"; return; }
+    if (location.protocol === "file:") { btn.style.display = "none"; return; }
     addEventListener("appinstalled", () => { done(); say("C'est fait : le jeu se trouve maintenant avec tes autres applications."); });
     btn.onclick = async () => {
       const ev = window.__installEvt;
@@ -307,7 +314,6 @@
       const old = store.get(KEY);
       if (old && old.phase !== "end" && old.selfPlay && Object.keys(old.players || {}).length) { selfPlay = true; return init(); }
       app.innerHTML = header("Créer une partie et y jouer") + `<section class="panel joinbox">
-          <p>Tu vas créer la partie et y jouer avec les autres. Garde cette page ouverte pendant toute la partie : c'est elle qui fait tourner le jeu.</p>
           <label class="f">Ton nom <input id="sn" maxlength="18" autocomplete="nickname" value="${esc(store.get("ruee-name") || "")}"></label>
           <button class="primary" id="sgo">Créer la partie</button>
           <div class="err" id="serr" aria-live="polite"></div></section>` + credit;
@@ -965,11 +971,9 @@
             <h2>Tes adversaires</h2>
             <label class="f">Nombre de bots ${segs("nb", [1, 2, 3, 4, 5], H.nBots)}</label>
             <label class="f">Difficulté des bots ${segs("bl", [1, 2, 3, 4], H.botLvl, v => BOT_LV[v].label)}</label>
-            <div class="botinfo"><span>${BOT_LV[H.botLvl].desc}</span>
-              ${ps.filter(p => p.bot).map(p => `<span class="botrow" style="--pc:${p.color}"><strong>${esc(p.name)}</strong> <span class="stars">${stars(p.bot.p)}</span> <span>· vise juste environ ${Math.round(p.bot.p * 100)} % du temps</span></span>`).join("")}</div>
+            <div class="botinfo">${ps.filter(p => p.bot).map(p => `<span class="botrow" style="--pc:${p.color}"><strong>${esc(p.name)}</strong> <span class="stars">${stars(p.bot.p)}</span></span>`).join("")}</div>
           </section>` : `<section class="panel joinpanel">
             <h2>Rejoindre la partie</h2>
-            <p>Scanne le QR code avec ton téléphone, ou va sur l'adresse ci-dessous et tape le code.</p>
             <div class="codebig" aria-label="Code de la partie">${esc(H.code)}</div>
             <div class="qr">${qrHTML()}</div>
             <div class="url">${esc(location.origin + location.pathname)}</div>

@@ -467,9 +467,9 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
     const boxes = Object.keys(SUBJECTS).filter(sb => subs.includes(sb)).map(sb => {
       const lvs = LKEYS.filter(k => LEVELS[k].subject === sb);
       const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(LEVELS[k].label)}</div><div class="checks">${LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<label><input type="checkbox" id="th-${id}" ${S.themes[id] ? "checked" : ""}> ${esc(t.label)}</label>`; }).join("")}</div></div>`).join("");
-      return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => LEVELS[k].label)}${th || '<p class="sbe">Aucun niveau coché : pas de question dans cette matière.</p>'}</div>`;
+      return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => LEVELS[k].label)}${th}</div>`;
     }).join("");
-    return `<label class="f">Matières ${mat}</label>${boxes || '<p class="sbe">Coche au moins une matière.</p>'}`;
+    return `<label class="f">Matières ${mat}</label>${boxes}`;
   }
   function setLevel(key) {
     const L = isMix(key) ? mixLevel(mixKeys(key)) : (LEVELS[key] || LEVELS["5e"]);
