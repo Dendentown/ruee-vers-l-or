@@ -1,0 +1,58 @@
+{
+ "key": "hgt",
+ "var": "HGT",
+ "subject": "hg",
+ "label": "Terminale",
+ "sub": "Histoire-géographie Terminale",
+ "img": "hgt",
+ "themes": [
+  [
+   "h1",
+   "Histoire · Fragilités des démocraties, totalitarismes et Seconde Guerre mondiale (1929-1945)",
+   "Fragilités des démocraties, totalitarismes et Seconde Guerre mondiale (1929-1945)",
+   "8A5A2B"
+  ],
+  [
+   "h2",
+   "Histoire · La multiplication des acteurs internationaux dans un monde bipolaire (de 1945 au début des années 1970)",
+   "La multiplication des acteurs internationaux dans un monde bipolaire (de 1945 au début des années 1970)",
+   "6A4C93"
+  ],
+  [
+   "h3",
+   "Histoire · Les remises en cause économiques, politiques et sociales des années 1970 à 1991",
+   "Les remises en cause économiques, politiques et sociales des années 1970 à 1991",
+   "C0503A"
+  ],
+  [
+   "h4",
+   "Histoire · Le monde, l'Europe et la France depuis les années 1990, entre coopérations et conflits",
+   "Le monde, l'Europe et la France depuis les années 1990, entre coopérations et conflits",
+   "B9770E"
+  ],
+  [
+   "g1",
+   "Géographie · Mers et océans : au cœur de la mondialisation",
+   "Mers et océans : au cœur de la mondialisation",
+   "C0392B"
+  ],
+  [
+   "g2",
+   "Géographie · Dynamiques territoriales, coopérations et tensions dans la mondialisation",
+   "Dynamiques territoriales, coopérations et tensions dans la mondialisation",
+   "2E7D6B"
+  ],
+  [
+   "g3",
+   "Géographie · La France et ses régions dans l'Union européenne et dans la mondialisation",
+   "La France et ses régions dans l'Union européenne et dans la mondialisation",
+   "1F6FA8"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/hgt/build"
+ ],
+ "remove": [],
+ "before": "es5"
+}
