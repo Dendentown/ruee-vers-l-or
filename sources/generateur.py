@@ -89,7 +89,7 @@ tex = [r"""\documentclass{article}
 \DeclareUnicodeCharacter{00F0}{\textipa{D}}\DeclareUnicodeCharacter{0283}{\textesh}\DeclareUnicodeCharacter{0292}{\textyogh}
 \DeclareUnicodeCharacter{00E6}{\ae}\DeclareUnicodeCharacter{028C}{\textturnv}\DeclareUnicodeCharacter{02D0}{\textlengthmark}
 \DeclareUnicodeCharacter{0254}{\textopeno}\DeclareUnicodeCharacter{028A}{\textupsilon}\DeclareUnicodeCharacter{025C}{\textrevepsilon}
-\DeclareUnicodeCharacter{014B}{\textipa{N}}\DeclareUnicodeCharacter{0251}{\textscripta}\DeclareUnicodeCharacter{02C8}{\textprimstress}
+\DeclareUnicodeCharacter{014B}{\textipa{N}}\DeclareUnicodeCharacter{0251}{\textscripta}\DeclareUnicodeCharacter{02C8}{\textprimstress}\DeclareUnicodeCharacter{0252}{\textturnscripta}\DeclareUnicodeCharacter{025B}{\textepsilon}\DeclareUnicodeCharacter{2197}{\ensuremath{\nearrow}}\DeclareUnicodeCharacter{2198}{\ensuremath{\searrow}}
 \DeclareUnicodeCharacter{27F9}{\ensuremath{\Longrightarrow}}\DeclareUnicodeCharacter{21D2}{\ensuremath{\Rightarrow}}
 \DeclareUnicodeCharacter{2260}{\ensuremath{\neq}}\DeclareUnicodeCharacter{2264}{\ensuremath{\leqslant}}
 \DeclareUnicodeCharacter{2265}{\ensuremath{\geqslant}}\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
