@@ -1,0 +1,108 @@
+{
+ "key": "hg4",
+ "var": "HG4",
+ "subject": "hg",
+ "label": "4ème",
+ "sub": "Histoire-géographie 4ème",
+ "img": "hg4",
+ "themes": [
+  [
+   "h1",
+   "Histoire · Le XVIIIe siècle. Expansions, Lumières et révolutions",
+   "Le XVIIIe siècle. Expansions, Lumières et révolutions",
+   "8A5A2B"
+  ],
+  [
+   "h2",
+   "Histoire · L'Europe et le monde au XIXe siècle",
+   "L'Europe et le monde au XIXe siècle",
+   "6A4C93"
+  ],
+  [
+   "h3",
+   "Histoire · Société, culture et politique dans la France du XIXe siècle",
+   "Société, culture et politique dans la France du XIXe siècle",
+   "C0503A"
+  ],
+  [
+   "g1",
+   "Géographie · L'urbanisation du monde",
+   "L'urbanisation du monde",
+   "C0392B"
+  ],
+  [
+   "g2",
+   "Géographie · Les mobilités humaines transnationales",
+   "Les mobilités humaines transnationales",
+   "2E7D6B"
+  ],
+  [
+   "g3",
+   "Géographie · Des espaces transformés par la mondialisation",
+   "Des espaces transformés par la mondialisation",
+   "1F6FA8"
+  ]
+ ],
+ "sources": [
+  {
+   "level": "g4",
+   "map": {
+    "0": "g1",
+    "1": "g1",
+    "2": "g1",
+    "3": "g1",
+    "4": "g1",
+    "5": "g1",
+    "6": "g1",
+    "7": "g1",
+    "8": "g2",
+    "9": "g2",
+    "10": "g2",
+    "11": "g2",
+    "12": "g2",
+    "13": "g2",
+    "14": "g2",
+    "15": "g2",
+    "16": "g2",
+    "17": "g2",
+    "18": "g2",
+    "19": "g2",
+    "20": "g2",
+    "21": "g2",
+    "22": "g2",
+    "23": "g2",
+    "24": "g3",
+    "25": "g3",
+    "26": "g3",
+    "27": "g3",
+    "28": "g3",
+    "29": "g3",
+    "30": "g3",
+    "31": "g3",
+    "32": "g3",
+    "33": "g3",
+    "34": "g3",
+    "35": "g3",
+    "36": "g3",
+    "37": "g3",
+    "38": "g3",
+    "39": "g3",
+    "40": "g3",
+    "41": "g3",
+    "42": "g3",
+    "43": "g3",
+    "44": "g3",
+    "45": "g3",
+    "46": "g3",
+    "47": "g3"
+   }
+  }
+ ],
+ "minis": [
+  "/home/claude/hg4/build"
+ ],
+ "remove": [
+  "g4"
+ ],
+ "before": "h3"
+}
