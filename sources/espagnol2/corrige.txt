@@ -1,0 +1,384 @@
+Q1 (Générations et rapport aux autres) : a) le fossé entre les générations
+Q2 (Générations et rapport aux autres) : b) les personnes âgées
+Q3 (Générations et rapport aux autres) : d) le neveu
+Q4 (Générations et rapport aux autres) : d) la belle-mère (mère du conjoint)
+Q5 (Générations et rapport aux autres) : d) affectueux
+Q6 (Générations et rapport aux autres) : c) têtu
+Q7 (Générations et rapport aux autres) : d) Je m'entends bien avec ma sœur.
+Q8 (Générations et rapport aux autres) : d) Je me dispute souvent avec mes parents.
+Q9 (Générations et rapport aux autres) : c) \emph{Se puso rojo.}
+Q10 (Générations et rapport aux autres) : d) \emph{Se hizo médica.}
+Q11 (Générations et rapport aux autres) : a) J'en ai marre.
+Q12 (Générations et rapport aux autres) : b) J'ai honte.
+Q13 (Générations et rapport aux autres) : c) les cheveux frisés
+Q14 (Générations et rapport aux autres) : c) les taches de rousseur
+Q15 (Générations et rapport aux autres) : d) \emph{Dicen que los jóvenes ya no leen.}
+Q16 (Générations et rapport aux autres) : c) \emph{Uno nunca sabe.}
+Q17 (Ville, village et quartier) : b) le quartier
+Q18 (Ville, village et quartier) : d) la périphérie
+Q19 (Ville, village et quartier) : d) le village
+Q20 (Ville, village et quartier) : b) la campagne
+Q21 (Ville, village et quartier) : a) En ville, il y a plus d'offres de travail.
+Q22 (Ville, village et quartier) : d) À la campagne, la vie est plus calme.
+Q23 (Ville, village et quartier) : b) l'appartement (ou l'étage)
+Q24 (Ville, village et quartier) : b) le loyer
+Q25 (Ville, village et quartier) : d) \emph{Como}
+Q26 (Ville, village et quartier) : b) \emph{porque}
+Q27 (Ville, village et quartier) : b) \emph{sino}
+Q28 (Ville, village et quartier) : a) \emph{pero}
+Q29 (Ville, village et quartier) : b) la poste
+Q30 (Ville, village et quartier) : c) la quincaillerie
+Q31 (Ville, village et quartier) : a) \emph{Crecí en un pueblo pequeño.}
+Q32 (Ville, village et quartier) : d) \emph{Mi barrio ha cambiado mucho.}
+Q33 (Le monde du travail) : a) le chômage
+Q34 (Le monde du travail) : b) le salaire
+Q35 (Le monde du travail) : d) l'entretien d'embauche
+Q36 (Le monde du travail) : d) le stage
+Q37 (Le monde du travail) : d) être ponctuel
+Q38 (Le monde du travail) : b) savoir travailler en équipe
+Q39 (Le monde du travail) : d) le plombier
+Q40 (Le monde du travail) : a) le fonctionnaire
+Q41 (Le monde du travail) : b) \emph{Deberías trabajar más.}
+Q42 (Le monde du travail) : b) \emph{Hay que ser puntual.}
+Q43 (Le monde du travail) : c) Pourquoi voulez-vous travailler avec nous ?
+Q44 (Le monde du travail) : d) Quels sont vos points forts ?
+Q45 (Le monde du travail) : d) le télétravail
+Q46 (Le monde du travail) : c) la précarité
+Q47 (Le monde du travail) : d) \emph{Lleva dos años trabajando aquí.}
+Q48 (Le monde du travail) : a) \emph{Sigue buscando trabajo.}
+Q49 (Subjonctif et hypothèses) : b) \emph{hable}
+Q50 (Subjonctif et hypothèses) : a) \emph{comas}
+Q51 (Subjonctif et hypothèses) : b) \emph{sea}
+Q52 (Subjonctif et hypothèses) : d) \emph{vayas}
+Q53 (Subjonctif et hypothèses) : a) \emph{vengas}
+Q54 (Subjonctif et hypothèses) : d) \emph{lloverá}
+Q55 (Subjonctif et hypothèses) : d) \emph{entiendas}
+Q56 (Subjonctif et hypothèses) : c) \emph{haga}
+Q57 (Subjonctif et hypothèses) : b) \emph{hablara}
+Q58 (Subjonctif et hypothèses) : d) \emph{tuvieras}
+Q59 (Subjonctif et hypothèses) : d) \emph{tuviera}
+Q60 (Subjonctif et hypothèses) : d) \emph{compraría}
+Q61 (Subjonctif et hypothèses) : c) \emph{vinieras}
+Q62 (Subjonctif et hypothèses) : b) \emph{estudiara}
+Q63 (Subjonctif et hypothèses) : c) Bien qu'il pleuve, je sors.
+Q64 (Subjonctif et hypothèses) : b) Même s'il pleut, je sortirai.
+Q65 (Grammaire et langue) : c) \emph{he viajado}
+Q66 (Grammaire et langue) : c) \emph{fuimos}
+Q67 (Grammaire et langue) : a) \emph{había comido}
+Q68 (Grammaire et langue) : c) \emph{habías salido}
+Q69 (Grammaire et langue) : a) \emph{tenía hambre}
+Q70 (Grammaire et langue) : b) \emph{vendría al día siguiente}
+Q71 (Grammaire et langue) : a) \emph{leyendo}
+Q72 (Grammaire et langue) : d) \emph{durmiendo}
+Q73 (Grammaire et langue) : c) \emph{hace diez años}
+Q74 (Grammaire et langue) : b) \emph{dentro de diez años}
+Q75 (Grammaire et langue) : a) \emph{canción}
+Q76 (Grammaire et langue) : b) \emph{árbol}
+Q77 (Grammaire et langue) : c) \emph{conmigo}
+Q78 (Grammaire et langue) : c) \emph{contigo}
+Q79 (Grammaire et langue) : b) \emph{fue}
+Q80 (Grammaire et langue) : c) \emph{está}
+Q81 (Le passé dans le présent) : d) \emph{al-Ándalus}
+Q82 (Le passé dans le présent) : a) 711
+Q83 (Le passé dans le présent) : a) Moctezuma
+Q84 (Le passé dans le présent) : c) Atahualpa
+Q85 (Le passé dans le présent) : d) 2007
+Q86 (Le passé dans le présent) : b) Cuelgamuros
+Q87 (Le passé dans le présent) : a) Salvador Allende
+Q88 (Le passé dans le présent) : c) les opposants disparus pendant les dictatures
+Q89 (Le passé dans le présent) : b) Philippe II
+Q90 (Le passé dans le présent) : b) aqueduc romain
+Q91 (Le passé dans le présent) : a) du Mexique
+Q92 (Le passé dans le présent) : b) Miguel Hidalgo
+Q93 (Le passé dans le présent) : b) en processions avec des statues religieuses
+Q94 (Le passé dans le présent) : a) 2010
+Q95 (Le passé dans le présent) : d) l'héritage culturel
+Q96 (Le passé dans le présent) : b) les racines
+Q1 B (Générations et rapport aux autres) : d) la jeunesse
+Q2 B (Générations et rapport aux autres) : a) vivre ensemble
+Q3 B (Générations et rapport aux autres) : c) le beau-frère
+Q4 B (Générations et rapport aux autres) : b) le beau-père (nouveau mari de la mère)
+Q5 B (Générations et rapport aux autres) : a) gâté
+Q6 B (Générations et rapport aux autres) : d) mal élevé
+Q7 B (Générations et rapport aux autres) : a) Nous nous sommes réconciliés.
+Q8 B (Générations et rapport aux autres) : b) Mon grand-père me manque.
+Q9 B (Générations et rapport aux autres) : d) \emph{Se volvió loco.}
+Q10 B (Générations et rapport aux autres) : d) \emph{Me pongo nervioso.}
+Q11 B (Générations et rapport aux autres) : b) J'ai envie de te voir.
+Q12 B (Générations et rapport aux autres) : c) Je suis content que tu viennes.
+Q13 B (Générations et rapport aux autres) : a) les rides
+Q14 B (Générations et rapport aux autres) : c) la moustache
+Q15 B (Générations et rapport aux autres) : d) \emph{En casa comemos a las dos.}
+Q16 B (Générations et rapport aux autres) : a) \emph{Se venden casas.}
+Q17 B (Ville, village et quartier) : c) la vieille ville
+Q18 B (Ville, village et quartier) : c) le gratte-ciel
+Q19 B (Ville, village et quartier) : d) la ferme
+Q20 B (Ville, village et quartier) : d) le paysan
+Q21 B (Ville, village et quartier) : a) Il y a trop de bruit.
+Q22 B (Ville, village et quartier) : a) L'air est pollué.
+Q23 B (Ville, village et quartier) : d) le locataire
+Q24 B (Ville, village et quartier) : d) être en colocation
+Q25 B (Ville, village et quartier) : a) \emph{Debido}
+Q26 B (Ville, village et quartier) : d) \emph{Ya}
+Q27 B (Ville, village et quartier) : b) \emph{Aunque}
+Q28 B (Ville, village et quartier) : d) \emph{cambio}
+Q29 B (Ville, village et quartier) : a) la papeterie
+Q30 B (Ville, village et quartier) : a) le centre médical
+Q31 B (Ville, village et quartier) : a) \emph{Hay cada vez menos habitantes.}
+Q32 B (Ville, village et quartier) : b) \emph{Los jóvenes se van a las ciudades.}
+Q33 B (Le monde du travail) : d) l'entreprise
+Q34 B (Le monde du travail) : a) embaucher
+Q35 B (Le monde du travail) : d) postuler à un poste
+Q36 B (Le monde du travail) : c) la lettre de motivation
+Q37 B (Le monde du travail) : d) avoir le sens du contact
+Q38 B (Le monde du travail) : c) être travailleur
+Q39 B (Le monde du travail) : b) le travailleur indépendant
+Q40 B (Le monde du travail) : a) l'agriculteur
+Q41 B (Le monde du travail) : d) \emph{Tengo que enviar mi currículum.}
+Q42 B (Le monde du travail) : b) \emph{Conviene prepararse.}
+Q43 B (Le monde du travail) : a) Avez-vous de l'expérience ?
+Q44 B (Le monde du travail) : c) Quand pouvez-vous commencer ?
+Q45 B (Le monde du travail) : d) un petit boulot mal payé
+Q46 B (Le monde du travail) : a) l'équilibre entre vie professionnelle et vie privée
+Q47 B (Le monde du travail) : a) \emph{El pueblo se va vaciando.}
+Q48 B (Le monde du travail) : c) \emph{Acabó aceptando.}
+Q49 B (Subjonctif et hypothèses) : c) \emph{viva}
+Q50 B (Subjonctif et hypothèses) : b) \emph{tenga}
+Q51 B (Subjonctif et hypothèses) : a) \emph{esté}
+Q52 B (Subjonctif et hypothèses) : c) \emph{sepamos}
+Q53 B (Subjonctif et hypothèses) : d) \emph{tenga}
+Q54 B (Subjonctif et hypothèses) : c) \emph{estéis}
+Q55 B (Subjonctif et hypothèses) : b) \emph{sea}
+Q56 B (Subjonctif et hypothèses) : c) \emph{llueva}
+Q57 B (Subjonctif et hypothèses) : d) \emph{fuera}
+Q58 B (Subjonctif et hypothèses) : b) \emph{pudiéramos}
+Q59 B (Subjonctif et hypothèses) : b) \emph{tuviera}
+Q60 B (Subjonctif et hypothèses) : b) \emph{harías}
+Q61 B (Subjonctif et hypothèses) : a) \emph{saliéramos}
+Q62 B (Subjonctif et hypothèses) : b) \emph{supieras}
+Q63 B (Subjonctif et hypothèses) : c) Il parle comme s'il était le chef.
+Q64 B (Subjonctif et hypothèses) : a) Si seulement tu étais là.
+Q65 B (Grammaire et langue) : c) \emph{has hecho}
+Q66 B (Grammaire et langue) : a) \emph{leí}
+Q67 B (Grammaire et langue) : b) \emph{había visto}
+Q68 B (Grammaire et langue) : a) \emph{habíamos llegado}
+Q69 B (Grammaire et langue) : d) \emph{fuera allí}
+Q70 B (Grammaire et langue) : a) \emph{había perdido el tren}
+Q71 B (Grammaire et langue) : d) \emph{diciendo}
+Q72 B (Grammaire et langue) : d) \emph{yendo}
+Q73 B (Grammaire et langue) : b) \emph{desde 2020}
+Q74 B (Grammaire et langue) : a) \emph{desde hace tres días}
+Q75 B (Grammaire et langue) : a) \emph{médico}
+Q76 B (Grammaire et langue) : b) \emph{ciudad}
+Q77 B (Grammaire et langue) : c) \emph{para mí}
+Q78 B (Grammaire et langue) : b) \emph{sin ti}
+Q79 B (Grammaire et langue) : a) \emph{fue}
+Q80 B (Grammaire et langue) : c) \emph{están}
+Q81 B (Le passé dans le présent) : b) le minaret d'une mosquée
+Q82 B (Le passé dans le présent) : b) Cordoue
+Q83 B (Le passé dans le présent) : a) dénoncé les violences faites aux Indiens
+Q84 B (Le passé dans le présent) : c) l'interprète amérindienne de Cortés
+Q85 B (Le passé dans le présent) : d) reconnaître les victimes de la guerre civile et de la dictature
+Q86 B (Le passé dans le présent) : c) 2019
+Q87 B (Le passé dans le présent) : c) 1976 à 1983
+Q88 B (Le passé dans le présent) : c) leurs petits-enfants volés pendant la dictature
+Q89 B (Le passé dans le présent) : a) 1218
+Q90 B (Le passé dans le présent) : d) des trois cultures
+Q91 B (Le passé dans le présent) : c) l'Argentine, le Chili et le Pérou
+Q92 B (Le passé dans le présent) : a) Simón Bolívar
+Q93 B (Le passé dans le présent) : c) de grands chars portant des statues
+Q94 B (Le passé dans le présent) : a) la souffrance des animaux
+Q95 B (Le passé dans le présent) : a) le souvenir
+Q96 B (Le passé dans le présent) : c) le témoignage
+Q1 C (Générations et rapport aux autres) : d) la retraite
+Q2 C (Générations et rapport aux autres) : d) les petits-enfants
+Q3 C (Générations et rapport aux autres) : a) l'enfant unique
+Q4 C (Générations et rapport aux autres) : a) la marraine
+Q5 C (Générations et rapport aux autres) : b) compréhensif
+Q6 C (Générations et rapport aux autres) : c) distrait
+Q7 C (Générations et rapport aux autres) : a) Je fais confiance à mes amis.
+Q8 C (Générations et rapport aux autres) : c) Je deviens nerveux quand on me crie dessus.
+Q9 C (Générations et rapport aux autres) : a) \emph{Llegó a ser presidente.}
+Q10 C (Générations et rapport aux autres) : b) \emph{Se puso triste.}
+Q11 C (Générations et rapport aux autres) : d) Ça me fait de la peine.
+Q12 C (Générations et rapport aux autres) : a) Je suis débordé.
+Q13 C (Générations et rapport aux autres) : d) chauve
+Q14 C (Générations et rapport aux autres) : c) les cheveux raides
+Q15 C (Générations et rapport aux autres) : b) \emph{Aquí se vive bien.}
+Q16 C (Générations et rapport aux autres) : b) \emph{Me han robado el móvil.}
+Q17 C (Ville, village et quartier) : b) l'embouteillage
+Q18 C (Ville, village et quartier) : a) le trottoir
+Q19 C (Ville, village et quartier) : b) l'Espagne rurale qui se vide
+Q20 C (Ville, village et quartier) : c) la récolte
+Q21 C (Ville, village et quartier) : b) Il manque des services dans les villages.
+Q22 C (Ville, village et quartier) : a) Les loyers sont très chers.
+Q23 C (Ville, village et quartier) : c) le logement
+Q24 C (Ville, village et quartier) : c) l'ascenseur
+Q25 C (Ville, village et quartier) : a) \emph{gracias}
+Q26 C (Ville, village et quartier) : d) \emph{Puesto}
+Q27 C (Ville, village et quartier) : c) \emph{embargo}
+Q28 C (Ville, village et quartier) : c) \emph{sino}
+Q29 C (Ville, village et quartier) : b) le marchand de fruits
+Q30 C (Ville, village et quartier) : c) la boucherie
+Q31 C (Ville, village et quartier) : c) \emph{Me gustaría vivir a orillas del mar.}
+Q32 C (Ville, village et quartier) : d) \emph{El casco antiguo es peatonal.}
+Q33 C (Le monde du travail) : c) licencier
+Q34 C (Le monde du travail) : a) le chef
+Q35 C (Le monde du travail) : d) l'expérience professionnelle
+Q36 C (Le monde du travail) : a) un travail à temps partiel
+Q37 C (Le monde du travail) : a) savoir résoudre les problèmes
+Q38 C (Le monde du travail) : d) avoir de l'initiative
+Q39 C (Le monde du travail) : d) le vendeur
+Q40 C (Le monde du travail) : a) le facteur
+Q41 C (Le monde du travail) : c) \emph{Debemos respetar los horarios.}
+Q42 C (Le monde du travail) : d) \emph{Es necesario aprender idiomas.}
+Q43 C (Le monde du travail) : c) Nous vous appellerons la semaine prochaine.
+Q44 C (Le monde du travail) : b) Combien voulez-vous gagner ?
+Q45 C (Le monde du travail) : b) l'intelligence artificielle
+Q46 C (Le monde du travail) : a) la journée de travail
+Q47 C (Le monde du travail) : d) \emph{Llevamos una hora esperando.}
+Q48 C (Le monde du travail) : b) \emph{¿Sigues estudiando?}
+Q49 C (Subjonctif et hypothèses) : c) \emph{hagamos}
+Q50 C (Subjonctif et hypothèses) : b) \emph{digan}
+Q51 C (Subjonctif et hypothèses) : b) \emph{haya}
+Q52 C (Subjonctif et hypothèses) : a) \emph{dé}
+Q53 C (Subjonctif et hypothèses) : c) \emph{dices}
+Q54 C (Subjonctif et hypothèses) : d) \emph{esté}
+Q55 C (Subjonctif et hypothèses) : c) \emph{viera}
+Q56 C (Subjonctif et hypothèses) : c) \emph{llegue}
+Q57 C (Subjonctif et hypothèses) : d) \emph{hicieran}
+Q58 C (Subjonctif et hypothèses) : b) \emph{viviera}
+Q59 C (Subjonctif et hypothèses) : b) \emph{estuviéramos}
+Q60 C (Subjonctif et hypothèses) : c) \emph{tendrías}
+Q61 C (Subjonctif et hypothèses) : c) \emph{llamaras}
+Q62 C (Subjonctif et hypothèses) : c) \emph{cerraras}
+Q63 C (Subjonctif et hypothèses) : a) Il viendra peut-être demain.
+Q64 C (Subjonctif et hypothèses) : d) Il a beau étudier, il ne réussit pas.
+Q65 C (Grammaire et langue) : b) \emph{me he levantado}
+Q66 C (Grammaire et langue) : c) \emph{murió}
+Q67 C (Grammaire et langue) : a) \emph{habíais hecho}
+Q68 C (Grammaire et langue) : c) \emph{habían dicho}
+Q69 C (Grammaire et langue) : a) \emph{estaba cansada}
+Q70 C (Grammaire et langue) : d) \emph{habláramos}
+Q71 C (Grammaire et langue) : c) \emph{pidiendo}
+Q72 C (Grammaire et langue) : b) \emph{oyendo}
+Q73 C (Grammaire et langue) : b) \emph{durante las vacaciones}
+Q74 C (Grammaire et langue) : a) \emph{Solo tengo diez euros.}
+Q75 C (Grammaire et langue) : a) \emph{fácil}
+Q76 C (Grammaire et langue) : d) \emph{examen}
+Q77 C (Grammaire et langue) : a) \emph{entre tú y yo}
+Q78 C (Grammaire et langue) : d) \emph{consigo}
+Q79 C (Grammaire et langue) : c) \emph{fue}
+Q80 C (Grammaire et langue) : d) \emph{está}
+Q81 C (Le passé dans le présent) : d) la reprise de la péninsule par les royaumes chrétiens
+Q82 C (Le passé dans le présent) : d) de l'arabe
+Q83 C (Le passé dans le présent) : c) \emph{Santa María}
+Q84 C (Le passé dans le présent) : b) la variole
+Q85 C (Le passé dans le présent) : b) des fosses communes
+Q86 C (Le passé dans le présent) : b) la volonté de ne pas juger le passé pendant la Transition
+Q87 C (Le passé dans le présent) : a) Pinochet
+Q88 C (Le passé dans le présent) : d) chilien
+Q89 C (Le passé dans le présent) : a) un pèlerinage vers la Galice
+Q90 C (Le passé dans le présent) : c) XVIe et XVIIe siècles
+Q91 C (Le passé dans le présent) : a) Cuba
+Q92 C (Le passé dans le présent) : d) aux États-Unis
+Q93 C (Le passé dans le présent) : a) la crémation des figures
+Q94 C (Le passé dans le présent) : a) Saint-Jacques-de-Compostelle
+Q95 C (Le passé dans le présent) : b) le patrimoine
+Q96 C (Le passé dans le présent) : a) les ancêtres
+Q1 D (Générations et rapport aux autres) : a) la maison de retraite
+Q2 D (Générations et rapport aux autres) : c) l'arrière-grand-père
+Q3 D (Générations et rapport aux autres) : b) les jumeaux
+Q4 D (Générations et rapport aux autres) : c) une famille monoparentale
+Q5 D (Générations et rapport aux autres) : c) fier
+Q6 D (Générations et rapport aux autres) : c) espiègle
+Q7 D (Générations et rapport aux autres) : b) Mes parents me laissent sortir.
+Q8 D (Générations et rapport aux autres) : d) Nous nous disputons pour des bêtises.
+Q9 D (Générations et rapport aux autres) : a) \emph{Se hicieron ricos.}
+Q10 D (Générations et rapport aux autres) : b) \emph{Se volvió egoísta.}
+Q11 D (Générations et rapport aux autres) : a) Je me sens seul.
+Q12 D (Générations et rapport aux autres) : b) Quelle joie !
+Q13 D (Générations et rapport aux autres) : d) les sourcils
+Q14 D (Générations et rapport aux autres) : d) de taille moyenne
+Q15 D (Générations et rapport aux autres) : b) \emph{Llaman a la puerta.}
+Q16 D (Générations et rapport aux autres) : c) \emph{¿Se puede entrar?}
+Q17 D (Ville, village et quartier) : b) le feu de circulation
+Q18 D (Ville, village et quartier) : d) les voisins
+Q19 D (Ville, village et quartier) : c) le potager
+Q20 D (Ville, village et quartier) : d) le troupeau
+Q21 D (Ville, village et quartier) : b) On met longtemps pour arriver au centre.
+Q22 D (Ville, village et quartier) : d) Tout le monde se connaît.
+Q23 D (Ville, village et quartier) : b) le gardien d'immeuble
+Q24 D (Ville, village et quartier) : d) un bidonville / une baraque
+Q25 D (Ville, village et quartier) : b) \emph{por}
+Q26 D (Ville, village et quartier) : a) \emph{Como}
+Q27 D (Ville, village et quartier) : b) \emph{pero}
+Q28 D (Ville, village et quartier) : d) \emph{Aunque}
+Q29 D (Ville, village et quartier) : c) le salon de coiffure
+Q30 D (Ville, village et quartier) : c) le complexe sportif
+Q31 D (Ville, village et quartier) : c) \emph{Hay que mejorar el transporte.}
+Q32 D (Ville, village et quartier) : d) \emph{Nos mudamos el año pasado.}
+Q33 D (Le monde du travail) : d) l'horaire
+Q34 D (Le monde du travail) : c) la grève
+Q35 D (Le monde du travail) : d) le CDI
+Q36 D (Le monde du travail) : a) chercher du travail
+Q37 D (Le monde du travail) : c) être exigeant
+Q38 D (Le monde du travail) : b) maîtriser des langues
+Q39 D (Le monde du travail) : d) le menuisier
+Q40 D (Le monde du travail) : a) l'hôtesse de l'air
+Q41 D (Le monde du travail) : a) \emph{No debéis llegar tarde.}
+Q42 D (Le monde du travail) : d) \emph{Hay que llevar uniforme.}
+Q43 D (Le monde du travail) : a) Asseyez-vous, s'il vous plaît.
+Q44 D (Le monde du travail) : c) Je me considère comme une personne responsable.
+Q45 D (Le monde du travail) : d) ceux qui gagnent environ mille euros par mois
+Q46 D (Le monde du travail) : a) l'entrepreneur
+Q47 D (Le monde du travail) : b) \emph{Los precios van subiendo.}
+Q48 D (Le monde du travail) : c) \emph{Llevo tres meses buscando.}
+Q49 D (Subjonctif et hypothèses) : c) \emph{puedas}
+Q50 D (Subjonctif et hypothèses) : d) \emph{salgáis}
+Q51 D (Subjonctif et hypothèses) : a) \emph{vean}
+Q52 D (Subjonctif et hypothèses) : d) \emph{quieras}
+Q53 D (Subjonctif et hypothèses) : a) \emph{cambia}
+Q54 D (Subjonctif et hypothèses) : b) \emph{ayudes}
+Q55 D (Subjonctif et hypothèses) : a) \emph{oigan}
+Q56 D (Subjonctif et hypothèses) : b) \emph{ganemos}
+Q57 D (Subjonctif et hypothèses) : b) \emph{dijerais}
+Q58 D (Subjonctif et hypothèses) : b) \emph{estuviera}
+Q59 D (Subjonctif et hypothèses) : d) \emph{fuera}
+Q60 D (Subjonctif et hypothèses) : a) \emph{saldremos}
+Q61 D (Subjonctif et hypothèses) : d) \emph{fuméis}
+Q62 D (Subjonctif et hypothèses) : b) \emph{fuera}
+Q63 D (Subjonctif et hypothèses) : c) Je le ferai quand j'aurai le temps.
+Q64 D (Subjonctif et hypothèses) : c) Ce n'est pas que je ne veuille pas, c'est que je ne peux pas.
+Q65 D (Grammaire et langue) : a) \emph{hemos visto}
+Q66 D (Grammaire et langue) : b) \emph{se mudaron}
+Q67 D (Grammaire et langue) : c) \emph{había escrito}
+Q68 D (Grammaire et langue) : b) \emph{había vuelto}
+Q69 D (Grammaire et langue) : b) \emph{irían a la playa}
+Q70 D (Grammaire et langue) : b) \emph{quería venir}
+Q71 D (Grammaire et langue) : c) \emph{trabajando}
+Q72 D (Grammaire et langue) : b) \emph{viniendo}
+Q73 D (Grammaire et langue) : c) \emph{Acaba de llegar.}
+Q74 D (Grammaire et langue) : a) \emph{cada vez más}
+Q75 D (Grammaire et langue) : a) \emph{teléfono}
+Q76 D (Grammaire et langue) : d) \emph{jóvenes}
+Q77 D (Grammaire et langue) : d) \emph{según yo}
+Q78 D (Grammaire et langue) : c) \emph{a nuestro lado}
+Q79 D (Grammaire et langue) : d) \emph{fueron}
+Q80 D (Grammaire et langue) : c) \emph{está}
+Q81 D (Le passé dans le présent) : d) les juifs qui refusent de se convertir
+Q82 D (Le passé dans le présent) : d) chrétiens, juifs et musulmans
+Q83 D (Le passé dans le présent) : c) la pomme de terre, la tomate et le cacao
+Q84 D (Le passé dans le présent) : a) le Portugal
+Q85 D (Le passé dans le présent) : a) Guernica
+Q86 D (Le passé dans le présent) : c) en URSS, en France et au Mexique
+Q87 D (Le passé dans le présent) : d) 1989
+Q88 D (Le passé dans le présent) : c) \emph{Nunca más}
+Q89 D (Le passé dans le présent) : c) XVIe siècle
+Q90 D (Le passé dans le présent) : b) de la Préhistoire
+Q91 D (Le passé dans le présent) : b) d'unir l'Amérique du Sud
+Q92 D (Le passé dans le présent) : b) le Panama
+Q93 D (Le passé dans le présent) : a) un pèlerinage festif vers un sanctuaire
+Q94 D (Le passé dans le présent) : a) l'arrivée de Colomb en Amérique
+Q95 D (Le passé dans le présent) : a) la trace
+Q96 D (Le passé dans le présent) : b) oublier
