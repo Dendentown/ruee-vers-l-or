@@ -1,384 +1,384 @@
-Q1 (La fin du franquisme) : a) 20 novembre 1975
-Q2 (La fin du franquisme) : b) 20 décembre 1973
-Q3 (La fin du franquisme) : d) le noyau des franquistes immobilistes
-Q4 (La fin du franquisme) : d) l'organisation politique unique du régime
-Q5 (La fin du franquisme) : d) 1959
-Q6 (La fin du franquisme) : c) l'Opus Dei
-Q7 (La fin du franquisme) : d) Santiago Carrillo
-Q8 (La fin du franquisme) : d) \emph{contubernio}
-Q9 (La fin du franquisme) : c) Manuel Fraga
-Q10 (La fin du franquisme) : d) Lluís Llach
-Q11 (La fin du franquisme) : a) l'état d'urgence (suspension des libertés)
-Q12 (La fin du franquisme) : b) le prisonnier politique
-Q13 (La fin du franquisme) : c) 18 juillet 1936
-Q14 (La fin du franquisme) : c) mars 1939
-Q15 (La fin du franquisme) : d) le titre de Franco (chef)
-Q16 (La fin du franquisme) : c) le palais, résidence de Franco près de Madrid
-Q17 (La Transition démocratique) : b) 22 novembre 1975
-Q18 (La Transition démocratique) : d) juillet 1976
-Q19 (La Transition démocratique) : d) UCD (\emph{Unión de Centro Democrático})
-Q20 (La Transition démocratique) : b) \emph{Alianza Popular}
-Q21 (La Transition démocratique) : a) \emph{Sábado Santo Rojo}
-Q22 (La Transition démocratique) : d) économiques et sociaux
-Q23 (La Transition démocratique) : b) des avocats du travail liés au PCE et à CCOO
-Q24 (La Transition démocratique) : b) d'ETA, des GRAPO et de l'extrême droite
-Q25 (La Transition démocratique) : d) la désillusion politique après l'espoir de la Transition
-Q26 (La Transition démocratique) : b) la fin de la censure sur la nudité au cinéma et dans la presse
-Q27 (La Transition démocratique) : b) la monarchie parlementaire
-Q28 (La Transition démocratique) : a) titre VIII
-Q29 (La Transition démocratique) : b) Javier Cercas
-Q30 (La Transition démocratique) : c) \emph{Cuéntame cómo pasó}
-Q31 (La Transition démocratique) : a) la Constitution
-Q32 (La Transition démocratique) : d) les élections
-Q33 (La caída de Madrid et le roman de la mémoire) : a) 2000
-Q34 (La caída de Madrid et le roman de la mémoire) : b) la veille de la mort de Franco, le 19 novembre 1975
-Q35 (La caída de Madrid et le roman de la mémoire) : d) 1949
-Q36 (La caída de Madrid et le roman de la mémoire) : d) 2015
-Q37 (La caída de Madrid et le roman de la mémoire) : d) le discours indirect libre
-Q38 (La caída de Madrid et le roman de la mémoire) : b) le retour en arrière
-Q39 (La caída de Madrid et le roman de la mémoire) : d) Camilo José Cela
-Q40 (La caída de Madrid et le roman de la mémoire) : a) Miguel Delibes
-Q41 (La caída de Madrid et le roman de la mémoire) : b) l'opportunisme
-Q42 (La caída de Madrid et le roman de la mémoire) : b) le retournement de veste
-Q43 (La caída de Madrid et le roman de la mémoire) : c) le registre familier
-Q44 (La caída de Madrid et le roman de la mémoire) : d) la tension dramatique
-Q45 (La caída de Madrid et le roman de la mémoire) : d) les bulletins médicaux
-Q46 (La caída de Madrid et le roman de la mémoire) : c) l'agonie
-Q47 (La caída de Madrid et le roman de la mémoire) : d) la réunion de discussion habituelle
-Q48 (La caída de Madrid et le roman de la mémoire) : a) le veilleur de nuit des rues
-Q49 (Œuvres et axes du programme) : b) 1808
-Q50 (Œuvres et axes du programme) : a) du pamphlet patriotique
-Q51 (Œuvres et axes du programme) : b) les Espagnols favorables aux idées et au régime français
-Q52 (Œuvres et axes du programme) : d) la guerre d'Indépendance contre Napoléon
-Q53 (Œuvres et axes du programme) : a) théâtrale mexicaine
-Q54 (Œuvres et axes du programme) : d) mexicain
-Q55 (Œuvres et axes du programme) : d) un film documentaire
-Q56 (Œuvres et axes du programme) : c) cubain
-Q57 (Œuvres et axes du programme) : b) Terminale
-Q58 (Œuvres et axes du programme) : d) Première
-Q59 (Œuvres et axes du programme) : d) Porfirio Díaz
-Q60 (Œuvres et axes du programme) : d) Pancho Villa
-Q61 (Œuvres et axes du programme) : c) 1er janvier 1959
-Q62 (Œuvres et axes du programme) : b) Fulgencio Batista
-Q63 (Œuvres et axes du programme) : c) l'imposture
-Q64 (Œuvres et axes du programme) : b) l'autocritique
-Q65 (Programmes et didactique) : c) A2
-Q66 (Programmes et didactique) : c) B1
-Q67 (Programmes et didactique) : a) l'expression orale en continu
-Q68 (Programmes et didactique) : c) l'interaction orale
-Q69 (Programmes et didactique) : a) un acteur social qui accomplit des tâches
-Q70 (Programmes et didactique) : b) une production concrète qui mobilise les acquis
-Q71 (Programmes et didactique) : a) aider l'élève à progresser pendant l'apprentissage
-Q72 (Programmes et didactique) : d) en fin de séquence, pour faire le bilan
-Q73 (Programmes et didactique) : c) « Langages »
-Q74 (Programmes et didactique) : b) « Voyages et migrations »
-Q75 (Programmes et didactique) : a) des valeurs de la République et du métier
-Q76 (Programmes et didactique) : b) de civilisation
-Q77 (Programmes et didactique) : c) remobiliser ce qui a été vu la séance précédente
-Q78 (Programmes et didactique) : c) courte, claire et construite avec les élèves
-Q79 (Programmes et didactique) : b) Langues, littératures et cultures étrangères et régionales
-Q80 (Programmes et didactique) : c) le baccalauréat et le \emph{bachiller} espagnol
-Q81 (Langue et traduction) : d) leísmo (admis pour une personne masculine)
-Q82 (Langue et traduction) : a) laísmo (incorrect)
-Q83 (Langue et traduction) : a) de passif réfléchi
-Q84 (Langue et traduction) : c) réciproque
-Q85 (Langue et traduction) : d) une probabilité
-Q86 (Langue et traduction) : b) une obligation (mais l'usage la confond souvent avec la probabilité)
-Q87 (Langue et traduction) : a) Il est devenu aveugle.
-Q88 (Langue et traduction) : c) Mes parents me manquent.
-Q89 (Langue et traduction) : b) \emph{Solo tiene dos hijos.}
-Q90 (Langue et traduction) : b) \emph{Fue él quien lo hizo.}
-Q91 (Langue et traduction) : a) \emph{supiera}
-Q92 (Langue et traduction) : b) \emph{notara}
-Q93 (Langue et traduction) : b) le pronom personnel et l'adverbe d'affirmation
-Q94 (Langue et traduction) : a) \emph{Aún no ha llegado.}
-Q95 (Langue et traduction) : d) prononcer \emph{ll} et \emph{y} de la même façon
-Q96 (Langue et traduction) : b) \emph{vos sos}
-Q1 B (La fin du franquisme) : d) \emph{Operación Ogro}
-Q2 B (La fin du franquisme) : a) Carlos Arias Navarro
-Q3 B (La fin du franquisme) : c) les syndicats officiels réunissant patrons et ouvriers
-Q4 B (La fin du franquisme) : b) les partisans d'une ouverture limitée du régime
-Q5 B (La fin du franquisme) : a) la croissance économique des années 1960
-Q6 B (La fin du franquisme) : d) le tourisme et l'argent des émigrés
-Q7 B (La fin du franquisme) : a) l'Église qui prend ses distances avec le régime
-Q8 B (La fin du franquisme) : b) Felipe González
-Q9 B (La fin du franquisme) : d) en catalan
-Q10 B (La fin du franquisme) : d) Luis García Berlanga
-Q11 B (La fin du franquisme) : b) le siège de la police politique (Puerta del Sol)
-Q12 B (La fin du franquisme) : c) le tribunal chargé des délits politiques
-Q13 B (La fin du franquisme) : a) 14 avril 1931
-Q14 B (La fin du franquisme) : c) les États-Unis
-Q15 B (La fin du franquisme) : d) la guerre civile vue par le régime comme croisade
-Q16 B (La fin du franquisme) : a) les vaincus
-Q17 B (La Transition démocratique) : c) 15 décembre 1976
-Q18 B (La Transition démocratique) : c) 15 juin 1977
-Q19 B (La Transition démocratique) : d) la réforme « de la loi à la loi »
-Q20 B (La Transition démocratique) : d) du 23-F
-Q21 B (La Transition démocratique) : a) leur « \emph{harakiri} »
-Q22 B (La Transition démocratique) : a) d'empêcher de juger les crimes du franquisme
-Q23 B (La Transition démocratique) : d) à l'intervention télévisée du roi
-Q24 B (La Transition démocratique) : d) Jaime Milans del Bosch
-Q25 B (La Transition démocratique) : a) Pedro Almodóvar et Alaska
-Q26 B (La Transition démocratique) : d) 1981
-Q27 B (La Transition démocratique) : b) 2
-Q28 B (La Transition démocratique) : d) d'intervenir dans une communauté autonome
-Q29 B (La Transition démocratique) : a) le système politique issu de la Constitution de 1978
-Q30 B (La Transition démocratique) : a) la justice argentine (\emph{querella argentina})
-Q31 B (La Transition démocratique) : a) la rupture négociée
-Q32 B (La Transition démocratique) : b) le consensus
-Q33 B (La caída de Madrid et le roman de la mémoire) : d) Anagrama
-Q34 B (La caída de Madrid et le roman de la mémoire) : a) choral (polyphonique)
-Q35 B (La caída de Madrid et le roman de la mémoire) : d) Valence
-Q36 B (La caída de Madrid et le roman de la mémoire) : c) \emph{La larga marcha}
-Q37 B (La caída de Madrid et le roman de la mémoire) : d) l'anticipation
-Q38 B (La caída de Madrid et le roman de la mémoire) : c) le récit vu par un personnage
-Q39 B (La caída de Madrid et le roman de la mémoire) : b) Javier Cercas
-Q40 B (La caída de Madrid et le roman de la mémoire) : a) \emph{Episodios de una guerra interminable}
-Q41 B (La caída de Madrid et le roman de la mémoire) : d) la lutte des classes
-Q42 B (La caída de Madrid et le roman de la mémoire) : b) la bourgeoisie
-Q43 B (La caída de Madrid et le roman de la mémoire) : a) le portrait
-Q44 B (La caída de Madrid et le roman de la mémoire) : c) l'arrière-plan historique
-Q45 B (La caída de Madrid et le roman de la mémoire) : d) Puerta del Sol
-Q46 B (La caída de Madrid et le roman de la mémoire) : a) la veillée funèbre
-Q47 B (La caída de Madrid et le roman de la mémoire) : a) le bureau
-Q48 B (La caída de Madrid et le roman de la mémoire) : c) le concierge
-Q49 B (Œuvres et axes du programme) : c) catalane
-Q50 B (Œuvres et axes du programme) : b) l'invasion napoléonienne
-Q51 B (Œuvres et axes du programme) : a) Bailén
-Q52 B (Œuvres et axes du programme) : c) Ferdinand VII
-Q53 B (Œuvres et axes du programme) : d) César Rubio
-Q54 B (Œuvres et axes du programme) : c) un professeur d'histoire
-Q55 B (Œuvres et axes du programme) : b) 1971
-Q56 B (Œuvres et axes du programme) : c) \emph{Fuera del juego}
-Q57 B (Œuvres et axes du programme) : d) Seconde
-Q58 B (Œuvres et axes du programme) : b) cycle 4
-Q59 B (Œuvres et axes du programme) : b) 1917
-Q60 B (Œuvres et axes du programme) : b) PRI
-Q61 B (Œuvres et axes du programme) : a) \emph{Palabras a los intelectuales} (1961)
-Q62 B (Œuvres et axes du programme) : b) 26 juillet 1953
-Q63 B (Œuvres et axes du programme) : c) l'insoumission
-Q64 B (Œuvres et axes du programme) : a) l'intellectuel engagé
-Q65 B (Programmes et didactique) : c) B2
-Q66 B (Programmes et didactique) : a) indépendant
-Q67 B (Programmes et didactique) : b) la médiation
-Q68 B (Programmes et didactique) : a) la compréhension de l'oral
-Q69 B (Programmes et didactique) : d) d'une problématique liée à un thème ou un axe culturel
-Q70 B (Programmes et didactique) : a) préparer progressivement la tâche finale
-Q71 B (Programmes et didactique) : d) au début, pour connaître les acquis
-Q72 B (Programmes et didactique) : d) co-évaluation
-Q73 B (Programmes et didactique) : b) « Art et pouvoir »
-Q74 B (Programmes et didactique) : a) « Vivre entre générations »
-Q75 B (Programmes et didactique) : a) \emph{La caída de Madrid} de Rafael Chirbes
-Q76 B (Programmes et didactique) : b) des documents hors programme
-Q77 B (Programmes et didactique) : c) le travail en binômes ou en groupes
-Q78 B (Programmes et didactique) : b) courte, précise et accompagnée d'un exemple si besoin
-Q79 B (Programmes et didactique) : a) Première puis Terminale
-Q80 B (Programmes et didactique) : c) en partie en espagnol
-Q81 B (Langue et traduction) : b) dequeísmo (incorrect)
-Q82 B (Langue et traduction) : b) queísmo
-Q83 B (Langue et traduction) : a) \emph{le} (COI) devant \emph{lo}
-Q84 B (Langue et traduction) : c) impersonnelle
-Q85 B (Langue et traduction) : d) il s'est mis à pleurer
-Q86 B (Langue et traduction) : c) une durée jusqu'au présent
-Q87 B (Langue et traduction) : c) Ce n'est pas la peine que tu viennes.
-Q88 B (Langue et traduction) : c) Il a eu honte.
-Q89 B (Langue et traduction) : a) \emph{Hace diez años que se fue.}
-Q90 B (Langue et traduction) : d) \emph{el país con el que sueño}
-Q91 B (Langue et traduction) : c) \emph{supieras}
-Q92 B (Langue et traduction) : a) \emph{recibas}
-Q93 B (Langue et traduction) : c) \emph{Quiero más té.}
-Q94 B (Langue et traduction) : a) \emph{No sé si vendrá.}
-Q95 B (Langue et traduction) : a) \emph{vení}
-Q96 B (Langue et traduction) : c) \emph{ustedes}
-Q1 C (La fin du franquisme) : d) 1969
-Q2 C (La fin du franquisme) : d) 27 septembre 1975
-Q3 C (La fin du franquisme) : a) la police armée (uniforme gris)
-Q4 C (La fin du franquisme) : a) un syndicat clandestin lié au PCE
-Q5 C (La fin du franquisme) : b) \emph{Spain is different}
-Q6 C (La fin du franquisme) : c) 1969
-Q7 C (La fin du franquisme) : a) \emph{la Pasionaria}
-Q8 C (La fin du franquisme) : c) 1950
-Q9 C (La fin du franquisme) : a) interdite en Espagne
-Q10 C (La fin du franquisme) : b) Carlos Saura
-Q11 C (La fin du franquisme) : d) la clandestinité
-Q12 C (La fin du franquisme) : a) le mouchard
-Q13 C (La fin du franquisme) : d) 1955
-Q14 C (La fin du franquisme) : c) 1953
-Q15 C (La fin du franquisme) : b) la guérilla antifranquiste des montagnes
-Q16 C (La fin du franquisme) : b) l'alliance du régime et de l'Église catholique
-Q17 C (La Transition démocratique) : b) 6 décembre 1978
-Q18 C (La Transition démocratique) : a) octobre 1982
-Q19 C (La Transition démocratique) : b) Leopoldo Calvo-Sotelo
-Q20 C (La Transition démocratique) : c) « \emph{Ciutadans de Catalunya, ja sóc aquí!} »
-Q21 C (La Transition démocratique) : b) le consensus tacite pour ne pas solder les comptes du passé
-Q22 C (La Transition démocratique) : a) transition « pactée » ou « consensuelle »
-Q23 C (La Transition démocratique) : c) le général Gutiérrez Mellado
-Q24 C (La Transition démocratique) : c) la menace de coup d'État militaire
-Q25 C (La Transition démocratique) : a) la famille du poète franquiste Leopoldo Panero
-Q26 C (La Transition démocratique) : d) Enrique Tierno Galván
-Q27 C (La Transition démocratique) : c) non confessionnel (\emph{aconfesional})
-Q28 C (La Transition démocratique) : c) de contrôler la constitutionnalité des lois
-Q29 C (La Transition démocratique) : b) l'impunité des responsables franquistes
-Q30 C (La Transition démocratique) : c) Felipe González
-Q31 C (La Transition démocratique) : c) la persistance des valeurs franquistes dans la société
-Q32 C (La Transition démocratique) : d) la réconciliation nationale
-Q33 C (La caída de Madrid et le roman de la mémoire) : c) Madrid
-Q34 C (La caída de Madrid et le roman de la mémoire) : a) José Ricart
-Q35 C (La caída de Madrid et le roman de la mémoire) : d) \emph{Los viejos amigos}
-Q36 C (La caída de Madrid et le roman de la mémoire) : a) la spéculation immobilière sur la côte méditerranéenne
-Q37 C (La caída de Madrid et le roman de la mémoire) : a) le flux de pensées d'un personnage
-Q38 C (La caída de Madrid et le roman de la mémoire) : d) la pluralité des voix
-Q39 C (La caída de Madrid et le roman de la mémoire) : d) Carmen Martín Gaite
-Q40 C (La caída de Madrid et le roman de la mémoire) : a) Miguel Delibes
-Q41 C (La caída de Madrid et le roman de la mémoire) : c) la fin d'une époque
-Q42 C (La caída de Madrid et le roman de la mémoire) : d) la mémoire historique
-Q43 C (La caída de Madrid et le roman de la mémoire) : c) la critique sociale
-Q44 C (La caída de Madrid et le roman de la mémoire) : b) le tournant
-Q45 C (La caída de Madrid et le roman de la mémoire) : b) l'incertitude
-Q46 C (La caída de Madrid et le roman de la mémoire) : a) la relève
-Q47 C (La caída de Madrid et le roman de la mémoire) : d) la domestique
-Q48 C (La caída de Madrid et le roman de la mémoire) : b) le marché noir
-Q49 C (Œuvres et axes du programme) : c) 1808
-Q50 C (Œuvres et axes du programme) : b) 1808
-Q51 C (Œuvres et axes du programme) : b) Cadix
-Q52 C (Œuvres et axes du programme) : a) 1814
-Q53 C (Œuvres et axes du programme) : c) d'un héros de la Révolution mexicaine portant le même nom
-Q54 C (Œuvres et axes du programme) : d) américain
-Q55 C (Œuvres et axes du programme) : c) l'Union des écrivains et artistes de Cuba (UNEAC)
-Q56 C (Œuvres et axes du programme) : c) Mario Vargas Llosa
-Q57 C (Œuvres et axes du programme) : d) Première (et Terminale)
-Q58 C (Œuvres et axes du programme) : b) « Langages »
-Q59 C (Œuvres et axes du programme) : b) Lázaro Cárdenas
-Q60 C (Œuvres et axes du programme) : c) Emiliano Zapata
-Q61 C (Œuvres et axes du programme) : c) 1961
-Q62 C (Œuvres et axes du programme) : c) l'URSS
-Q63 C (Œuvres et axes du programme) : a) celui qui fait de grands gestes, le faiseur (imposteur)
-Q64 C (Œuvres et axes du programme) : d) le patriotisme
-Q65 C (Programmes et didactique) : b) 2001
-Q66 C (Programmes et didactique) : c) la médiation
-Q67 C (Programmes et didactique) : a) l'expression écrite
-Q68 C (Programmes et didactique) : c) 6
-Q69 C (Programmes et didactique) : a) faire émettre des hypothèses et activer le lexique
-Q70 C (Programmes et didactique) : d) adapter les tâches et les aides aux besoins des élèves
-Q71 C (Programmes et didactique) : c) ce qui est attendu à chaque niveau de réussite
-Q72 C (Programmes et didactique) : b) aux niveaux du CECRL
-Q73 C (Programmes et didactique) : b) « Citoyenneté et mondes virtuels »
-Q74 C (Programmes et didactique) : a) « Le passé dans le présent »
-Q75 C (Programmes et didactique) : a) une problématique et une exploitation pédagogique
-Q76 C (Programmes et didactique) : d) du français vers l'espagnol
-Q77 C (Programmes et didactique) : a) la \emph{jota}, la \emph{r} roulée, l'accent tonique
-Q78 C (Programmes et didactique) : d) reprendre les difficultés repérées pour aider à les dépasser
-Q79 C (Programmes et didactique) : c) une troisième langue vivante optionnelle
-Q80 C (Programmes et didactique) : d) « \emph{Altérité et convivencia} »
-Q81 C (Langue et traduction) : d) \emph{Estoy seguro de que viene.}
-Q82 C (Langue et traduction) : d) \emph{Creo que es verdad.}
-Q83 C (Langue et traduction) : c) réfléchie
-Q84 C (Langue et traduction) : b) un événement involontaire
-Q85 C (Langue et traduction) : b) une habitude
-Q86 C (Langue et traduction) : b) une action répétée et diffuse (péjorative)
-Q87 C (Langue et traduction) : a) Il a eu beau essayer, il n'y est pas arrivé.
-Q88 C (Langue et traduction) : d) Il venait de sortir quand le téléphone a sonné.
-Q89 C (Langue et traduction) : a) \emph{Dicen que va a llover.}
-Q90 C (Langue et traduction) : c) \emph{Cuanto más envejece, más sabio es.}
-Q91 C (Langue et traduction) : a) \emph{jures}
-Q92 C (Langue et traduction) : d) \emph{se lo dijera}
-Q93 C (Langue et traduction) : a) sans accent
-Q94 C (Langue et traduction) : a) \emph{exámenes}
-Q95 C (Langue et traduction) : b) en Amérique hispanique et aux Canaries
-Q96 C (Langue et traduction) : a) de Buenos Aires
-Q1 D (La fin du franquisme) : a) des militants d'ETA
-Q2 D (La fin du franquisme) : c) le Sahara espagnol
-Q3 D (La fin du franquisme) : b) des dirigeants de Comisiones Obreras
-Q4 D (La fin du franquisme) : c) la succession assurée du régime
-Q5 D (La fin du franquisme) : c) Madrid, la Catalogne et le Pays basque
-Q6 D (La fin du franquisme) : c) de l'accès des classes moyennes à l'automobile
-Q7 D (La fin du franquisme) : b) des forces d'opposition
-Q8 D (La fin du franquisme) : d) au Portugal
-Q9 D (La fin du franquisme) : a) le repli des intellectuels restés en Espagne
-Q10 D (La fin du franquisme) : b) Luis Martín-Santos
-Q11 D (La fin du franquisme) : a) le cachot
-Q12 D (La fin du franquisme) : b) l'amnistie
-Q13 D (La fin du franquisme) : d) 1959
-Q14 D (La fin du franquisme) : d) 1939
-Q15 D (La fin du franquisme) : b) l'autarcie économique des années 1940
-Q16 D (La fin du franquisme) : c) les années de famine de l'après-guerre
-Q17 D (La Transition démocratique) : b) 23 février 1981
-Q18 D (La Transition démocratique) : d) 1er janvier 1986
-Q19 D (La Transition démocratique) : c) Antonio Tejero au Congrès
-Q20 D (La Transition démocratique) : d) 1977
-Q21 D (La Transition démocratique) : b) Manuel Fraga et Jordi Solé Tura
-Q22 D (La Transition démocratique) : d) 1979
-Q23 D (La Transition démocratique) : b) la tendance putschiste
-Q24 D (La Transition démocratique) : d) les années de terrorisme
-Q25 D (La Transition démocratique) : b) la Constitution de 1978
-Q26 D (La Transition démocratique) : a) 1976
-Q27 D (La Transition démocratique) : b) le défenseur des droits des citoyens
-Q28 D (La Transition démocratique) : d) 6 décembre
-Q29 D (La Transition démocratique) : c) 1982
-Q30 D (La Transition démocratique) : c) le maintien de l'Espagne dans l'OTAN
-Q31 D (La Transition démocratique) : c) la volonté de prolonger le franquisme
-Q32 D (La Transition démocratique) : d) la légalisation des partis
-Q33 D (La caída de Madrid et le roman de la mémoire) : d) d'une famille bourgeoise, de policiers, d'étudiants et de militants
-Q34 D (La caída de Madrid et le roman de la mémoire) : c) la chute d'un régime et d'une époque
-Q35 D (La caída de Madrid et le roman de la mémoire) : d) les ravages de la crise de 2008
-Q36 D (La caída de Madrid et le roman de la mémoire) : a) de l'Espagne du franquisme à la démocratie
-Q37 D (La caída de Madrid et le roman de la mémoire) : c) l'ellipse (saut dans le temps)
-Q38 D (La caída de Madrid et le roman de la mémoire) : b) le narrateur qui est aussi personnage
-Q39 D (La caída de Madrid et le roman de la mémoire) : d) Rafael Sánchez Ferlosio
-Q40 D (La caída de Madrid et le roman de la mémoire) : a) Mercè Rodoreda
-Q41 D (La caída de Madrid et le roman de la mémoire) : a) le militantisme
-Q42 D (La caída de Madrid et le roman de la mémoire) : d) l'héritage du franquisme
-Q43 D (La caída de Madrid et le roman de la mémoire) : a) la voix narrative
-Q44 D (La caída de Madrid et le roman de la mémoire) : c) le contrepoint
-Q45 D (La caída de Madrid et le roman de la mémoire) : d) l'attente
-Q46 D (La caída de Madrid et le roman de la mémoire) : a) le mot d'ordre
-Q47 D (La caída de Madrid et le roman de la mémoire) : b) la pension (petit hôtel)
-Q48 D (La caída de Madrid et le roman de la mémoire) : c) le cumul de plusieurs emplois
-Q49 D (Œuvres et axes du programme) : c) \emph{la Pepa}
-Q50 D (Œuvres et axes du programme) : d) Joseph Bonaparte
-Q51 D (Œuvres et axes du programme) : a) la guerre d'Indépendance
-Q52 D (Œuvres et axes du programme) : d) 1814
-Q53 D (Œuvres et axes du programme) : a) le mensonge et la démagogie de la vie politique mexicaine
-Q54 D (Œuvres et axes du programme) : b) la Révolution mexicaine et ses héritiers
-Q55 D (Œuvres et axes du programme) : a) de la liberté de création face au pouvoir
-Q56 D (Œuvres et axes du programme) : b) cubain
-Q57 D (Œuvres et axes du programme) : b) « Vivre entre générations »
-Q58 D (Œuvres et axes du programme) : b) « De la fin du franquisme à la Transition démocratique »
-Q59 D (Œuvres et axes du programme) : d) Mariano Azuela
-Q60 D (Œuvres et axes du programme) : a) Carlos Fuentes
-Q61 D (Œuvres et axes du programme) : d) Fidel Castro
-Q62 D (Œuvres et axes du programme) : b) \emph{el quinquenio gris}
-Q63 D (Œuvres et axes du programme) : c) le mythe
-Q64 D (Œuvres et axes du programme) : c) la domination
-Q65 D (Programmes et didactique) : a) expérimenté
-Q66 D (Programmes et didactique) : b) B1
-Q67 D (Programmes et didactique) : c) la compréhension de l'écrit
-Q68 D (Programmes et didactique) : b) l'interaction orale
-Q69 D (Programmes et didactique) : b) CECRL
-Q70 D (Programmes et didactique) : b) un document produit pour des locuteurs natifs, non pour la classe
-Q71 D (Programmes et didactique) : c) une étape normale de l'apprentissage
-Q72 D (Programmes et didactique) : b) l'autonomie et la conscience de ses progrès
-Q73 D (Programmes et didactique) : c) « Territoire et mémoire »
-Q74 D (Programmes et didactique) : a) « Sauver la planète, penser les futurs possibles »
-Q75 D (Programmes et didactique) : a) de l'espagnol vers le français
-Q76 D (Programmes et didactique) : d) devenirenseignant.\allowbreak gouv.fr
-Q77 D (Programmes et didactique) : d) la répétition collective
-Q78 D (Programmes et didactique) : c) organiser le lexique et les idées
-Q79 D (Programmes et didactique) : d) \emph{EsaBac}
-Q80 D (Programmes et didactique) : c) l'allemand
-Q81 D (Langue et traduction) : d) \emph{Le di el libro a María.}
-Q82 D (Langue et traduction) : d) \emph{Me alegro de que hayas venido.}
-Q83 D (Langue et traduction) : c) intensive (aspectuelle)
-Q84 D (Langue et traduction) : a) impersonnelle
-Q85 D (Langue et traduction) : a) le résultat accompli
-Q86 D (Langue et traduction) : c) cela a coûté environ mille euros
-Q87 D (Langue et traduction) : d) Il va peut-être pleuvoir.
-Q88 D (Langue et traduction) : c) Il n'habite plus ici.
-Q89 D (Langue et traduction) : c) \emph{Es necesario que lo sepas.}
-Q90 D (Langue et traduction) : b) \emph{No esperaba que viniera.}
-Q91 D (Langue et traduction) : b) \emph{hubiera}
-Q92 D (Langue et traduction) : b) \emph{pueda}
-Q93 D (Langue et traduction) : a) \emph{caracteres}
-Q94 D (Langue et traduction) : a) le \emph{s} comme un \emph{z} (interdental)
-Q95 D (Langue et traduction) : a) \emph{computadora}
-Q96 D (Langue et traduction) : b) la \emph{Real Academia Española} (RAE)
+Q1 (Littérature : La caída de Madrid (Chirbes)) : a) 2000
+Q2 (Littérature : La caída de Madrid (Chirbes)) : b) la veille de la mort de Franco, le 19 novembre 1975
+Q3 (Littérature : La caída de Madrid (Chirbes)) : d) 1949
+Q4 (Littérature : La caída de Madrid (Chirbes)) : d) 2015
+Q5 (Littérature : La caída de Madrid (Chirbes)) : d) le discours indirect libre
+Q6 (Littérature : La caída de Madrid (Chirbes)) : c) le retour en arrière
+Q7 (Littérature : La caída de Madrid (Chirbes)) : d) Camilo José Cela
+Q8 (Littérature : La caída de Madrid (Chirbes)) : d) Miguel Delibes
+Q9 (Littérature : La caída de Madrid (Chirbes)) : c) l'opportunisme
+Q10 (Littérature : La caída de Madrid (Chirbes)) : d) le retournement de veste
+Q11 (Littérature : La caída de Madrid (Chirbes)) : a) le registre familier
+Q12 (Littérature : La caída de Madrid (Chirbes)) : b) la tension dramatique
+Q13 (Littérature : La caída de Madrid (Chirbes)) : c) les bulletins médicaux
+Q14 (Littérature : La caída de Madrid (Chirbes)) : c) l'agonie
+Q15 (Littérature : La caída de Madrid (Chirbes)) : d) la réunion de discussion habituelle
+Q16 (Littérature : La caída de Madrid (Chirbes)) : c) le veilleur de nuit des rues
+Q17 (Civilisation : fin du franquisme et Transition) : b) 20 novembre 1975
+Q18 (Civilisation : fin du franquisme et Transition) : d) 20 décembre 1973
+Q19 (Civilisation : fin du franquisme et Transition) : d) le noyau des franquistes immobilistes
+Q20 (Civilisation : fin du franquisme et Transition) : b) l'organisation politique unique du régime
+Q21 (Civilisation : fin du franquisme et Transition) : a) 1959
+Q22 (Civilisation : fin du franquisme et Transition) : d) l'Opus Dei
+Q23 (Civilisation : fin du franquisme et Transition) : b) Santiago Carrillo
+Q24 (Civilisation : fin du franquisme et Transition) : b) \emph{contubernio}
+Q25 (Civilisation : fin du franquisme et Transition) : d) Manuel Fraga
+Q26 (Civilisation : fin du franquisme et Transition) : b) Lluís Llach
+Q27 (Civilisation : fin du franquisme et Transition) : b) l'état d'urgence (suspension des libertés)
+Q28 (Civilisation : fin du franquisme et Transition) : a) le prisonnier politique
+Q29 (Civilisation : fin du franquisme et Transition) : b) le titre de Franco (chef)
+Q30 (Civilisation : fin du franquisme et Transition) : c) le palais, résidence de Franco près de Madrid
+Q31 (Civilisation : fin du franquisme et Transition) : a) 22 novembre 1975
+Q32 (Civilisation : fin du franquisme et Transition) : d) juillet 1976
+Q33 (Civilisation : fin du franquisme et Transition) : a) UCD (\emph{Unión de Centro Democrático})
+Q34 (Civilisation : fin du franquisme et Transition) : b) \emph{Alianza Popular}
+Q35 (Civilisation : fin du franquisme et Transition) : d) \emph{Sábado Santo Rojo}
+Q36 (Civilisation : fin du franquisme et Transition) : d) économiques et sociaux
+Q37 (Civilisation : fin du franquisme et Transition) : d) des avocats du travail liés au PCE et à CCOO
+Q38 (Civilisation : fin du franquisme et Transition) : b) d'ETA, des GRAPO et de l'extrême droite
+Q39 (Civilisation : fin du franquisme et Transition) : d) la désillusion politique après l'espoir de la Transition
+Q40 (Civilisation : fin du franquisme et Transition) : a) la fin de la censure sur la nudité au cinéma et dans la presse
+Q41 (Civilisation : fin du franquisme et Transition) : b) la monarchie parlementaire
+Q42 (Civilisation : fin du franquisme et Transition) : b) titre VIII
+Q43 (Civilisation : fin du franquisme et Transition) : c) Javier Cercas
+Q44 (Civilisation : fin du franquisme et Transition) : d) \emph{Cuéntame cómo pasó}
+Q45 (Civilisation : fin du franquisme et Transition) : d) la Constitution
+Q46 (Civilisation : fin du franquisme et Transition) : c) les élections
+Q47 (Civilisation : fin du franquisme et Transition) : d) « \emph{Ciutadans de Catalunya, ja sóc aquí} »
+Q48 (Civilisation : fin du franquisme et Transition) : a) le \emph{Estatut de Sau}
+Q49 (Langages (cycle 4)) : b) prononcer \emph{ll} et \emph{y} de la même façon
+Q50 (Langages (cycle 4)) : a) \emph{vos sos}
+Q51 (Langages (cycle 4)) : b) le castillan
+Q52 (Langages (cycle 4)) : d) \emph{el euskera}
+Q53 (Langages (cycle 4)) : a) le quechua
+Q54 (Langages (cycle 4)) : d) le Paraguay
+Q55 (Langages (cycle 4)) : d) du nahuatl
+Q56 (Langages (cycle 4)) : c) du taïno (Antilles)
+Q57 (Langages (cycle 4)) : b) le Mexique
+Q58 (Langages (cycle 4)) : d) 500 millions de locuteurs natifs
+Q59 (Langages (cycle 4)) : d) un mélange d'espagnol et d'anglais parlé aux États-Unis
+Q60 (Langages (cycle 4)) : d) \emph{aparcar / estacionar}
+Q61 (Langages (cycle 4)) : c) Velázquez
+Q62 (Langages (cycle 4)) : b) Goya
+Q63 (Langages (cycle 4)) : c) Quino (Argentine)
+Q64 (Langages (cycle 4)) : b) Francisco Ibáñez
+Q65 (Langages (cycle 4)) : c) \emph{dos besos}
+Q66 (Langages (cycle 4)) : c) tutoyer
+Q67 (Langages (cycle 4)) : a) en Andalousie
+Q68 (Langages (cycle 4)) : c) sur les rives du Río de la Plata (Buenos Aires, Montevideo)
+Q69 (Langages (cycle 4)) : a) la une
+Q70 (Langages (cycle 4)) : b) le gros titre d'un article
+Q71 (Langages (cycle 4)) : a) mieux vaut tard que jamais
+Q72 (Langages (cycle 4)) : d) l'avenir appartient à ceux qui se lèvent tôt
+Q73 (Vivre entre générations (Seconde)) : c) les petits-enfants
+Q74 (Vivre entre générations (Seconde)) : b) les arrière-grands-parents
+Q75 (Vivre entre générations (Seconde)) : a) la perte de Cuba, de Porto Rico et des Philippines en 1898
+Q76 (Vivre entre générations (Seconde)) : b) l'hommage au poète Góngora pour le tricentenaire de sa mort
+Q77 (Vivre entre générations (Seconde)) : c) leurs petits-enfants enlevés sous la dictature
+Q78 (Vivre entre générations (Seconde)) : c) 1976 à 1983
+Q79 (Vivre entre générations (Seconde)) : b) 1er et 2 novembre
+Q80 (Vivre entre générations (Seconde)) : c) l'autel d'offrandes dédié aux défunts
+Q81 (Vivre entre générations (Seconde)) : d) un jeune qui n'étudie pas et ne travaille pas
+Q82 (Vivre entre générations (Seconde)) : a) un jeune salarié qui gagne environ 1 000 euros par mois
+Q83 (Vivre entre générations (Seconde)) : a) 83 ans
+Q84 (Vivre entre générations (Seconde)) : c) 1,1 à 1,2 enfant par femme
+Q85 (Vivre entre générations (Seconde)) : d) huit ans de deuil
+Q86 (Vivre entre générations (Seconde)) : b) le monologue d'une veuve devant le corps de son mari
+Q87 (Vivre entre générations (Seconde)) : a) le fossé entre les générations
+Q88 (Vivre entre générations (Seconde)) : c) le passage de témoin d'une génération à l'autre
+Q89 (Vivre entre générations (Seconde)) : b) l'enfance
+Q90 (Vivre entre générations (Seconde)) : b) la vieillesse
+Q91 (Vivre entre générations (Seconde)) : a) \emph{iba}
+Q92 (Vivre entre générations (Seconde)) : b) \emph{escribía}
+Q93 (Vivre entre générations (Seconde)) : b) deux noms de famille
+Q94 (Vivre entre générations (Seconde)) : a) le premier nom de son père
+Q95 (Vivre entre générations (Seconde)) : d) l'exode des républicains espagnols vers la France en 1939
+Q96 (Vivre entre générations (Seconde)) : b) le Chili
+Q1 B (Littérature : La caída de Madrid (Chirbes)) : d) Anagrama
+Q2 B (Littérature : La caída de Madrid (Chirbes)) : a) choral (polyphonique)
+Q3 B (Littérature : La caída de Madrid (Chirbes)) : c) Valence
+Q4 B (Littérature : La caída de Madrid (Chirbes)) : b) \emph{La larga marcha}
+Q5 B (Littérature : La caída de Madrid (Chirbes)) : a) l'anticipation
+Q6 B (Littérature : La caída de Madrid (Chirbes)) : d) le récit vu par un personnage
+Q7 B (Littérature : La caída de Madrid (Chirbes)) : a) Javier Cercas
+Q8 B (Littérature : La caída de Madrid (Chirbes)) : b) \emph{Episodios de una guerra interminable}
+Q9 B (Littérature : La caída de Madrid (Chirbes)) : d) la lutte des classes
+Q10 B (Littérature : La caída de Madrid (Chirbes)) : d) la bourgeoisie
+Q11 B (Littérature : La caída de Madrid (Chirbes)) : b) le portrait
+Q12 B (Littérature : La caída de Madrid (Chirbes)) : c) l'arrière-plan historique
+Q13 B (Littérature : La caída de Madrid (Chirbes)) : a) Puerta del Sol
+Q14 B (Littérature : La caída de Madrid (Chirbes)) : c) la veillée funèbre
+Q15 B (Littérature : La caída de Madrid (Chirbes)) : d) le bureau
+Q16 B (Littérature : La caída de Madrid (Chirbes)) : a) le concierge
+Q17 B (Civilisation : fin du franquisme et Transition) : c) \emph{Operación Ogro}
+Q18 B (Civilisation : fin du franquisme et Transition) : c) Carlos Arias Navarro
+Q19 B (Civilisation : fin du franquisme et Transition) : d) les syndicats officiels réunissant patrons et ouvriers
+Q20 B (Civilisation : fin du franquisme et Transition) : d) les partisans d'une ouverture limitée du régime
+Q21 B (Civilisation : fin du franquisme et Transition) : a) la croissance économique des années 1960
+Q22 B (Civilisation : fin du franquisme et Transition) : a) le tourisme et l'argent des émigrés
+Q23 B (Civilisation : fin du franquisme et Transition) : d) l'Église qui prend ses distances avec le régime
+Q24 B (Civilisation : fin du franquisme et Transition) : d) Felipe González
+Q25 B (Civilisation : fin du franquisme et Transition) : a) en catalan
+Q26 B (Civilisation : fin du franquisme et Transition) : d) Luis García Berlanga
+Q27 B (Civilisation : fin du franquisme et Transition) : b) le siège de la police politique (Puerta del Sol)
+Q28 B (Civilisation : fin du franquisme et Transition) : d) le tribunal chargé des délits politiques
+Q29 B (Civilisation : fin du franquisme et Transition) : a) la guerre civile vue par le régime comme croisade
+Q30 B (Civilisation : fin du franquisme et Transition) : a) les vaincus
+Q31 B (Civilisation : fin du franquisme et Transition) : a) 15 décembre 1976
+Q32 B (Civilisation : fin du franquisme et Transition) : b) 15 juin 1977
+Q33 B (Civilisation : fin du franquisme et Transition) : d) la réforme « de la loi à la loi »
+Q34 B (Civilisation : fin du franquisme et Transition) : a) du 23-F
+Q35 B (Civilisation : fin du franquisme et Transition) : d) leur « \emph{harakiri} »
+Q36 B (Civilisation : fin du franquisme et Transition) : c) d'empêcher de juger les crimes du franquisme
+Q37 B (Civilisation : fin du franquisme et Transition) : d) à l'intervention télévisée du roi
+Q38 B (Civilisation : fin du franquisme et Transition) : c) Jaime Milans del Bosch
+Q39 B (Civilisation : fin du franquisme et Transition) : b) Pedro Almodóvar et Alaska
+Q40 B (Civilisation : fin du franquisme et Transition) : a) 1981
+Q41 B (Civilisation : fin du franquisme et Transition) : d) 2
+Q42 B (Civilisation : fin du franquisme et Transition) : b) d'intervenir dans une communauté autonome
+Q43 B (Civilisation : fin du franquisme et Transition) : a) le système politique issu de la Constitution de 1978
+Q44 B (Civilisation : fin du franquisme et Transition) : c) la justice argentine (\emph{querella argentina})
+Q45 B (Civilisation : fin du franquisme et Transition) : d) la rupture négociée
+Q46 B (Civilisation : fin du franquisme et Transition) : a) le consensus
+Q47 B (Civilisation : fin du franquisme et Transition) : a) le \emph{Estatuto de Guernica}
+Q48 B (Civilisation : fin du franquisme et Transition) : c) de l'Andalousie
+Q49 B (Langages (cycle 4)) : c) \emph{vení}
+Q50 B (Langages (cycle 4)) : b) \emph{ustedes}
+Q51 B (Langages (cycle 4)) : a) il n'est pas une langue indo-européenne
+Q52 B (Langages (cycle 4)) : c) le galicien
+Q53 B (Langages (cycle 4)) : d) le nahuatl
+Q54 B (Langages (cycle 4)) : c) Mapuches du Chili et d'Argentine
+Q55 B (Langages (cycle 4)) : b) du quechua
+Q56 B (Langages (cycle 4)) : c) de l'arabe
+Q57 B (Langages (cycle 4)) : d) « \emph{Limpia, fija y da esplendor} »
+Q58 B (Langages (cycle 4)) : b) 1713
+Q59 B (Langages (cycle 4)) : b) \emph{camión}
+Q60 B (Langages (cycle 4)) : b) \emph{almuerzo}
+Q61 B (Langages (cycle 4)) : a) Picasso
+Q62 B (Langages (cycle 4)) : b) Dalí
+Q63 B (Langages (cycle 4)) : c) la case d'une bande dessinée
+Q64 B (Langages (cycle 4)) : a) la bulle
+Q65 B (Langages (cycle 4)) : c) vouvoyer
+Q66 B (Langages (cycle 4)) : a) le moment passé à table à discuter après le repas
+Q67 B (Langages (cycle 4)) : b) du tango
+Q68 B (Langages (cycle 4)) : a) du Mexique
+Q69 B (Langages (cycle 4)) : d) une fausse nouvelle
+Q70 B (Langages (cycle 4)) : a) la presse people
+Q71 B (Langages (cycle 4)) : d) chien qui aboie ne mord pas
+Q72 B (Langages (cycle 4)) : d) dis-moi qui tu fréquentes, je te dirai qui tu es
+Q73 B (Vivre entre générations (Seconde)) : b) le gendre
+Q74 B (Vivre entre générations (Seconde)) : a) la belle-fille (épouse du fils)
+Q75 B (Vivre entre générations (Seconde)) : a) la \emph{Generación del 27}
+Q76 B (Vivre entre générations (Seconde)) : b) la \emph{Generación del 98}
+Q77 B (Vivre entre générations (Seconde)) : c) le foulard blanc
+Q78 B (Vivre entre générations (Seconde)) : b) les personnes enlevées et assassinées en secret par la dictature
+Q79 B (Vivre entre générations (Seconde)) : a) \emph{el cempasúchil}
+Q80 B (Vivre entre générations (Seconde)) : c) José Guadalupe Posada
+Q81 B (Vivre entre générations (Seconde)) : b) 30 ans
+Q82 B (Vivre entre générations (Seconde)) : b) quitter le foyer familial et devenir autonome
+Q83 B (Vivre entre générations (Seconde)) : a) la retraite
+Q84 B (Vivre entre générations (Seconde)) : c) les personnes âgées
+Q85 B (Vivre entre générations (Seconde)) : d) Buendía
+Q86 B (Vivre entre générations (Seconde)) : c) s'occuper de sa mère jusqu'à sa mort au lieu de se marier
+Q87 B (Vivre entre générations (Seconde)) : c) hériter
+Q88 B (Vivre entre générations (Seconde)) : c) l'héritage
+Q89 B (Vivre entre générations (Seconde)) : a) le troisième âge
+Q90 B (Vivre entre générations (Seconde)) : d) les 15 ans d'une jeune fille
+Q91 B (Vivre entre générations (Seconde)) : c) \emph{Mi abuelo solía leer el periódico}
+Q92 B (Vivre entre générations (Seconde)) : a) \emph{Los jóvenes ya no ven la tele}
+Q93 B (Vivre entre générations (Seconde)) : c) peut être choisi par les parents
+Q94 B (Vivre entre générations (Seconde)) : a) garde ses noms de famille
+Q95 B (Vivre entre générations (Seconde)) : a) Lázaro Cárdenas
+Q96 B (Vivre entre générations (Seconde)) : c) des enfants républicains évacués en URSS pendant la guerre civile
+Q1 C (Littérature : La caída de Madrid (Chirbes)) : d) Madrid
+Q2 C (Littérature : La caída de Madrid (Chirbes)) : d) José Ricart
+Q3 C (Littérature : La caída de Madrid (Chirbes)) : a) \emph{Los viejos amigos}
+Q4 C (Littérature : La caída de Madrid (Chirbes)) : a) la spéculation immobilière sur la côte méditerranéenne
+Q5 C (Littérature : La caída de Madrid (Chirbes)) : b) le flux de pensées d'un personnage
+Q6 C (Littérature : La caída de Madrid (Chirbes)) : c) la pluralité des voix
+Q7 C (Littérature : La caída de Madrid (Chirbes)) : a) Carmen Martín Gaite
+Q8 C (Littérature : La caída de Madrid (Chirbes)) : c) Miguel Delibes
+Q9 C (Littérature : La caída de Madrid (Chirbes)) : a) la fin d'une époque
+Q10 C (Littérature : La caída de Madrid (Chirbes)) : b) la mémoire historique
+Q11 C (Littérature : La caída de Madrid (Chirbes)) : d) la critique sociale
+Q12 C (Littérature : La caída de Madrid (Chirbes)) : a) le tournant
+Q13 C (Littérature : La caída de Madrid (Chirbes)) : d) l'incertitude
+Q14 C (Littérature : La caída de Madrid (Chirbes)) : c) la relève
+Q15 C (Littérature : La caída de Madrid (Chirbes)) : b) la domestique
+Q16 C (Littérature : La caída de Madrid (Chirbes)) : b) le marché noir
+Q17 C (Civilisation : fin du franquisme et Transition) : b) 1969
+Q18 C (Civilisation : fin du franquisme et Transition) : a) 27 septembre 1975
+Q19 C (Civilisation : fin du franquisme et Transition) : b) la police armée (uniforme gris)
+Q20 C (Civilisation : fin du franquisme et Transition) : c) un syndicat clandestin lié au PCE
+Q21 C (Civilisation : fin du franquisme et Transition) : b) \emph{Spain is different}
+Q22 C (Civilisation : fin du franquisme et Transition) : a) 1969
+Q23 C (Civilisation : fin du franquisme et Transition) : c) \emph{la Pasionaria}
+Q24 C (Civilisation : fin du franquisme et Transition) : c) 1950
+Q25 C (Civilisation : fin du franquisme et Transition) : a) interdite en Espagne
+Q26 C (Civilisation : fin du franquisme et Transition) : d) Carlos Saura
+Q27 C (Civilisation : fin du franquisme et Transition) : c) la clandestinité
+Q28 C (Civilisation : fin du franquisme et Transition) : c) le mouchard
+Q29 C (Civilisation : fin du franquisme et Transition) : b) la guérilla antifranquiste des montagnes
+Q30 C (Civilisation : fin du franquisme et Transition) : c) l'alliance du régime et de l'Église catholique
+Q31 C (Civilisation : fin du franquisme et Transition) : c) 6 décembre 1978
+Q32 C (Civilisation : fin du franquisme et Transition) : d) octobre 1982
+Q33 C (Civilisation : fin du franquisme et Transition) : c) Leopoldo Calvo-Sotelo
+Q34 C (Civilisation : fin du franquisme et Transition) : a) « \emph{Ciutadans de Catalunya, ja sóc aquí!} »
+Q35 C (Civilisation : fin du franquisme et Transition) : d) le consensus tacite pour ne pas solder les comptes du passé
+Q36 C (Civilisation : fin du franquisme et Transition) : a) transition « pactée » ou « consensuelle »
+Q37 C (Civilisation : fin du franquisme et Transition) : a) le général Gutiérrez Mellado
+Q38 C (Civilisation : fin du franquisme et Transition) : d) la menace de coup d'État militaire
+Q39 C (Civilisation : fin du franquisme et Transition) : d) la famille du poète franquiste Leopoldo Panero
+Q40 C (Civilisation : fin du franquisme et Transition) : a) Enrique Tierno Galván
+Q41 C (Civilisation : fin du franquisme et Transition) : c) non confessionnel (\emph{aconfesional})
+Q42 C (Civilisation : fin du franquisme et Transition) : d) de contrôler la constitutionnalité des lois
+Q43 C (Civilisation : fin du franquisme et Transition) : c) l'impunité des responsables franquistes
+Q44 C (Civilisation : fin du franquisme et Transition) : b) Felipe González
+Q45 C (Civilisation : fin du franquisme et Transition) : b) la persistance des valeurs franquistes dans la société
+Q46 C (Civilisation : fin du franquisme et Transition) : a) la réconciliation nationale
+Q47 C (Civilisation : fin du franquisme et Transition) : d) 17 communautés autonomes et 2 villes autonomes
+Q48 C (Civilisation : fin du franquisme et Transition) : b) le président du gouvernement basque
+Q49 C (Langages (cycle 4)) : c) en Amérique hispanique et aux Canaries
+Q50 C (Langages (cycle 4)) : b) de Buenos Aires
+Q51 C (Langages (cycle 4)) : b) de l'occitan
+Q52 C (Langages (cycle 4)) : a) \emph{el valenciano}
+Q53 C (Langages (cycle 4)) : c) Titicaca
+Q54 C (Langages (cycle 4)) : d) la Bolivie
+Q55 C (Langages (cycle 4)) : c) « si Dieu le veut »
+Q56 C (Langages (cycle 4)) : c) du nahuatl
+Q57 C (Langages (cycle 4)) : d) Antonio de Nebrija
+Q58 C (Langages (cycle 4)) : b) l'\emph{Instituto Cervantes}
+Q59 C (Langages (cycle 4)) : b) \emph{mercado}
+Q60 C (Langages (cycle 4)) : c) \emph{aspirar la alfombra}
+Q61 C (Langages (cycle 4)) : c) Frida Kahlo
+Q62 C (Langages (cycle 4)) : c) Diego Rivera
+Q63 C (Langages (cycle 4)) : a) le tournage d'un film
+Q64 C (Langages (cycle 4)) : d) Luis Buñuel et Salvador Dalí
+Q65 C (Langages (cycle 4)) : b) 21 h ou 22 h
+Q66 C (Langages (cycle 4)) : c) un compliment adressé dans la rue
+Q67 C (Langages (cycle 4)) : a) la Colombie
+Q68 C (Langages (cycle 4)) : c) Porto Rico
+Q69 C (Langages (cycle 4)) : a) un débat entre chroniqueurs
+Q70 C (Langages (cycle 4)) : d) 1976
+Q71 C (Langages (cycle 4)) : c) savoir se taire
+Q72 C (Langages (cycle 4)) : b) un virelangue
+Q73 C (Vivre entre générations (Seconde)) : b) les beaux-parents
+Q74 C (Vivre entre générations (Seconde)) : a) les membres de la famille (la parenté)
+Q75 C (Vivre entre générations (Seconde)) : a) Vicente Aleixandre
+Q76 C (Vivre entre générations (Seconde)) : d) Gabriel García Márquez
+Q77 C (Vivre entre générations (Seconde)) : a) des enfants volés sous la dictature qui ont retrouvé leur véritable identité
+Q78 C (Vivre entre générations (Seconde)) : d) 2007
+Q79 C (Vivre entre générations (Seconde)) : c) des petites têtes de mort en sucre
+Q80 C (Vivre entre générations (Seconde)) : d) 2008
+Q81 C (Vivre entre générations (Seconde)) : d) 15 mai 2011
+Q82 C (Vivre entre générations (Seconde)) : d) la \emph{Puerta del Sol}
+Q83 C (Vivre entre générations (Seconde)) : c) l'Espagne rurale qui se dépeuple
+Q84 C (Vivre entre générations (Seconde)) : b) une maison de retraite
+Q85 C (Vivre entre générations (Seconde)) : b) son vieux maître d'école, don Gregorio
+Q86 C (Vivre entre générations (Seconde)) : b) de cultivateurs de pêches menacée d'expulsion
+Q87 C (Vivre entre générations (Seconde)) : a) élever ses enfants
+Q88 C (Vivre entre générations (Seconde)) : d) le legs, ce que l'on transmet
+Q89 C (Vivre entre générations (Seconde)) : a) la majorité (l'âge adulte légal)
+Q90 C (Vivre entre générations (Seconde)) : c) un trentenaire
+Q91 C (Vivre entre générations (Seconde)) : a) \emph{Mi abuela todavía trabaja}
+Q92 C (Vivre entre générations (Seconde)) : d) de nos jours
+Q93 C (Vivre entre générations (Seconde)) : a) le prénom
+Q94 C (Vivre entre générations (Seconde)) : a) la marraine
+Q95 C (Vivre entre générations (Seconde)) : b) d'obtenir la nationalité espagnole
+Q96 C (Vivre entre générations (Seconde)) : a) l'Allemagne, la France et la Suisse
+Q1 D (Littérature : La caída de Madrid (Chirbes)) : a) d'une famille bourgeoise, de policiers, d'étudiants et de militants
+Q2 D (Littérature : La caída de Madrid (Chirbes)) : c) la chute d'un régime et d'une époque
+Q3 D (Littérature : La caída de Madrid (Chirbes)) : b) les ravages de la crise de 2008
+Q4 D (Littérature : La caída de Madrid (Chirbes)) : c) de l'Espagne du franquisme à la démocratie
+Q5 D (Littérature : La caída de Madrid (Chirbes)) : c) l'ellipse (saut dans le temps)
+Q6 D (Littérature : La caída de Madrid (Chirbes)) : c) le narrateur qui est aussi personnage
+Q7 D (Littérature : La caída de Madrid (Chirbes)) : b) Rafael Sánchez Ferlosio
+Q8 D (Littérature : La caída de Madrid (Chirbes)) : d) Mercè Rodoreda
+Q9 D (Littérature : La caída de Madrid (Chirbes)) : a) le militantisme
+Q10 D (Littérature : La caída de Madrid (Chirbes)) : b) l'héritage du franquisme
+Q11 D (Littérature : La caída de Madrid (Chirbes)) : a) la voix narrative
+Q12 D (Littérature : La caída de Madrid (Chirbes)) : b) le contrepoint
+Q13 D (Littérature : La caída de Madrid (Chirbes)) : d) l'attente
+Q14 D (Littérature : La caída de Madrid (Chirbes)) : d) le mot d'ordre
+Q15 D (Littérature : La caída de Madrid (Chirbes)) : b) la pension (petit hôtel)
+Q16 D (Littérature : La caída de Madrid (Chirbes)) : c) le cumul de plusieurs emplois
+Q17 D (Civilisation : fin du franquisme et Transition) : b) des militants d'ETA
+Q18 D (Civilisation : fin du franquisme et Transition) : d) le Sahara espagnol
+Q19 D (Civilisation : fin du franquisme et Transition) : c) des dirigeants de Comisiones Obreras
+Q20 D (Civilisation : fin du franquisme et Transition) : d) la succession assurée du régime
+Q21 D (Civilisation : fin du franquisme et Transition) : b) Madrid, la Catalogne et le Pays basque
+Q22 D (Civilisation : fin du franquisme et Transition) : d) de l'accès des classes moyennes à l'automobile
+Q23 D (Civilisation : fin du franquisme et Transition) : b) des forces d'opposition
+Q24 D (Civilisation : fin du franquisme et Transition) : d) au Portugal
+Q25 D (Civilisation : fin du franquisme et Transition) : b) le repli des intellectuels restés en Espagne
+Q26 D (Civilisation : fin du franquisme et Transition) : a) Luis Martín-Santos
+Q27 D (Civilisation : fin du franquisme et Transition) : b) le cachot
+Q28 D (Civilisation : fin du franquisme et Transition) : d) l'amnistie
+Q29 D (Civilisation : fin du franquisme et Transition) : c) l'autarcie économique des années 1940
+Q30 D (Civilisation : fin du franquisme et Transition) : c) les années de famine de l'après-guerre
+Q31 D (Civilisation : fin du franquisme et Transition) : c) 23 février 1981
+Q32 D (Civilisation : fin du franquisme et Transition) : d) 1er janvier 1986
+Q33 D (Civilisation : fin du franquisme et Transition) : d) Antonio Tejero au Congrès
+Q34 D (Civilisation : fin du franquisme et Transition) : c) 1977
+Q35 D (Civilisation : fin du franquisme et Transition) : d) Manuel Fraga et Jordi Solé Tura
+Q36 D (Civilisation : fin du franquisme et Transition) : a) 1979
+Q37 D (Civilisation : fin du franquisme et Transition) : c) la tendance putschiste
+Q38 D (Civilisation : fin du franquisme et Transition) : b) les années de terrorisme
+Q39 D (Civilisation : fin du franquisme et Transition) : d) la Constitution de 1978
+Q40 D (Civilisation : fin du franquisme et Transition) : a) 1976
+Q41 D (Civilisation : fin du franquisme et Transition) : a) le défenseur des droits des citoyens
+Q42 D (Civilisation : fin du franquisme et Transition) : d) 6 décembre
+Q43 D (Civilisation : fin du franquisme et Transition) : a) 1982
+Q44 D (Civilisation : fin du franquisme et Transition) : c) le maintien de l'Espagne dans l'OTAN
+Q45 D (Civilisation : fin du franquisme et Transition) : d) la volonté de prolonger le franquisme
+Q46 D (Civilisation : fin du franquisme et Transition) : a) la légalisation des partis
+Q47 D (Civilisation : fin du franquisme et Transition) : b) \emph{la Xunta}
+Q48 D (Civilisation : fin du franquisme et Transition) : c) 1977
+Q49 D (Langages (cycle 4)) : c) \emph{computadora}
+Q50 D (Langages (cycle 4)) : d) la \emph{Real Academia Española} (RAE)
+Q51 D (Langages (cycle 4)) : a) réprimées dans la vie publique
+Q52 D (Langages (cycle 4)) : d) catalan
+Q53 D (Langages (cycle 4)) : a) au Guatemala et dans le sud du Mexique
+Q54 D (Langages (cycle 4)) : b) maya (k'iche')
+Q55 D (Langages (cycle 4)) : a) du taïno
+Q56 D (Langages (cycle 4)) : b) de l'arabe
+Q57 D (Langages (cycle 4)) : b) le \emph{Premio Cervantes}
+Q58 D (Langages (cycle 4)) : b) les États-Unis
+Q59 D (Langages (cycle 4)) : d) \emph{correo electrónico}
+Q60 D (Langages (cycle 4)) : a) \emph{programa informático}
+Q61 D (Langages (cycle 4)) : d) Fernando Botero
+Q62 D (Langages (cycle 4)) : b) El Greco
+Q63 D (Langages (cycle 4)) : c) Guillermo del Toro
+Q64 D (Langages (cycle 4)) : c) Alfonso Cuarón
+Q65 D (Langages (cycle 4)) : a) \emph{¡Ojo!} (attention !)
+Q66 D (Langages (cycle 4)) : b) \emph{¡Que aproveche!}
+Q67 D (Langages (cycle 4)) : c) la \emph{cueca}
+Q68 D (Langages (cycle 4)) : b) le chant
+Q69 D (Langages (cycle 4)) : b) se diffuser massivement sur internet
+Q70 D (Langages (cycle 4)) : b) le présentateur de radio
+Q71 D (Langages (cycle 4)) : c) Ramón Gómez de la Serna
+Q72 D (Langages (cycle 4)) : b) rien ne sert de courir, il faut partir à point
+Q73 D (Vivre entre générations (Seconde)) : c) \emph{los padres}
+Q74 D (Vivre entre générations (Seconde)) : a) le demi-frère
+Q75 D (Vivre entre générations (Seconde)) : a) Julio Cortázar
+Q76 D (Vivre entre générations (Seconde)) : d) la \emph{Generación del 98}
+Q77 D (Vivre entre générations (Seconde)) : d) 2022
+Q78 D (Vivre entre générations (Seconde)) : c) 2019
+Q79 D (Vivre entre générations (Seconde)) : d) \emph{Coco}
+Q80 D (Vivre entre générations (Seconde)) : c) le lien entre les vivants et leurs ancêtres disparus
+Q81 D (Vivre entre générations (Seconde)) : d) parmi les plus élevés d'Europe
+Q82 D (Vivre entre générations (Seconde)) : d) la génération de jeunes sacrifiée par la crise
+Q83 D (Vivre entre générations (Seconde)) : c) le taux de natalité
+Q84 D (Vivre entre générations (Seconde)) : a) s'occuper des grands-parents
+Q85 D (Vivre entre générations (Seconde)) : a) la Manche
+Q86 D (Vivre entre générations (Seconde)) : c) Manuel Rivas
+Q87 D (Vivre entre générations (Seconde)) : d) le conflit entre générations
+Q88 D (Vivre entre générations (Seconde)) : c) transmettre des valeurs
+Q89 D (Vivre entre générations (Seconde)) : c) l'âge mûr
+Q90 D (Vivre entre générations (Seconde)) : b) vieillir
+Q91 D (Vivre entre générations (Seconde)) : b) \emph{había}
+Q92 D (Vivre entre générations (Seconde)) : b) le \emph{pretérito imperfecto}
+Q93 D (Vivre entre générations (Seconde)) : a) le surnom
+Q94 D (Vivre entre générations (Seconde)) : a) Lorca
+Q95 D (Vivre entre générations (Seconde)) : a) 450 000
+Q96 D (Vivre entre générations (Seconde)) : b) \emph{retornados}
