@@ -85,6 +85,15 @@
     for (let i = 0; out.length < N && gs.some(g => g.length); i++) { const g = gs[i % gs.length]; if (g.length) out.push(g.pop()); }
     return shuffle(out);
   }
+  // a theme's id in a mixed game is "<level>_<theme>": the same name for both, to keep ticks when the choice changes
+  const thKey = (key, id) => isMix(key) ? id : key + "_" + id;
+  function selHTML(lv) {
+    const keys = isMix(lv) ? mixKeys(lv) : [lv];
+    const subs = Object.keys(D.SUBJECTS).filter(sb => keys.some(k => D.LEVELS[k].subject === sb));
+    const tog = (id, vals, on, lab) => `<div class="seg" id="${id}" role="group">${vals.map(v => `<button type="button" data-v="${v}" aria-pressed="${on(v)}">${lab(v)}</button>`).join("")}</div>`;
+    return `<label class="f">Matières ${tog("mat", Object.keys(D.SUBJECTS), sb => subs.includes(sb), sb => D.SUBJECTS[sb])}</label>` +
+      subs.map(sb => `<label class="f">${subs.length > 1 ? "Niveaux en " + D.SUBJECTS[sb].toLowerCase() : "Niveaux"} ${tog("lv-" + sb, LKEYS.filter(k => D.LEVELS[k].subject === sb), k => keys.includes(k), k => D.LEVELS[k].label)}</label>`).join("");
+  }
   function level(key) {
     let L;
     if (isMix(key) && mixKeys(key).length) {
@@ -986,11 +995,7 @@
           </section>`}
           <section class="panel setup1">
             <h2>Préparer la partie</h2>
-            <label class="f">Matière ${segs("mat", [...Object.keys(D.SUBJECTS), "mix"], isMix(H.level) ? "mix" : D.LEVELS[H.level].subject, v => v === "mix" ? "Mélanger" : D.SUBJECTS[v])}</label>
-            ${isMix(H.level) ? `<div class="f mixbox"><span style="font-weight:700;font-size:15px">Matières à mélanger</span>
-              ${Object.keys(D.SUBJECTS).map(sb => `<div class="mixrow"><label class="mixchk"><input type="checkbox" data-mx="${sb}" ${H.mixSel && H.mixSel[sb] ? "checked" : ""}> ${D.SUBJECTS[sb]}</label>
-                ${segs("mxl-" + sb, LKEYS.filter(k => D.LEVELS[k].subject === sb), (H.mixLv || {})[sb], v => D.LEVELS[v].label)}</div>`).join("")}</div>`
-            : `<label class="f">Niveau ${segs("lv", LKEYS.filter(k => D.LEVELS[k].subject === D.LEVELS[H.level].subject), H.level, v => D.LEVELS[v].label)}</label>`}
+            ${selHTML(H.level)}
             <label class="f">Questions par joueur ${segs("nq", [10, 20, 40], H.nQ)}</label>
             <div class="f"><span style="font-weight:700;font-size:15px">Thèmes</span>
               <div class="checks">${L.themes.map(t => `<label><input type="checkbox" data-th="${t.id}" ${H.themes[t.id] ? "checked" : ""}> ${esc(t.label)}</label>`).join("")}</div></div>
@@ -1000,25 +1005,26 @@
             <div class="err" id="herr"></div>
           </section>
         </div>` + credit;
-      const setLv = v => { if (v === H.level) return; H.level = v; L = level(v); H.themes = Object.fromEntries(L.themes.map(t => [t.id, true])); save(); pushAll(); draw(); };
-      bindSeg("lv", setLv);
-      const applyMix = () => setLv("mix:" + Object.keys(D.SUBJECTS).filter(sb => H.mixSel[sb]).map(sb => H.mixLv[sb]).join(","));
-      bindSeg("mat", v => {
-        if (v === "mix") {
-          if (isMix(H.level)) return;
-          const cur = D.LEVELS[H.level].subject;
-          H.mixSel = {}; H.mixLv = {};
-          Object.keys(D.SUBJECTS).forEach(sb => { H.mixSel[sb] = true; H.mixLv[sb] = sb === cur ? H.level : LKEYS.find(k => D.LEVELS[k].subject === sb); });
-          return applyMix();
-        }
-        if (isMix(H.level) || v !== D.LEVELS[H.level].subject) setLv(LKEYS.find(k => D.LEVELS[k].subject === v));
-      });
-      app.querySelectorAll("[data-mx]").forEach(cb => { cb.onchange = () => {
-        H.mixSel[cb.dataset.mx] = cb.checked;
-        if (!Object.values(H.mixSel).some(Boolean)) { H.mixSel[cb.dataset.mx] = true; cb.checked = true; return; } // at least one subject
-        applyMix();
+      // ticked themes stay ticked when the choice of levels changes, new themes start ticked
+      const setLv = v => {
+        if (v === H.level) return;
+        const old = {}; Object.entries(H.themes || {}).forEach(([id, on]) => { old[thKey(H.level, id)] = on; });
+        H.level = v; L = level(v);
+        H.themes = Object.fromEntries(L.themes.map(t => { const o = old[thKey(v, t.id)]; return [t.id, o === undefined ? true : o]; }));
+        save(); pushAll(); draw();
+      };
+      // subjects and levels: each button is ticked or unticked; several levels make one mixed game
+      const selKeys = isMix(H.level) ? mixKeys(H.level) : [H.level];
+      const applySel = keys => { keys = LKEYS.filter(k => keys.includes(k)); if (keys.length) setLv(keys.length === 1 ? keys[0] : "mix:" + keys.join(",")); };
+      document.querySelectorAll("#mat button").forEach(b => { b.onclick = () => {
+        const sb = b.dataset.v, on = selKeys.some(k => D.LEVELS[k].subject === sb);
+        applySel(on ? selKeys.filter(k => D.LEVELS[k].subject !== sb) : [...selKeys, (H.lastLv || {})[sb] || LKEYS.find(k => D.LEVELS[k].subject === sb)]);
       }; });
-      Object.keys(D.SUBJECTS).forEach(sb => bindSeg("mxl-" + sb, v => { H.mixLv[sb] = v; H.mixSel[sb] = true; applyMix(); }));
+      Object.keys(D.SUBJECTS).forEach(sb => document.querySelectorAll(`#lv-${sb} button`).forEach(b => { b.onclick = () => {
+        const k = b.dataset.v;
+        H.lastLv = Object.assign({}, H.lastLv, { [sb]: k });
+        applySel(selKeys.includes(k) ? selKeys.filter(x => x !== k) : [...selKeys, k]);
+      }; }));
       bindSeg("nq", v => { H.nQ = +v; save(); draw(); });
       bindSeg("nb", v => { H.nBots = +v; rebuildBots(); draw(); });
       bindSeg("bl", v => { H.botLvl = +v; rebuildBots(); draw(); });
