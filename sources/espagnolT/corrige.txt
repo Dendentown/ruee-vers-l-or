@@ -1,0 +1,384 @@
+Q1 (Fictions et réalités) : a) le dénouement
+Q2 (Fictions et réalités) : b) l'intrigue
+Q3 (Fictions et réalités) : d) Macondo
+Q4 (Fictions et réalités) : d) Comala
+Q5 (Fictions et réalités) : d) le roman policier
+Q6 (Fictions et réalités) : c) l'essai
+Q7 (Fictions et réalités) : d) une métaphore
+Q8 (Fictions et réalités) : d) une comparaison
+Q9 (Fictions et réalités) : c) le cauchemar
+Q10 (Fictions et réalités) : d) la folie
+Q11 (Fictions et réalités) : a) des romans de chevalerie
+Q12 (Fictions et réalités) : b) Rocinante
+Q13 (Fictions et réalités) : c) Antonio Machado
+Q14 (Fictions et réalités) : c) Calderón de la Barca
+Q15 (Fictions et réalités) : d) inspiré de faits réels
+Q16 (Fictions et réalités) : c) vraisemblable
+Q17 (Innovations scientifiques et responsabilité) : b) le chercheur
+Q18 (Innovations scientifiques et responsabilité) : d) la recherche
+Q19 (Innovations scientifiques et responsabilité) : d) les OGM
+Q20 (Innovations scientifiques et responsabilité) : b) le clonage
+Q21 (Innovations scientifiques et responsabilité) : a) l'algorithme
+Q22 (Innovations scientifiques et responsabilité) : d) l'automatisation
+Q23 (Innovations scientifiques et responsabilité) : b) l'espérance de vie
+Q24 (Innovations scientifiques et responsabilité) : b) le système de santé public
+Q25 (Innovations scientifiques et responsabilité) : d) l'empreinte carbone
+Q26 (Innovations scientifiques et responsabilité) : b) le développement durable
+Q27 (Innovations scientifiques et responsabilité) : b) les neurones
+Q28 (Innovations scientifiques et responsabilité) : a) sous-marins
+Q29 (Innovations scientifiques et responsabilité) : b) néanmoins
+Q30 (Innovations scientifiques et responsabilité) : c) bien que, même si
+Q31 (Innovations scientifiques et responsabilité) : a) \emph{controle}
+Q32 (Innovations scientifiques et responsabilité) : d) \emph{encuentre}
+Q33 (Territoire et mémoire) : a) la souveraineté
+Q34 (Territoire et mémoire) : b) la personne déplacée
+Q35 (Territoire et mémoire) : d) tourner la page
+Q36 (Territoire et mémoire) : d) commémorer
+Q37 (Territoire et mémoire) : d) Chiapas (Mexique)
+Q38 (Territoire et mémoire) : b) aymara
+Q39 (Territoire et mémoire) : d) 2022
+Q40 (Territoire et mémoire) : a) volés à leurs familles sous le franquisme et après
+Q41 (Territoire et mémoire) : b) les îles Malouines
+Q42 (Territoire et mémoire) : b) 2016
+Q43 (Territoire et mémoire) : c) l'Espagne rurale qui se dépeuple
+Q44 (Territoire et mémoire) : d) les bidonvilles (Argentine)
+Q45 (Territoire et mémoire) : d) l'indépendance
+Q46 (Territoire et mémoire) : c) la Catalogne
+Q47 (Territoire et mémoire) : d) Andalousie
+Q48 (Territoire et mémoire) : a) Patagonie chilienne
+Q49 (Citoyenneté et mondes virtuels) : b) l'engagement
+Q50 (Citoyenneté et mondes virtuels) : a) les devoirs civiques
+Q51 (Citoyenneté et mondes virtuels) : b) l'internaute
+Q52 (Citoyenneté et mondes virtuels) : d) l'anonymat
+Q53 (Citoyenneté et mondes virtuels) : a) les fausses informations
+Q54 (Citoyenneté et mondes virtuels) : d) vérifier la source
+Q55 (Citoyenneté et mondes virtuels) : d) indignés
+Q56 (Citoyenneté et mondes virtuels) : c) les violences faites aux femmes
+Q57 (Citoyenneté et mondes virtuels) : b) s'engager pour une cause
+Q58 (Citoyenneté et mondes virtuels) : d) le bénévolat
+Q59 (Citoyenneté et mondes virtuels) : d) le journalisme citoyen
+Q60 (Citoyenneté et mondes virtuels) : d) la liberté de la presse
+Q61 (Citoyenneté et mondes virtuels) : c) \emph{tomaría}
+Q62 (Citoyenneté et mondes virtuels) : b) \emph{escuchara}
+Q63 (Citoyenneté et mondes virtuels) : c) il ne fait aucun doute que
+Q64 (Citoyenneté et mondes virtuels) : b) je suis contre
+Q65 (Traduction et grammaire) : c) \emph{Me dijeron que te ibas.}
+Q66 (Traduction et grammaire) : c) \emph{Uno no puede saberlo todo.}
+Q67 (Traduction et grammaire) : a) \emph{La ciudad se convirtió en un símbolo.}
+Q68 (Traduction et grammaire) : c) \emph{Se puso pálido.}
+Q69 (Traduction et grammaire) : a) \emph{Ha vuelto a trabajar.}
+Q70 (Traduction et grammaire) : b) \emph{Acabo de verlo.}
+Q71 (Traduction et grammaire) : a) \emph{el autor cuyos libros leo}
+Q72 (Traduction et grammaire) : d) \emph{la película de la que te hablé}
+Q73 (Traduction et grammaire) : c) \emph{Quería que vinieras.}
+Q74 (Traduction et grammaire) : b) \emph{Me gustaría que estuvieras aquí.}
+Q75 (Traduction et grammaire) : a) \emph{Lo más importante es la salud.}
+Q76 (Traduction et grammaire) : b) \emph{No sabes lo difícil que es.}
+Q77 (Traduction et grammaire) : c) \emph{La reunión tuvo lugar ayer.}
+Q78 (Traduction et grammaire) : c) \emph{¡Ten cuidado!}
+Q79 (Traduction et grammaire) : b) \emph{Al llegar, vi el problema.}
+Q80 (Traduction et grammaire) : c) \emph{Se aprende leyendo.}
+Q81 (Analyser un document) : d) Il s'agit d'un extrait de roman.
+Q82 (Analyser un document) : a) le thème principal
+Q83 (Analyser un document) : a) insiste sur
+Q84 (Analyser un document) : c) met en relief
+Q85 (Analyser un document) : d) émouvant
+Q86 (Analyser un document) : b) un ton nostalgique
+Q87 (Analyser un document) : a) ensuite
+Q88 (Analyser un document) : c) enfin
+Q89 (Analyser un document) : b) au second plan
+Q90 (Analyser un document) : b) dans la partie supérieure
+Q91 (Analyser un document) : a) soutenir que
+Q92 (Analyser un document) : b) douter de
+Q93 (Analyser un document) : b) \emph{Territorio y memoria}
+Q94 (Analyser un document) : a) \emph{Innovaciones científicas y responsabilidad}
+Q95 (Analyser un document) : d) \emph{tenga}
+Q96 (Analyser un document) : b) \emph{llueve}
+Q1 B (Fictions et réalités) : d) le conte, la nouvelle
+Q2 B (Fictions et réalités) : a) le récit
+Q3 B (Fictions et réalités) : c) les Buendía
+Q4 B (Fictions et réalités) : b) comme ordinaires
+Q5 B (Fictions et réalités) : a) la pièce de théâtre
+Q6 B (Fictions et réalités) : d) le recueil de poèmes
+Q7 B (Fictions et réalités) : a) une hyperbole
+Q8 B (Fictions et réalités) : b) une personnification
+Q9 B (Fictions et réalités) : d) la tromperie
+Q10 B (Fictions et réalités) : d) l'espoir enthousiaste
+Q11 B (Fictions et réalités) : b) Dulcinea del Toboso
+Q12 B (Fictions et réalités) : c) la Manche
+Q13 B (Fictions et réalités) : a) Federico García Lorca
+Q14 B (Fictions et réalités) : c) Pablo Neruda
+Q15 B (Fictions et réalités) : d) fictif
+Q16 B (Fictions et réalités) : a) la chronique
+Q17 B (Innovations scientifiques et responsabilité) : c) la découverte
+Q18 B (Innovations scientifiques et responsabilité) : c) l'invention
+Q19 B (Innovations scientifiques et responsabilité) : d) la manipulation génétique
+Q20 B (Innovations scientifiques et responsabilité) : d) 2021
+Q21 B (Innovations scientifiques et responsabilité) : a) la cyberattaque
+Q22 B (Innovations scientifiques et responsabilité) : a) la réalité virtuelle
+Q23 B (Innovations scientifiques et responsabilité) : d) la guérison, le traitement
+Q24 B (Innovations scientifiques et responsabilité) : d) la contagion
+Q25 B (Innovations scientifiques et responsabilité) : a) la transition énergétique
+Q26 B (Innovations scientifiques et responsabilité) : d) les combustibles fossiles
+Q27 B (Innovations scientifiques et responsabilité) : b) la biologie moléculaire
+Q28 B (Innovations scientifiques et responsabilité) : d) 1906
+Q29 B (Innovations scientifiques et responsabilité) : a) il faut souligner que
+Q30 B (Innovations scientifiques et responsabilité) : a) quant à
+Q31 B (Innovations scientifiques et responsabilité) : a) \emph{fallara}
+Q32 B (Innovations scientifiques et responsabilité) : b) \emph{salga}
+Q33 B (Territoire et mémoire) : d) l'enracinement
+Q34 B (Territoire et mémoire) : a) le paysage
+Q35 B (Territoire et mémoire) : d) la réparation (des victimes)
+Q36 B (Territoire et mémoire) : c) la réconciliation
+Q37 B (Territoire et mémoire) : d) au Chili et en Argentine
+Q38 B (Territoire et mémoire) : c) 1992
+Q39 B (Territoire et mémoire) : b) Collioure (France)
+Q40 B (Territoire et mémoire) : a) de nombreux républicains espagnols exilés
+Q41 B (Territoire et mémoire) : d) 1848
+Q42 B (Territoire et mémoire) : b) au Mexique
+Q43 B (Territoire et mémoire) : a) la ville-dortoir
+Q44 B (Territoire et mémoire) : c) le dépeuplement
+Q45 B (Territoire et mémoire) : d) 2018
+Q46 B (Territoire et mémoire) : a) le mouvement indépendantiste
+Q47 B (Territoire et mémoire) : a) Argentine
+Q48 B (Territoire et mémoire) : c) aux Canaries
+Q49 B (Citoyenneté et mondes virtuels) : c) la corruption
+Q50 B (Citoyenneté et mondes virtuels) : b) la transparence
+Q51 B (Citoyenneté et mondes virtuels) : a) l'identité numérique
+Q52 B (Citoyenneté et mondes virtuels) : c) le métavers
+Q53 B (Citoyenneté et mondes virtuels) : d) le biais
+Q54 B (Citoyenneté et mondes virtuels) : c) l'esprit critique
+Q55 B (Citoyenneté et mondes virtuels) : b) la légalisation de l'avortement
+Q56 B (Citoyenneté et mondes virtuels) : c) le vert
+Q57 B (Citoyenneté et mondes virtuels) : d) élever la voix
+Q58 B (Citoyenneté et mondes virtuels) : b) lutter pour l'égalité
+Q59 B (Citoyenneté et mondes virtuels) : b) l'abonnement
+Q60 B (Citoyenneté et mondes virtuels) : b) le gros titre
+Q61 B (Citoyenneté et mondes virtuels) : a) \emph{había}
+Q62 B (Citoyenneté et mondes virtuels) : b) \emph{había leído}
+Q63 B (Citoyenneté et mondes virtuels) : c) de mon point de vue
+Q64 B (Citoyenneté et mondes virtuels) : a) il faut tenir compte du fait que
+Q65 B (Traduction et grammaire) : c) \emph{En España se come tarde.}
+Q66 B (Traduction et grammaire) : a) \emph{Se construye un hospital.}
+Q67 B (Traduction et grammaire) : b) \emph{Se hizo abogada.}
+Q68 B (Traduction et grammaire) : a) \emph{Se volvió desconfiado.}
+Q69 B (Traduction et grammaire) : d) \emph{Llevo un año viviendo aquí.}
+Q70 B (Traduction et grammaire) : a) \emph{Se fue hace dos horas.}
+Q71 B (Traduction et grammaire) : d) \emph{la mujer cuyo hijo es médico}
+Q72 B (Traduction et grammaire) : d) \emph{el amigo del que me acuerdo}
+Q73 B (Traduction et grammaire) : b) \emph{Era necesario que se fueran.}
+Q74 B (Traduction et grammaire) : a) \emph{Me pidió que la ayudara.}
+Q75 B (Traduction et grammaire) : a) \emph{lo bueno es que…}
+Q76 B (Traduction et grammaire) : b) \emph{lo de ayer}
+Q77 B (Traduction et grammaire) : c) \emph{Tienes razón.}
+Q78 B (Traduction et grammaire) : b) \emph{Las tormentas me dan miedo.}
+Q79 B (Traduction et grammaire) : a) \emph{Al salir, cierra la puerta.}
+Q80 B (Traduction et grammaire) : c) \emph{Llegó corriendo.}
+Q81 B (Analyser un document) : b) L'auteur cherche à dénoncer…
+Q82 B (Analyser un document) : b) un dessin humoristique
+Q83 B (Analyser un document) : a) souligne
+Q84 B (Analyser un document) : c) ironise sur
+Q85 B (Analyser un document) : d) un ton moqueur
+Q86 B (Analyser un document) : c) déchirant
+Q87 B (Analyser un document) : c) alors que (opposition)
+Q88 B (Analyser un document) : c) de même que
+Q89 B (Analyser un document) : a) dans la partie inférieure
+Q90 B (Analyser un document) : d) ressort, se détache
+Q91 B (Analyser un document) : c) rejeter
+Q92 B (Analyser un document) : a) estimer que
+Q93 B (Analyser un document) : c) \emph{Arte y poder}
+Q94 B (Analyser un document) : a) \emph{Ficciones y realidades}
+Q95 B (Analyser un document) : a) \emph{cambie}
+Q96 B (Analyser un document) : c) \emph{esté}
+Q1 C (Fictions et réalités) : d) le personnage principal
+Q2 C (Fictions et réalités) : d) le narrateur qui sait tout
+Q3 C (Fictions et réalités) : a) Isabel Allende
+Q4 C (Fictions et réalités) : a) la cuisine
+Q5 C (Fictions et réalités) : b) le roman picaresque (héros pauvre et rusé)
+Q6 C (Fictions et réalités) : c) \emph{Lazarillo de Tormes}
+Q7 C (Fictions et réalités) : a) la répétition d'un mot en début de vers ou de phrase
+Q8 C (Fictions et réalités) : c) dire le contraire de ce qu'on pense
+Q9 C (Fictions et réalités) : a) rêver éveillé
+Q10 C (Fictions et réalités) : b) le fantôme
+Q11 C (Fictions et réalités) : d) le bon sens réaliste
+Q12 C (Fictions et réalités) : a) 1605
+Q13 C (Fictions et réalités) : d) Tirso de Molina
+Q14 C (Fictions et réalités) : c) un âne
+Q15 C (Fictions et réalités) : b) le roman historique
+Q16 C (Fictions et réalités) : b) le point de vue
+Q17 C (Innovations scientifiques et responsabilité) : b) le laboratoire
+Q18 C (Innovations scientifiques et responsabilité) : a) le progrès scientifique
+Q19 C (Innovations scientifiques et responsabilité) : b) le donneur d'organes
+Q20 C (Innovations scientifiques et responsabilité) : c) la procréation médicalement assistée
+Q21 C (Innovations scientifiques et responsabilité) : b) la fracture numérique
+Q22 C (Innovations scientifiques et responsabilité) : a) l'apprentissage automatique
+Q23 C (Innovations scientifiques et responsabilité) : c) la maladie
+Q24 C (Innovations scientifiques et responsabilité) : c) le système immunitaire
+Q25 C (Innovations scientifiques et responsabilité) : a) la fonte des glaces
+Q26 C (Innovations scientifiques et responsabilité) : d) la déforestation
+Q27 C (Innovations scientifiques et responsabilité) : c) l'autogire (ancêtre de l'hélicoptère)
+Q28 C (Innovations scientifiques et responsabilité) : c) la couche d'ozone
+Q29 C (Innovations scientifiques et responsabilité) : b) en fait
+Q30 C (Innovations scientifiques et responsabilité) : c) par ailleurs
+Q31 C (Innovations scientifiques et responsabilité) : c) \emph{quiten}
+Q32 C (Innovations scientifiques et responsabilité) : d) \emph{fuera}
+Q33 C (Territoire et mémoire) : c) la revendication territoriale
+Q34 C (Territoire et mémoire) : a) les peuples autochtones
+Q35 C (Territoire et mémoire) : d) la mémoire collective
+Q36 C (Territoire et mémoire) : a) l'oubli
+Q37 C (Territoire et mémoire) : a) la Terre-Mère
+Q38 C (Territoire et mémoire) : d) plurinational
+Q39 C (Territoire et mémoire) : d) la Constitution démocratique de 1978
+Q40 C (Territoire et mémoire) : a) \emph{el 23-F}
+Q41 C (Territoire et mémoire) : c) États-Unis
+Q42 C (Territoire et mémoire) : d) la Bolivie
+Q43 C (Territoire et mémoire) : c) l'urbanisation (ou lotissement)
+Q44 C (Territoire et mémoire) : b) le quartier défavorisé
+Q45 C (Territoire et mémoire) : b) 11 septembre
+Q46 C (Territoire et mémoire) : a) le galicien
+Q47 C (Territoire et mémoire) : d) la biodiversité
+Q48 C (Territoire et mémoire) : b) Argentine
+Q49 C (Citoyenneté et mondes virtuels) : c) le suffrage universel
+Q50 C (Citoyenneté et mondes virtuels) : b) la participation citoyenne
+Q51 C (Citoyenneté et mondes virtuels) : b) les jeux vidéo
+Q52 C (Citoyenneté et mondes virtuels) : a) l'addiction
+Q53 C (Citoyenneté et mondes virtuels) : c) diffuser
+Q54 C (Citoyenneté et mondes virtuels) : d) viral
+Q55 C (Citoyenneté et mondes virtuels) : c) la Puerta del Sol
+Q56 C (Citoyenneté et mondes virtuels) : c) Mexico
+Q57 C (Citoyenneté et mondes virtuels) : d) assumer, faire face
+Q58 C (Citoyenneté et mondes virtuels) : b) se faire entendre
+Q59 C (Citoyenneté et mondes virtuels) : b) la une (première page)
+Q60 C (Citoyenneté et mondes virtuels) : c) le reportage
+Q61 C (Citoyenneté et mondes virtuels) : c) \emph{verificáramos}
+Q62 C (Citoyenneté et mondes virtuels) : c) \emph{era}
+Q63 C (Citoyenneté et mondes virtuels) : a) ce qui est en jeu
+Q64 C (Citoyenneté et mondes virtuels) : d) à mon avis
+Q65 C (Traduction et grammaire) : b) \emph{Se venden coches.}
+Q66 C (Traduction et grammaire) : c) \emph{Llaman a la puerta.}
+Q67 C (Traduction et grammaire) : a) \emph{Llegó a ser ministro.}
+Q68 C (Traduction et grammaire) : c) \emph{El agua se convirtió en hielo.}
+Q69 C (Traduction et grammaire) : a) \emph{Volveremos dentro de una semana.}
+Q70 C (Traduction et grammaire) : d) \emph{Llueve desde ayer.}
+Q71 C (Traduction et grammaire) : c) \emph{la ciudad cuyas calles son estrechas}
+Q72 C (Traduction et grammaire) : b) \emph{los problemas de los que hablamos}
+Q73 C (Traduction et grammaire) : b) \emph{Esperábamos que lloviera.}
+Q74 C (Traduction et grammaire) : a) \emph{Dudaba que dijera la verdad.}
+Q75 C (Traduction et grammaire) : a) \emph{Lo peor es esperar.}
+Q76 C (Traduction et grammaire) : d) \emph{Verás lo bonito que es.}
+Q77 C (Traduction et grammaire) : a) \emph{Finge dormir.}
+Q78 C (Traduction et grammaire) : d) \emph{Vale la pena.}
+Q79 C (Traduction et grammaire) : c) \emph{Mientras duermes, trabajo.}
+Q80 C (Traduction et grammaire) : d) \emph{Al ver eso, lloró.}
+Q81 C (Analyser un document) : d) un article de presse
+Q82 C (Analyser un document) : d) publié en 2015
+Q83 C (Analyser un document) : c) reflète
+Q84 C (Analyser un document) : b) pose une question
+Q85 C (Analyser un document) : b) porteur d'espoir
+Q86 C (Analyser un document) : b) inquiétant
+Q87 C (Analyser un document) : a) pour conclure
+Q88 C (Analyser un document) : d) en d'autres termes
+Q89 C (Analyser un document) : a) attire l'attention
+Q90 C (Analyser un document) : c) le titre
+Q91 C (Analyser un document) : a) nuancer
+Q92 C (Analyser un document) : d) partager un avis
+Q93 C (Analyser un document) : a) \emph{Ciudadanía y mundos virtuales}
+Q94 C (Analyser un document) : a) \emph{Diversidad e inclusión}
+Q95 C (Analyser un document) : b) \emph{participen}
+Q96 C (Analyser un document) : a) \emph{sea}
+Q1 D (Fictions et réalités) : a) le développement
+Q2 D (Fictions et réalités) : c) l'exposition (début de l'histoire)
+Q3 D (Fictions et réalités) : b) 1982
+Q4 D (Fictions et réalités) : c) \emph{El Aleph}
+Q5 D (Fictions et réalités) : c) le très court récit
+Q6 D (Fictions et réalités) : c) l'autobiographie
+Q7 D (Fictions et réalités) : b) le ton
+Q8 D (Fictions et réalités) : d) le procédé stylistique
+Q9 D (Fictions et réalités) : a) invraisemblable
+Q10 D (Fictions et réalités) : b) s'évanouir, disparaître
+Q11 D (Fictions et réalités) : a) d'idéaliste qui défend des causes perdues
+Q12 D (Fictions et réalités) : b) le premier roman moderne
+Q13 D (Fictions et réalités) : d) modernisme
+Q14 D (Fictions et réalités) : d) 1990
+Q15 D (Fictions et réalités) : b) les faits
+Q16 D (Fictions et réalités) : c) inventer
+Q17 D (Innovations scientifiques et responsabilité) : b) le vaccin
+Q18 D (Innovations scientifiques et responsabilité) : d) l'essai clinique
+Q19 D (Innovations scientifiques et responsabilité) : c) les limites éthiques
+Q20 D (Innovations scientifiques et responsabilité) : d) le comité d'éthique
+Q21 D (Innovations scientifiques et responsabilité) : b) remplacer les humains
+Q22 D (Innovations scientifiques et responsabilité) : d) la reconnaissance faciale
+Q23 D (Innovations scientifiques et responsabilité) : b) le masque (sanitaire)
+Q24 D (Innovations scientifiques et responsabilité) : d) le confinement
+Q25 D (Innovations scientifiques et responsabilité) : b) la surexploitation
+Q26 D (Innovations scientifiques et responsabilité) : a) les panneaux solaires
+Q27 D (Innovations scientifiques et responsabilité) : b) espagnoles
+Q28 D (Innovations scientifiques et responsabilité) : d) László Bíró
+Q29 D (Innovations scientifiques et responsabilité) : c) qui plus est
+Q30 D (Innovations scientifiques et responsabilité) : c) par conséquent
+Q31 D (Innovations scientifiques et responsabilité) : c) \emph{ayude}
+Q32 D (Innovations scientifiques et responsabilité) : d) \emph{fuera}
+Q33 D (Territoire et mémoire) : d) l'indépendance
+Q34 D (Territoire et mémoire) : c) le conflit armé
+Q35 D (Territoire et mémoire) : d) la fosse commune
+Q36 D (Territoire et mémoire) : a) exhumer
+Q37 D (Territoire et mémoire) : c) d'harmonie avec la nature et la communauté
+Q38 D (Territoire et mémoire) : b) des zapatistes
+Q39 D (Territoire et mémoire) : d) un mouvement culturel de liberté après Franco
+Q40 D (Territoire et mémoire) : a) les réfugiés républicains espagnols
+Q41 D (Territoire et mémoire) : a) d'accès à la mer
+Q42 D (Territoire et mémoire) : d) 1999
+Q43 D (Territoire et mémoire) : a) la périphérie
+Q44 D (Territoire et mémoire) : c) la campagne et la ville
+Q45 D (Territoire et mémoire) : d) la Constitution de 1978
+Q46 D (Territoire et mémoire) : a) catalan
+Q47 D (Territoire et mémoire) : b) l'Équateur
+Q48 D (Territoire et mémoire) : c) l'évolution
+Q49 D (Citoyenneté et mondes virtuels) : c) les partis politiques
+Q50 D (Citoyenneté et mondes virtuels) : d) l'inégalité
+Q51 D (Citoyenneté et mondes virtuels) : a) le faux profil
+Q52 D (Citoyenneté et mondes virtuels) : d) naviguer sur internet
+Q53 D (Citoyenneté et mondes virtuels) : a) la post-vérité
+Q54 D (Citoyenneté et mondes virtuels) : b) recouper l'information
+Q55 D (Citoyenneté et mondes virtuels) : a) une grève générale
+Q56 D (Citoyenneté et mondes virtuels) : b) la désobéissance civile
+Q57 D (Citoyenneté et mondes virtuels) : b) le militant
+Q58 D (Citoyenneté et mondes virtuels) : b) sensibiliser
+Q59 D (Citoyenneté et mondes virtuels) : d) l'interview
+Q60 D (Citoyenneté et mondes virtuels) : a) le tirage
+Q61 D (Citoyenneté et mondes virtuels) : d) \emph{vendría}
+Q62 D (Citoyenneté et mondes virtuels) : b) \emph{se callaran}
+Q63 D (Citoyenneté et mondes virtuels) : c) autrement dit
+Q64 D (Citoyenneté et mondes virtuels) : c) en définitive
+Q65 D (Traduction et grammaire) : a) \emph{La gente dice que…}
+Q66 D (Traduction et grammaire) : b) \emph{¿Vamos?}
+Q67 D (Traduction et grammaire) : c) \emph{¡Me vuelvo loco!}
+Q68 D (Traduction et grammaire) : b) \emph{Se hicieron amigos.}
+Q69 D (Traduction et grammaire) : b) \emph{Sigue lloviendo.}
+Q70 D (Traduction et grammaire) : b) \emph{Vuelvo a leer tu carta.}
+Q71 D (Traduction et grammaire) : c) \emph{lo que necesito}
+Q72 D (Traduction et grammaire) : b) \emph{el hombre cuyo coche es rojo}
+Q73 D (Traduction et grammaire) : c) \emph{Haría falta que habláramos.}
+Q74 D (Traduction et grammaire) : a) \emph{Se fue sin que lo viera.}
+Q75 D (Traduction et grammaire) : a) \emph{lo curioso}
+Q76 D (Traduction et grammaire) : d) \emph{Lo mejor sería irse.}
+Q77 D (Traduction et grammaire) : d) \emph{Es de noche.}
+Q78 D (Traduction et grammaire) : c) \emph{Tengo ganas de dormir.}
+Q79 D (Traduction et grammaire) : d) \emph{Habla sonriendo.}
+Q80 D (Traduction et grammaire) : c) \emph{Trabajando, aprobarás.}
+Q81 D (Analyser un document) : d) l'affiche
+Q82 D (Analyser un document) : d) la couverture d'un magazine
+Q83 D (Analyser un document) : c) remet en question
+Q84 D (Analyser un document) : a) on peut se demander
+Q85 D (Analyser un document) : a) sarcastique
+Q86 D (Analyser un document) : c) objectif
+Q87 D (Analyser un document) : d) cela dit
+Q88 D (Analyser un document) : c) à titre d'exemple
+Q89 D (Analyser un document) : c) les couleurs ternes
+Q90 D (Analyser un document) : b) la légende
+Q91 D (Analyser un document) : b) défendre une position
+Q92 D (Analyser un document) : b) remettre en question
+Q93 D (Analyser un document) : a) \emph{Identidades e intercambios}
+Q94 D (Analyser un document) : a) \emph{Espacio privado y espacio público}
+Q95 D (Analyser un document) : a) \emph{hay}
+Q96 D (Analyser un document) : b) \emph{cambie}
