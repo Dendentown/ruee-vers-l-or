@@ -1,0 +1,112 @@
+{
+ "key": "hgc",
+ "var": "HGC",
+ "subject": "hg",
+ "label": "CAPES",
+ "sub": "Préparation au CAPES d'histoire-géographie (programme bac+3, session 2027)",
+ "img": "hgc",
+ "themes": [
+  [
+   "h1",
+   "Histoire · La Grèce classique",
+   "La Grèce classique",
+   "8A5A2B"
+  ],
+  [
+   "h2",
+   "Histoire · Rome : République et Empire",
+   "Rome : République et Empire",
+   "A04000"
+  ],
+  [
+   "h3",
+   "Histoire · Contacts et conflits en Méditerranée, VIe-XIIIe siècles",
+   "Contacts et conflits en Méditerranée, VIe-XIIIe siècles",
+   "6A4C93"
+  ],
+  [
+   "h4",
+   "Histoire · Société, Église et pouvoir politique dans l'Occident médiéval, XIe-XVe siècles",
+   "Société, Église et pouvoir politique dans l'Occident médiéval, XIe-XVe siècles",
+   "5B2C6F"
+  ],
+  [
+   "h5",
+   "Histoire · Première mondialisation, Renaissance, humanisme et réformes, XVe-XVIIe siècles",
+   "Première mondialisation, Renaissance, humanisme et réformes, XVe-XVIIe siècles",
+   "C0503A"
+  ],
+  [
+   "h6",
+   "Histoire · L'Europe du XVIIIe siècle, Révolution française et Empire",
+   "L'Europe du XVIIIe siècle, Révolution française et Empire",
+   "B9770E"
+  ],
+  [
+   "h7",
+   "Histoire · Le XIXe siècle français : économie, société et politique, métropole et colonies (1815-1914)",
+   "Le XIXe siècle français : économie, société et politique, métropole et colonies (1815-1914)",
+   "922B21"
+  ],
+  [
+   "h8",
+   "Histoire · Le XXe siècle : guerres mondiales, totalitarismes, génocides, guerre froide, construction européenne, décolonisation",
+   "Le XXe siècle : guerres mondiales, totalitarismes, génocides, guerre froide, construction européenne, décolonisation",
+   "34495E"
+  ],
+  [
+   "g1",
+   "Géographie · Géographie de la population : démographie, distribution spatiale",
+   "Géographie de la population : démographie, distribution spatiale",
+   "C0392B"
+  ],
+  [
+   "g2",
+   "Géographie · Géographie de la mondialisation : acteurs, territoires, maritimisation, flux",
+   "Géographie de la mondialisation : acteurs, territoires, maritimisation, flux",
+   "1F6FA8"
+  ],
+  [
+   "g3",
+   "Géographie · Géographie de l'environnement : milieux, ressources, risques",
+   "Géographie de l'environnement : milieux, ressources, risques",
+   "1E8449"
+  ],
+  [
+   "g4",
+   "Géographie · Géographie de la France",
+   "Géographie de la France",
+   "2471A3"
+  ],
+  [
+   "g5",
+   "Géographie · Géographie de l'Union européenne",
+   "Géographie de l'Union européenne",
+   "1A5276"
+  ],
+  [
+   "g6",
+   "Géographie · Géopolitique : frontières, conflits",
+   "Géopolitique : frontières, conflits",
+   "117A65"
+  ],
+  [
+   "g7",
+   "Géographie · Géographie urbaine : populations, dynamiques, activités",
+   "Géographie urbaine : populations, dynamiques, activités",
+   "2E7D6B"
+  ],
+  [
+   "g8",
+   "Géographie · Géographie rurale : populations, dynamiques, activités",
+   "Géographie rurale : populations, dynamiques, activités",
+   "0E6655"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/hgc/build"
+ ],
+ "remove": [],
+ "before": "es5"
+}
