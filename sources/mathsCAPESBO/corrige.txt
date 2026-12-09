@@ -1,0 +1,216 @@
+Q101 (Raisonnement et vocabulaire ensembliste) : a) ni injective ni surjective
+Q102 (Raisonnement et vocabulaire ensembliste) : b) surjective mais pas injective
+Q103 (Raisonnement et vocabulaire ensembliste) : d) réflexive, symétrique et transitive
+Q104 (Raisonnement et vocabulaire ensembliste) : d) réflexive, antisymétrique et transitive
+Q105 (Nombres complexes) : d) $2i$
+Q106 (Nombres complexes) : c) $3 + 2i$
+Q107 (Fonctions d'une variable réelle) : d) $f(a) = f(b)$
+Q108 (Fonctions d'une variable réelle) : d) $f(b) - f(a) = (b - a)f'(c)$
+Q109 (Fonctions d'une variable réelle) : c) $1 + x + \dfrac{x^2}{2} + o(x^2)$
+Q110 (Fonctions d'une variable réelle) : d) $x - \dfrac{x^3}{6} + o(x^3)$
+Q111 (Fonctions d'une variable réelle) : a) $\dfrac{1}{1 + x^2}$
+Q112 (Fonctions d'une variable réelle) : b) $\dfrac{1}{\sqrt{1 - x^2}}$
+Q113 (Fonctions de deux variables réelles) : c) $2xy$
+Q114 (Fonctions de deux variables réelles) : c) $x^2 + 3$
+Q115 (Fonctions de deux variables réelles) : d) $\dfrac{\partial f}{\partial x}(t, t^2) + 2t\dfrac{\partial f}{\partial y}(t, t^2)$
+Q116 (Fonctions de deux variables réelles) : c) $5{,}1$
+Q117 (Courbes paramétrées) : b) $(2\,;\,3)$
+Q118 (Courbes paramétrées) : d) le cercle unité
+Q119 (Courbes paramétrées) : d) la courbe représentative de $f$
+Q120 (Courbes paramétrées) : b) à l'axe des abscisses
+Q121 (Calcul intégral et équations différentielles) : a) $\dfrac{1}{2}$
+Q122 (Calcul intégral et équations différentielles) : d) $\dfrac{1}{3}$
+Q123 (Calcul intégral et équations différentielles) : b) $Ae^x + Be^{-x}$
+Q124 (Calcul intégral et équations différentielles) : b) $A\cos x + B\sin x$
+Q125 (Nombres réels et suites réelles) : d) une borne supérieure
+Q126 (Nombres réels et suites réelles) : b) $1$ (non atteinte)
+Q127 (Nombres réels et suites réelles) : b) $\ln n$
+Q128 (Nombres réels et suites réelles) : a) $1{,}01^n$
+Q129 (Suites et séries de fonctions) : b) la fonction nulle sur $[0, 1[$ et 1 en 1
+Q130 (Suites et séries de fonctions) : c) non (la limite n'est pas continue)
+Q131 (Algèbre linéaire) : a) $\ker f = \{0\}$
+Q132 (Algèbre linéaire) : d) bijectif
+Q133 (Algèbre linéaire) : a) le même déterminant et la même trace
+Q134 (Algèbre linéaire) : b) $A' = P^{-1}AP$
+Q135 (Géométrie affine du plan et de l'espace) : d) un point et une direction (sous-espace vectoriel)
+Q136 (Géométrie affine du plan et de l'espace) : d) le milieu de [AB]
+Q137 (Géométrie affine du plan et de l'espace) : d) deux équations de plans sécants
+Q138 (Géométrie affine du plan et de l'espace) : b) $z = 0$
+Q139 (Arithmétique et polynômes) : d) deux entiers premiers entre eux
+Q140 (Arithmétique et polynômes) : a) $(2\,;\,-1)$
+Q141 (Groupes) : b) $(\mathbb{Z}, +)$
+Q142 (Groupes) : b) oui
+Q143 (Groupes) : c) un isomorphisme de groupes
+Q144 (Groupes) : d) un sous-groupe
+Q145 (Produit scalaire et espaces euclidiens) : d) $|\langle u, v\rangle| \leqslant \|u\|\,\|v\|$
+Q146 (Produit scalaire et espaces euclidiens) : c) une base orthonormée
+Q147 (Dénombrement) : d) $26^4$
+Q148 (Dénombrement) : a) $\binom{25}{3}$
+Q149 (Probabilités) : b) l'indépendance de A et B
+Q150 (Probabilités) : a) dépendants
+Q151 (Série statistique à une variable) : b) la moyenne des carrés moins le carré de la moyenne
+Q152 (Série statistique à une variable) : d) $\dfrac{8}{3}$
+Q153 (Série statistique à deux variables) : a) le point moyen $(\bar{x}\,;\,\bar{y})$
+Q154 (Série statistique à deux variables) : d) $\dfrac{\mathrm{cov}(x, y)}{\mathrm{Var}(x)}$
+Q101 B (Raisonnement et vocabulaire ensembliste) : d) bijective
+Q102 B (Raisonnement et vocabulaire ensembliste) : c) injective mais pas surjective
+Q103 B (Raisonnement et vocabulaire ensembliste) : b) d'équivalence
+Q104 B (Raisonnement et vocabulaire ensembliste) : d) d'ordre partiel
+Q105 B (Nombres complexes) : d) $5$
+Q106 B (Nombres complexes) : d) $i$ et $-i$
+Q107 B (Fonctions d'une variable réelle) : c) $|f(b) - f(a)| \leqslant M|b - a|$
+Q108 B (Fonctions d'une variable réelle) : b) bornée et atteint ses bornes
+Q109 B (Fonctions d'une variable réelle) : c) $1 - \dfrac{x^2}{2} + o(x^2)$
+Q110 B (Fonctions d'une variable réelle) : b) $1 + \alpha x + o(x)$
+Q111 B (Fonctions d'une variable réelle) : c) $\dfrac{\pi}{4}$
+Q112 B (Fonctions d'une variable réelle) : c) $\dfrac{\pi}{6}$
+Q113 B (Fonctions de deux variables réelles) : a) $ye^{xy}$
+Q114 B (Fonctions de deux variables réelles) : c) le gradient est nul
+Q115 B (Fonctions de deux variables réelles) : a) $z = f(a, b) + \partial_x f(a, b)(x - a) + \partial_y f(a, b)(y - b)$
+Q116 B (Fonctions de deux variables réelles) : b) non
+Q117 B (Courbes paramétrées) : a) une ellipse
+Q118 B (Courbes paramétrées) : d) stationnaire
+Q119 B (Courbes paramétrées) : c) à l'origine
+Q120 B (Courbes paramétrées) : b) un intervalle de longueur $2\pi$
+Q121 B (Calcul intégral et équations différentielles) : a) $e^{-x^2}$
+Q122 B (Calcul intégral et équations différentielles) : b) $\dfrac{\pi}{4}$
+Q123 B (Calcul intégral et équations différentielles) : c) $(A + Bx)e^x$
+Q124 B (Calcul intégral et équations différentielles) : c) $A\cos 2x + B\sin 2x$
+Q125 B (Nombres réels et suites réelles) : b) convergent vers la même limite
+Q126 B (Nombres réels et suites réelles) : c) admet une sous-suite convergente
+Q127 B (Nombres réels et suites réelles) : d) $n!$
+Q128 B (Nombres réels et suites réelles) : a) $n^2$
+Q129 B (Suites et séries de fonctions) : a) continue
+Q130 B (Suites et séries de fonctions) : c) $1$
+Q131 B (Algèbre linéaire) : d) $2$
+Q132 B (Algèbre linéaire) : b) la dimension de son image
+Q133 B (Algèbre linéaire) : a) diagonalisable
+Q134 B (Algèbre linéaire) : c) non
+Q135 B (Géométrie affine du plan et de l'espace) : b) le centre de gravité du triangle
+Q136 B (Géométrie affine du plan et de l'espace) : b) les barycentres et l'alignement
+Q137 B (Géométrie affine du plan et de l'espace) : a) parallèles distincts
+Q138 B (Géométrie affine du plan et de l'espace) : b) sécants (perpendiculaires)
+Q139 B (Arithmétique et polynômes) : b) $7 \mid c$
+Q140 B (Arithmétique et polynômes) : a) $1$
+Q141 B (Groupes) : d) $0$
+Q142 B (Groupes) : b) $4$
+Q143 B (Groupes) : d) $SL_n(\mathbb{R})$
+Q144 B (Groupes) : a) $-1$
+Q145 B (Produit scalaire et espaces euclidiens) : c) le point de $F$ le plus proche de $x$
+Q146 B (Produit scalaire et espaces euclidiens) : b) $Q^TQ = I$
+Q147 B (Dénombrement) : a) $10 \times 9 \times 8$
+Q148 B (Dénombrement) : d) $120$
+Q149 B (Probabilités) : a) un système complet d'événements
+Q150 B (Probabilités) : b) $aE(X) + b$
+Q151 B (Série statistique à une variable) : d) la moyenne
+Q152 B (Série statistique à une variable) : d) une médiane
+Q153 B (Série statistique à deux variables) : b) $[-1\,;\,1]$
+Q154 B (Série statistique à deux variables) : c) une forte corrélation linéaire
+Q101 C (Raisonnement et vocabulaire ensembliste) : a) $\{-2\,;\,2\}$
+Q102 C (Raisonnement et vocabulaire ensembliste) : c) $[0\,;\,4]$
+Q103 C (Raisonnement et vocabulaire ensembliste) : d) $P(k)$ vraie pour tous les $k \leqslant n$
+Q104 C (Raisonnement et vocabulaire ensembliste) : a) l'analyse-synthèse
+Q105 C (Nombres complexes) : c) $\dfrac{e^{i\theta} + e^{-i\theta}}{2}$
+Q106 C (Nombres complexes) : c) $-i$
+Q107 C (Fonctions d'une variable réelle) : d) une bijection sur son image
+Q108 C (Fonctions d'une variable réelle) : d) $|x - y|$
+Q109 C (Fonctions d'une variable réelle) : a) $\dfrac{1}{2}$
+Q110 C (Fonctions d'une variable réelle) : a) $-\dfrac{1}{6}$
+Q111 C (Fonctions d'une variable réelle) : d) $\dfrac{\pi}{2}$
+Q112 C (Fonctions d'une variable réelle) : d) $1$
+Q113 C (Fonctions de deux variables réelles) : a) $(1\,;\,0)$
+Q114 C (Fonctions de deux variables réelles) : d) $(3\,;\,-2)$
+Q115 C (Fonctions de deux variables réelles) : b) $\cos^2 t - \sin^2 t$
+Q116 C (Fonctions de deux variables réelles) : d) des cercles centrés en O
+Q117 C (Courbes paramétrées) : a) le cercle de centre O et de rayon 2
+Q118 C (Courbes paramétrées) : a) une spirale d'Archimède
+Q119 C (Courbes paramétrées) : a) une parabole
+Q120 C (Courbes paramétrées) : b) verticale
+Q121 C (Calcul intégral et équations différentielles) : d) $2$
+Q122 C (Calcul intégral et équations différentielles) : a) $e - 1$
+Q123 C (Calcul intégral et équations différentielles) : d) $r^2 + 3r + 2 = 0$
+Q124 C (Calcul intégral et équations différentielles) : c) $Ae^{-x} + Be^{-2x}$
+Q125 C (Nombres réels et suites réelles) : d) converge
+Q126 C (Nombres réels et suites réelles) : c) $e$
+Q127 C (Nombres réels et suites réelles) : b) $\dfrac{1}{2\sqrt{n}}$
+Q128 C (Nombres réels et suites réelles) : a) $0$
+Q129 C (Suites et séries de fonctions) : d) $+\infty$
+Q130 C (Suites et séries de fonctions) : b) $e^x$
+Q131 C (Algèbre linéaire) : a) 3 vecteurs
+Q132 C (Algèbre linéaire) : c) 3 vecteurs
+Q133 C (Algèbre linéaire) : d) diagonalisable dans une base orthonormée
+Q134 C (Algèbre linéaire) : a) $\det(XI - A)$
+Q135 C (Géométrie affine du plan et de l'espace) : a) une droite
+Q136 C (Géométrie affine du plan et de l'espace) : c) un parallélogramme
+Q137 C (Géométrie affine du plan et de l'espace) : c) oui
+Q138 C (Géométrie affine du plan et de l'espace) : b) $(1\,;\,2)$
+Q139 C (Arithmétique et polynômes) : a) $ab$
+Q140 C (Arithmétique et polynômes) : c) $P(a) = 0$
+Q141 C (Groupes) : d) $3$
+Q142 C (Groupes) : c) cyclique
+Q143 C (Groupes) : b) $8$
+Q144 C (Groupes) : c) $\mathbb{U}$ (complexes de module 1)
+Q145 C (Produit scalaire et espaces euclidiens) : d) $1$ ou $-1$
+Q146 C (Produit scalaire et espaces euclidiens) : b) de polarisation
+Q147 C (Dénombrement) : b) $\binom{32}{5}$
+Q148 C (Dénombrement) : b) $\binom{5}{2} = 10$
+Q149 C (Probabilités) : a) $a^2V(X)$
+Q150 C (Probabilités) : b) $V(X) + V(Y)$
+Q151 C (Série statistique à une variable) : c) multiplié par 3
+Q152 C (Série statistique à une variable) : a) l'écart interquartile
+Q153 C (Série statistique à deux variables) : c) pas de corrélation linéaire (mais il peut y avoir une autre relation)
+Q154 C (Série statistique à deux variables) : a) non
+Q101 D (Raisonnement et vocabulaire ensembliste) : b) injective
+Q102 D (Raisonnement et vocabulaire ensembliste) : a) $(A \setminus B) \cap (A \setminus C)$
+Q103 D (Raisonnement et vocabulaire ensembliste) : d) $\exists \varepsilon > 0,\ \forall N,\ \exists n \geqslant N$
+Q104 D (Raisonnement et vocabulaire ensembliste) : a) $5$
+Q105 D (Nombres complexes) : d) $|z|^2$
+Q106 D (Nombres complexes) : d) $1 + i$ et $1 - i$
+Q107 D (Fonctions d'une variable réelle) : b) constante
+Q108 D (Fonctions d'une variable réelle) : a) non (exemple : $|x|$ en 0)
+Q109 D (Fonctions d'une variable réelle) : a) $x$
+Q110 D (Fonctions d'une variable réelle) : b) $x + \dfrac{x^3}{3} + o(x^3)$
+Q111 D (Fonctions d'une variable réelle) : c) $\mathrm{ch}$
+Q112 D (Fonctions d'une variable réelle) : b) $\dfrac{e^x + e^{-x}}{2}$
+Q113 D (Fonctions de deux variables réelles) : a) les deux dérivées partielles sont nulles
+Q114 D (Fonctions de deux variables réelles) : c) un point col (ni max ni min)
+Q115 D (Fonctions de deux variables réelles) : b) à la ligne de niveau passant par ce point
+Q116 D (Fonctions de deux variables réelles) : b) $\partial_x\partial_y f = \partial_y\partial_x f$
+Q117 D (Courbes paramétrées) : a) $r\cos\theta$
+Q118 D (Courbes paramétrées) : c) $\int_a^b \sqrt{x'(t)^2 + y'(t)^2}\,dt$
+Q119 D (Courbes paramétrées) : d) horizontale
+Q120 D (Courbes paramétrées) : c) l'astroïde
+Q121 D (Calcul intégral et équations différentielles) : c) converge et vaut 1
+Q122 D (Calcul intégral et équations différentielles) : c) diverge
+Q123 D (Calcul intégral et équations différentielles) : a) $2$
+Q124 D (Calcul intégral et équations différentielles) : d) $Ce^{-A(x)}$ avec $A$ primitive de $a$
+Q125 D (Nombres réels et suites réelles) : c) $u_n \to \ell$
+Q126 D (Nombres réels et suites réelles) : a) entre deux réels distincts il existe un rationnel
+Q127 D (Nombres réels et suites réelles) : c) $\sqrt{2\pi n}\left(\dfrac{n}{e}\right)^n$
+Q128 D (Nombres réels et suites réelles) : a) $e$
+Q129 D (Suites et séries de fonctions) : a) $-\ln(1 - x)$
+Q130 D (Suites et séries de fonctions) : c) $1$
+Q131 D (Algèbre linéaire) : d) $n + 1$
+Q132 D (Algèbre linéaire) : d) $n^2$
+Q133 D (Algèbre linéaire) : a) $PD^nP^{-1}$
+Q134 D (Algèbre linéaire) : a) $0$
+Q135 D (Géométrie affine du plan et de l'espace) : b) $k^2$
+Q136 D (Géométrie affine du plan et de l'espace) : c) $\overrightarrow{AG} = \dfrac{1}{3}\overrightarrow{AB}$
+Q137 D (Géométrie affine du plan et de l'espace) : a) un unique plan
+Q138 D (Géométrie affine du plan et de l'espace) : c) les vecteurs $\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}$ sont liés
+Q139 D (Arithmétique et polynômes) : a) $n$ racines réelles
+Q140 D (Arithmétique et polynômes) : b) a au moins une racine complexe
+Q141 D (Groupes) : d) cyclique d'ordre 4
+Q142 D (Groupes) : a) $6$
+Q143 D (Groupes) : d) une rotation de même centre
+Q144 D (Groupes) : c) le neutre
+Q145 D (Produit scalaire et espaces euclidiens) : b) $2(\|u\|^2 + \|v\|^2)$
+Q146 D (Produit scalaire et espaces euclidiens) : b) une droite
+Q147 D (Dénombrement) : b) $6$
+Q148 D (Dénombrement) : a) $64$
+Q149 D (Probabilités) : b) converge en probabilité vers l'espérance
+Q150 D (Probabilités) : c) $\dfrac{1}{p}$
+Q151 D (Série statistique à une variable) : b) $3$
+Q152 D (Série statistique à une variable) : a) $22$
+Q153 D (Série statistique à deux variables) : c) décroissant
+Q154 D (Série statistique à deux variables) : c) la somme des carrés des écarts verticaux
