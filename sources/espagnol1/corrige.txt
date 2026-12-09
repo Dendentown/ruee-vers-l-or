@@ -1,0 +1,384 @@
+Q1 (Identités et échanges) : a) le métissage
+Q2 (Identités et échanges) : b) le déracinement
+Q3 (Identités et échanges) : d) la petite embarcation de migrants
+Q4 (Identités et échanges) : d) le sans-papiers
+Q5 (Identités et échanges) : d) le surtourisme
+Q6 (Identités et échanges) : c) le routard
+Q7 (Identités et échanges) : d) \emph{el euskera}
+Q8 (Identités et échanges) : d) en Argentine
+Q9 (Identités et échanges) : c) le cliché
+Q10 (Identités et échanges) : d) le préjugé
+Q11 (Identités et échanges) : a) Mon pays me manque.
+Q12 (Identités et échanges) : b) Ma famille me manque.
+Q13 (Identités et échanges) : c) la bourse d'études
+Q14 (Identités et échanges) : c) l'échange
+Q15 (Identités et échanges) : d) d'Amérique centrale vers les États-Unis
+Q16 (Identités et échanges) : c) Ceuta et Melilla
+Q17 (Espace privé et espace public) : b) le plafond de verre
+Q18 (Espace privé et espace public) : d) l'écart de salaire
+Q19 (Espace privé et espace public) : d) l'empreinte numérique
+Q20 (Espace privé et espace public) : b) la vie privée
+Q21 (Espace privé et espace public) : a) la banderole
+Q22 (Espace privé et espace public) : d) revendiquer
+Q23 (Espace privé et espace public) : b) quitter le foyer familial, devenir indépendant
+Q24 (Espace privé et espace public) : b) la natalité
+Q25 (Espace privé et espace public) : d) \emph{sea}
+Q26 (Espace privé et espace public) : b) \emph{cobran}
+Q27 (Espace privé et espace public) : b) le roi
+Q28 (Espace privé et espace public) : a) \emph{el presidente del Gobierno}
+Q29 (Espace privé et espace public) : b) donc
+Q30 (Espace privé et espace public) : c) en revanche
+Q31 (Espace privé et espace public) : a) Elle est enceinte.
+Q32 (Espace privé et espace public) : d) Je suis enrhumé.
+Q33 (Art et pouvoir) : a) Goya
+Q34 (Art et pouvoir) : b) Siqueiros
+Q35 (Art et pouvoir) : d) la censure
+Q36 (Art et pouvoir) : d) le mécène
+Q37 (Art et pouvoir) : d) l'infante Marguerite
+Q38 (Art et pouvoir) : b) devant une grande toile
+Q39 (Art et pouvoir) : d) au fond
+Q40 (Art et pouvoir) : a) au premier plan
+Q41 (Art et pouvoir) : b) espagnol
+Q42 (Art et pouvoir) : b) mexicain
+Q43 (Art et pouvoir) : c) les paroles d'une chanson
+Q44 (Art et pouvoir) : d) le refrain
+Q45 (Art et pouvoir) : d) République dominicaine
+Q46 (Art et pouvoir) : c) Gabriel García Márquez
+Q47 (Art et pouvoir) : d) le modernisme catalan
+Q48 (Art et pouvoir) : a) Santiago Calatrava
+Q49 (Conjugaison avancée) : b) conditionnel
+Q50 (Conjugaison avancée) : a) futur
+Q51 (Conjugaison avancée) : b) \emph{habría venido}
+Q52 (Conjugaison avancée) : d) \emph{habrías hecho}
+Q53 (Conjugaison avancée) : a) \emph{hubiera sabido}
+Q54 (Conjugaison avancée) : d) \emph{hubieras estudiado}
+Q55 (Conjugaison avancée) : d) \emph{hubiera}
+Q56 (Conjugaison avancée) : c) \emph{habrías}
+Q57 (Conjugaison avancée) : b) \emph{habré terminado}
+Q58 (Conjugaison avancée) : d) \emph{habrá salido}
+Q59 (Conjugaison avancée) : d) \emph{anduve}
+Q60 (Conjugaison avancée) : d) \emph{condujeron}
+Q61 (Conjugaison avancée) : c) \emph{No te preocupes.}
+Q62 (Conjugaison avancée) : b) \emph{No os vayáis.}
+Q63 (Conjugaison avancée) : c) Pourvu que je réussisse.
+Q64 (Conjugaison avancée) : b) Si seulement j'avais plus de temps.
+Q65 (Grammaire et expression) : c) \emph{Por más que grite, nadie lo escucha.}
+Q66 (Grammaire et expression) : c) \emph{Aunque llueva, saldremos.}
+Q67 (Grammaire et expression) : a) \emph{para}
+Q68 (Grammaire et expression) : c) \emph{entiendas}
+Q69 (Grammaire et expression) : a) \emph{llegue}
+Q70 (Grammaire et expression) : b) \emph{vuelvas}
+Q71 (Grammaire et expression) : a) \emph{lo que}
+Q72 (Grammaire et expression) : d) \emph{la que}
+Q73 (Grammaire et expression) : c) \emph{Es mi hermano quien ha ganado.}
+Q74 (Grammaire et expression) : b) \emph{Es aquí donde vivo.}
+Q75 (Grammaire et expression) : a) une petite maison
+Q76 (Grammaire et expression) : b) un claquement de porte
+Q77 (Grammaire et expression) : c) \emph{Hace falta que vengas.}
+Q78 (Grammaire et expression) : c) \emph{Hay que proteger la naturaleza.}
+Q79 (Grammaire et expression) : b) \emph{Cuanto más estudio, más aprendo.}
+Q80 (Grammaire et expression) : c) \emph{cada vez más caro}
+Q81 (Expressions idiomatiques) : d) coûter très cher
+Q82 (Expressions idiomatiques) : a) ne pas mâcher ses mots
+Q83 (Expressions idiomatiques) : a) être très à l'aise
+Q84 (Expressions idiomatiques) : c) faire d'une pierre deux coups
+Q85 (Expressions idiomatiques) : d) être très facile
+Q86 (Expressions idiomatiques) : b) rougir
+Q87 (Expressions idiomatiques) : a) Pas question !
+Q88 (Expressions idiomatiques) : c) Heureusement !
+Q89 (Expressions idiomatiques) : b) de temps en temps
+Q90 (Expressions idiomatiques) : b) peut-être
+Q91 (Expressions idiomatiques) : a) Mieux vaut tard que jamais.
+Q92 (Expressions idiomatiques) : b) Le silence est d'or.
+Q93 (Expressions idiomatiques) : b) se rendre compte
+Q94 (Expressions idiomatiques) : a) écouter, prêter attention
+Q95 (Expressions idiomatiques) : d) Trop bien !
+Q96 (Expressions idiomatiques) : b) Super ! (en Colombie, au Venezuela)
+Q1 B (Identités et échanges) : d) le sentiment d'appartenance
+Q2 B (Identités et échanges) : a) l'accueil
+Q3 B (Identités et échanges) : c) le réfugié
+Q4 B (Identités et échanges) : b) demander l'asile
+Q5 B (Identités et échanges) : a) les meublés de tourisme
+Q6 B (Identités et échanges) : d) le tourisme durable
+Q7 B (Identités et échanges) : a) \emph{vos tenés}
+Q8 B (Identités et échanges) : b) de l'Amérique latine et de l'Andalousie
+Q9 B (Identités et échanges) : d) le vivre-ensemble
+Q10 B (Identités et échanges) : d) le rejet
+Q11 B (Identités et échanges) : b) J'ai de la nostalgie.
+Q12 B (Identités et échanges) : c) Un jour, je retournerai dans mon pays.
+Q13 B (Identités et échanges) : a) la famille d'accueil
+Q14 B (Identités et échanges) : c) l'hôte (qui reçoit)
+Q15 B (Identités et échanges) : d) les Canaries et le sud de l'Espagne
+Q16 B (Identités et échanges) : a) mexicains
+Q17 B (Espace privé et espace public) : c) les violences faites aux femmes
+Q18 B (Espace privé et espace public) : c) l'équilibre vie familiale / vie professionnelle
+Q19 B (Espace privé et espace public) : d) le droit à l'oubli
+Q20 B (Espace privé et espace public) : d) la déconnexion numérique
+Q21 B (Espace privé et espace public) : a) la citoyenneté
+Q22 B (Espace privé et espace public) : a) le vote
+Q23 B (Espace privé et espace public) : d) la famille recomposée
+Q24 B (Espace privé et espace public) : d) 2005
+Q25 B (Espace privé et espace public) : a) \emph{tengan}
+Q26 B (Espace privé et espace public) : d) \emph{es}
+Q27 B (Espace privé et espace public) : b) du Sénat
+Q28 B (Espace privé et espace public) : d) un président élu
+Q29 B (Espace privé et espace public) : a) premièrement
+Q30 B (Espace privé et espace public) : a) c'est-à-dire
+Q31 B (Espace privé et espace public) : a) Ça te dérange ?
+Q32 B (Espace privé et espace public) : b) le classeur (pochette)
+Q33 B (Art et pouvoir) : d) engagée et populaire
+Q34 B (Art et pouvoir) : a) Reina Sofía de Madrid
+Q35 B (Art et pouvoir) : d) l'artiste engagé
+Q36 B (Art et pouvoir) : c) la propagande
+Q37 B (Art et pouvoir) : d) dans un miroir au fond
+Q38 B (Art et pouvoir) : c) Philippe IV
+Q39 B (Art et pouvoir) : b) les couleurs chaudes
+Q40 B (Art et pouvoir) : a) le regard
+Q41 B (Art et pouvoir) : d) \emph{Un chien andalou}
+Q42 B (Art et pouvoir) : b) Guillermo del Toro
+Q43 B (Art et pouvoir) : a) l'auteur-compositeur-interprète
+Q44 B (Art et pouvoir) : c) la chanson contestataire
+Q45 B (Art et pouvoir) : d) Paraguay
+Q46 B (Art et pouvoir) : a) d'Amérique latine
+Q47 B (Art et pouvoir) : a) Frank Gehry
+Q48 B (Art et pouvoir) : c) Nasrides
+Q49 B (Conjugaison avancée) : c) subjonctif imparfait
+Q50 B (Conjugaison avancée) : b) imparfait
+Q51 B (Conjugaison avancée) : a) \emph{habría dicho}
+Q52 B (Conjugaison avancée) : c) \emph{habríamos visto}
+Q53 B (Conjugaison avancée) : d) \emph{hubiera llegado}
+Q54 B (Conjugaison avancée) : c) \emph{hubiéramos ganado}
+Q55 B (Conjugaison avancée) : b) \emph{hubiera}
+Q56 B (Conjugaison avancée) : c) \emph{habría}
+Q57 B (Conjugaison avancée) : d) \emph{habremos llegado}
+Q58 B (Conjugaison avancée) : b) \emph{habrás comido}
+Q59 B (Conjugaison avancée) : b) \emph{traje}
+Q60 B (Conjugaison avancée) : b) \emph{quiso}
+Q61 B (Conjugaison avancée) : a) \emph{No lo hagas.}
+Q62 B (Conjugaison avancée) : b) \emph{No me digas nada.}
+Q63 B (Conjugaison avancée) : c) Si seulement j'avais étudié davantage.
+Q64 B (Conjugaison avancée) : a) \emph{haga}
+Q65 B (Grammaire et expression) : c) \emph{Aunque es tarde, trabajo.}
+Q66 B (Grammaire et expression) : a) \emph{A pesar de la lluvia, jugamos.}
+Q67 B (Grammaire et expression) : b) \emph{supieran}
+Q68 B (Grammaire et expression) : a) \emph{mejorar}
+Q69 B (Grammaire et expression) : d) \emph{comer}
+Q70 B (Grammaire et expression) : a) \emph{sea}
+Q71 B (Grammaire et expression) : d) \emph{cuyas}
+Q72 B (Grammaire et expression) : d) \emph{los que}
+Q73 B (Grammaire et expression) : b) \emph{Es la música lo que me gusta.}
+Q74 B (Grammaire et expression) : a) \emph{Fue entonces cuando se fue.}
+Q75 B (Grammaire et expression) : a) une louche
+Q76 B (Grammaire et expression) : b) un tout petit peu
+Q77 B (Grammaire et expression) : c) \emph{Es necesario que hablemos.}
+Q78 B (Grammaire et expression) : b) \emph{Tengo que irme.}
+Q79 B (Grammaire et expression) : a) \emph{tantos libros como tú}
+Q80 B (Grammaire et expression) : c) \emph{cada vez menos jóvenes}
+Q81 B (Expressions idiomatiques) : b) se moquer de quelqu'un
+Q82 B (Expressions idiomatiques) : b) en avoir ras le bol
+Q83 B (Expressions idiomatiques) : a) avoir une très bonne mémoire
+Q84 B (Expressions idiomatiques) : c) être une poule mouillée (peureux)
+Q85 B (Expressions idiomatiques) : d) s'en moquer complètement
+Q86 B (Expressions idiomatiques) : c) éconduire, refuser (un amoureux) ou faire échouer
+Q87 B (Expressions idiomatiques) : c) Attention !
+Q88 B (Expressions idiomatiques) : c) Qu'importe !
+Q89 B (Expressions idiomatiques) : a) d'un coup
+Q90 B (Expressions idiomatiques) : d) en même temps
+Q91 B (Expressions idiomatiques) : c) Dis-moi qui tu fréquentes, je te dirai qui tu es.
+Q92 B (Expressions idiomatiques) : a) Le monde appartient à ceux qui se lèvent tôt.
+Q93 B (Expressions idiomatiques) : c) casser les pieds
+Q94 B (Expressions idiomatiques) : a) rejeter la faute
+Q95 B (Expressions idiomatiques) : a) Génial ! (au Mexique)
+Q96 B (Expressions idiomatiques) : c) Je n'ai pas d'argent.
+Q1 C (Identités et échanges) : d) le choc culturel
+Q2 C (Identités et échanges) : d) la langue maternelle
+Q3 C (Identités et échanges) : a) la clôture de Melilla
+Q4 C (Identités et échanges) : a) le passeur
+Q5 C (Identités et échanges) : b) la haute saison
+Q6 C (Identités et échanges) : c) la croisière
+Q7 C (Identités et échanges) : a) \emph{vosotros}
+Q8 C (Identités et échanges) : c) \emph{carro}
+Q9 C (Identités et échanges) : a) la peur ou le rejet des étrangers
+Q10 C (Identités et échanges) : b) dépasser les préjugés
+Q11 C (Identités et échanges) : d) Je me sens partagé entre deux cultures.
+Q12 C (Identités et échanges) : a) Je n'oublierai jamais d'où je viens.
+Q13 C (Identités et échanges) : d) le / la correspondant(e)
+Q14 C (Identités et échanges) : c) apprendre des langues
+Q15 C (Identités et échanges) : b) les millions de Vénézuéliens partis à l'étranger
+Q16 C (Identités et échanges) : b) le départ des campagnes vers les villes
+Q17 C (Espace privé et espace public) : b) le sexisme
+Q18 C (Espace privé et espace public) : a) les tâches ménagères
+Q19 C (Espace privé et espace public) : b) l'utilisateur
+Q20 C (Espace privé et espace public) : c) les fausses rumeurs
+Q21 C (Espace privé et espace public) : b) les indignés (mouvement de 2011)
+Q22 C (Espace privé et espace public) : a) la liberté d'expression
+Q23 C (Espace privé et espace public) : c) le taux de natalité
+Q24 C (Espace privé et espace public) : c) le vieillissement de la population
+Q25 C (Espace privé et espace public) : a) \emph{quieran}
+Q26 C (Espace privé et espace public) : d) \emph{crezca}
+Q27 C (Espace privé et espace public) : c) 1978
+Q28 C (Espace privé et espace public) : c) les élections législatives nationales
+Q29 C (Espace privé et espace public) : b) cependant
+Q30 C (Espace privé et espace public) : c) malgré
+Q31 C (Espace privé et espace public) : c) un long chemin
+Q32 C (Espace privé et espace public) : d) Je suis dans le salon (la pièce).
+Q33 C (Art et pouvoir) : c) le retour de la démocratie
+Q34 C (Art et pouvoir) : a) Violeta Parra
+Q35 C (Art et pouvoir) : d) le portrait
+Q36 C (Art et pouvoir) : a) le chef-d'œuvre
+Q37 C (Art et pouvoir) : a) les demoiselles d'honneur de l'infante
+Q38 C (Art et pouvoir) : d) des \emph{Meninas} de Velázquez
+Q39 C (Art et pouvoir) : d) la lumière et l'ombre
+Q40 C (Art et pouvoir) : a) le tableau
+Q41 C (Art et pouvoir) : c) le scénario
+Q42 C (Art et pouvoir) : d) le tournage
+Q43 C (Art et pouvoir) : c) le rythme
+Q44 C (Art et pouvoir) : b) la tournée
+Q45 C (Art et pouvoir) : b) la guerre civile espagnole
+Q46 C (Art et pouvoir) : a) la guerre civile et ses suites
+Q47 C (Art et pouvoir) : d) Barcelone
+Q48 C (Art et pouvoir) : b) gothique
+Q49 C (Conjugaison avancée) : c) subjonctif présent
+Q50 C (Conjugaison avancée) : b) prétérit
+Q51 C (Conjugaison avancée) : b) \emph{habríais podido}
+Q52 C (Conjugaison avancée) : a) \emph{habrían ido}
+Q53 C (Conjugaison avancée) : c) \emph{hubierais hecho}
+Q54 C (Conjugaison avancée) : d) \emph{hubieran visto}
+Q55 C (Conjugaison avancée) : c) \emph{hubieran}
+Q56 C (Conjugaison avancée) : c) \emph{habríamos}
+Q57 C (Conjugaison avancée) : d) \emph{habrán hecho}
+Q58 C (Conjugaison avancée) : b) Il a dû déjà arriver chez lui.
+Q59 C (Conjugaison avancée) : b) \emph{supimos}
+Q60 C (Conjugaison avancée) : c) \emph{durmió}
+Q61 C (Conjugaison avancée) : c) \emph{No fumen.}
+Q62 C (Conjugaison avancée) : c) \emph{No salgas.}
+Q63 C (Conjugaison avancée) : a) \emph{estuvieras}
+Q64 C (Conjugaison avancée) : d) \emph{hubiera}
+Q65 C (Grammaire et expression) : b) \emph{Por mucho que estudies, es difícil.}
+Q66 C (Grammaire et expression) : c) \emph{Aunque es rico, no es feliz.}
+Q67 C (Grammaire et expression) : a) \emph{comprendan}
+Q68 C (Grammaire et expression) : c) \emph{para}
+Q69 C (Grammaire et expression) : a) \emph{anochezca}
+Q70 C (Grammaire et expression) : d) \emph{era}
+Q71 C (Grammaire et expression) : c) \emph{lo que}
+Q72 C (Grammaire et expression) : b) \emph{la que}
+Q73 C (Grammaire et expression) : b) \emph{Son los jóvenes quienes protestan.}
+Q74 C (Grammaire et expression) : a) \emph{Fue en 1492 cuando llegó Colón.}
+Q75 C (Grammaire et expression) : a) le papi (affectueux)
+Q76 C (Grammaire et expression) : d) un grand coup
+Q77 C (Grammaire et expression) : a) \emph{Hacía falta que trabajara.}
+Q78 C (Grammaire et expression) : d) \emph{Hará falta valor.}
+Q79 C (Grammaire et expression) : c) \emph{Cuanto más habla, menos entiendo.}
+Q80 C (Grammaire et expression) : d) \emph{tanta agua como leche}
+Q81 C (Expressions idiomatiques) : d) donner un coup de main
+Q82 C (Expressions idiomatiques) : d) faire une gaffe
+Q83 C (Expressions idiomatiques) : c) chercher la petite bête
+Q84 C (Expressions idiomatiques) : b) être un peu fou
+Q85 C (Expressions idiomatiques) : b) être très maigre
+Q86 C (Expressions idiomatiques) : b) être l'âme sœur
+Q87 C (Expressions idiomatiques) : a) Pas possible ! (étonnement)
+Q88 C (Expressions idiomatiques) : d) Allez !
+Q89 C (Expressions idiomatiques) : a) petit à petit
+Q90 C (Expressions idiomatiques) : c) le plus tôt possible
+Q91 C (Expressions idiomatiques) : a) À quelque chose malheur est bon.
+Q92 C (Expressions idiomatiques) : d) Loin des yeux, loin du cœur.
+Q93 C (Expressions idiomatiques) : a) tenir compte de
+Q94 C (Expressions idiomatiques) : a) être égal, ça ne fait rien
+Q95 C (Expressions idiomatiques) : b) Demain, je bosse.
+Q96 C (Expressions idiomatiques) : a) Mec, c'est dingue !
+Q1 D (Identités et échanges) : a) les traits (caractéristiques)
+Q2 D (Identités et échanges) : c) le bilinguisme
+Q3 D (Identités et échanges) : b) l'argent envoyé à la famille restée au pays
+Q4 D (Identités et échanges) : c) la fuite des cerveaux
+Q5 D (Identités et échanges) : c) l'embourgeoisement d'un quartier
+Q6 D (Identités et échanges) : c) le visiteur
+Q7 D (Identités et échanges) : b) \emph{celular}
+Q8 D (Identités et échanges) : d) \emph{zumo}
+Q9 D (Identités et échanges) : a) le mélange des cultures
+Q10 D (Identités et échanges) : b) se sentir étranger
+Q11 D (Identités et échanges) : a) Ils ont dû tout laisser.
+Q12 D (Identités et échanges) : b) Il est parti à la recherche d'un avenir meilleur.
+Q13 D (Identités et échanges) : d) s'ouvrir à d'autres cultures
+Q14 D (Identités et échanges) : d) s'enrichir (personnellement)
+Q15 D (Identités et échanges) : b) des Américains d'origine mexicaine
+Q16 D (Identités et échanges) : c) France, Allemagne et Suisse
+Q17 D (Espace privé et espace public) : b) la parité
+Q18 D (Espace privé et espace public) : d) la Journée internationale des droits des femmes
+Q19 D (Espace privé et espace public) : c) le trolling (provocation en ligne)
+Q20 D (Espace privé et espace public) : d) l'exposition sur les réseaux sociaux
+Q21 D (Espace privé et espace public) : b) la mairie
+Q22 D (Espace privé et espace public) : d) la place publique
+Q23 D (Espace privé et espace public) : b) continuer à vivre chez ses parents
+Q24 D (Espace privé et espace public) : d) le divorce
+Q25 D (Espace privé et espace public) : b) \emph{tienen}
+Q26 D (Espace privé et espace public) : a) \emph{compartas}
+Q27 D (Espace privé et espace public) : b) le siège de député
+Q28 D (Espace privé et espace public) : d) l'abstention
+Q29 D (Espace privé et espace public) : c) en résumé
+Q30 D (Espace privé et espace public) : c) par conséquent
+Q31 D (Espace privé et espace public) : c) Ma petite amie est très sympathique.
+Q32 D (Espace privé et espace public) : d) le succès
+Q33 D (Art et pouvoir) : d) accessible à tous
+Q34 D (Art et pouvoir) : c) Goya
+Q35 D (Art et pouvoir) : d) la toile (de peinture)
+Q36 D (Art et pouvoir) : a) dénoncer
+Q37 D (Art et pouvoir) : c) peu flatteur pour la famille royale
+Q38 D (Art et pouvoir) : b) le Prado
+Q39 D (Art et pouvoir) : d) l'autoportrait
+Q40 D (Art et pouvoir) : a) la sculpture
+Q41 D (Art et pouvoir) : a) la programmation des films à l'affiche
+Q42 D (Art et pouvoir) : d) les sous-titres
+Q43 D (Art et pouvoir) : a) le tube (succès)
+Q44 D (Art et pouvoir) : c) l'hymne
+Q45 D (Art et pouvoir) : d) enferme ses filles dans le deuil
+Q46 D (Art et pouvoir) : a) les nationalistes au début de la guerre civile
+Q47 D (Art et pouvoir) : b) mosaïques colorées
+Q48 D (Art et pouvoir) : c) art chrétien et art musulman
+Q49 D (Conjugaison avancée) : c) futur antérieur
+Q50 D (Conjugaison avancée) : d) conditionnel passé
+Q51 D (Conjugaison avancée) : a) \emph{habría escrito}
+Q52 D (Conjugaison avancée) : d) \emph{habrías vuelto}
+Q53 D (Conjugaison avancée) : a) \emph{hubiera dicho}
+Q54 D (Conjugaison avancée) : b) \emph{hubiera puesto}
+Q55 D (Conjugaison avancée) : a) \emph{hubieras}
+Q56 D (Conjugaison avancée) : b) \emph{habría}
+Q57 D (Conjugaison avancée) : b) Où ai-je bien pu mettre les clés ?
+Q58 D (Conjugaison avancée) : b) Quand tu reviendras, j'aurai fini.
+Q59 D (Conjugaison avancée) : d) \emph{pidieron}
+Q60 D (Conjugaison avancée) : a) \emph{pusiste}
+Q61 D (Conjugaison avancée) : d) \emph{No os sentéis.}
+Q62 D (Conjugaison avancée) : b) \emph{No tengas miedo.}
+Q63 D (Conjugaison avancée) : c) \emph{gane}
+Q64 D (Conjugaison avancée) : c) \emph{fuéramos}
+Q65 D (Grammaire et expression) : a) \emph{Aunque no me creas, es verdad.}
+Q66 D (Grammaire et expression) : b) \emph{Aunque hemos ganado, está triste.}
+Q67 D (Grammaire et expression) : c) \emph{pudieran}
+Q68 D (Grammaire et expression) : b) \emph{entre}
+Q69 D (Grammaire et expression) : b) \emph{llegara}
+Q70 D (Grammaire et expression) : b) \emph{tengo}
+Q71 D (Grammaire et expression) : c) \emph{cuya}
+Q72 D (Grammaire et expression) : b) \emph{que}
+Q73 D (Grammaire et expression) : c) \emph{Por eso he venido.}
+Q74 D (Grammaire et expression) : a) \emph{Fue ella quien me lo dijo.}
+Q75 D (Grammaire et expression) : a) un guichet (petite fenêtre)
+Q76 D (Grammaire et expression) : d) une poussette (ou petite voiture)
+Q77 D (Grammaire et expression) : d) \emph{No hay que olvidar.}
+Q78 D (Grammaire et expression) : c) \emph{Es necesario que leáis este libro.}
+Q79 D (Grammaire et expression) : d) \emph{Trabaja tanto como yo.}
+Q80 D (Grammaire et expression) : c) \emph{cada vez más a menudo}
+Q81 D (Expressions idiomatiques) : d) être inséparables
+Q82 D (Expressions idiomatiques) : d) ne pas fermer l'œil de la nuit
+Q83 D (Expressions idiomatiques) : c) s'entendre comme chien et chat
+Q84 D (Expressions idiomatiques) : a) rouler quelqu'un (tromper)
+Q85 D (Expressions idiomatiques) : a) aller droit au but
+Q86 D (Expressions idiomatiques) : c) tirer quelqu'un d'affaire
+Q87 D (Expressions idiomatiques) : d) Quelle barbe !
+Q88 D (Expressions idiomatiques) : c) Ça vaut la peine !
+Q89 D (Expressions idiomatiques) : c) soudain
+Q90 D (Expressions idiomatiques) : b) souvent
+Q91 D (Expressions idiomatiques) : b) Chien qui aboie ne mord pas.
+Q92 D (Expressions idiomatiques) : b) Il y a loin de la parole aux actes.
+Q93 D (Expressions idiomatiques) : a) faire la sieste
+Q94 D (Expressions idiomatiques) : a) faire la queue
+Q95 D (Expressions idiomatiques) : a) Je n'en reviens pas.
+Q96 D (Expressions idiomatiques) : b) C'est un pauvre type / un nul.
