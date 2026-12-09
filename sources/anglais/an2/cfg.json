@@ -1,0 +1,64 @@
+{
+ "key": "an2",
+ "var": "AN2",
+ "subject": "ang",
+ "label": "2nde",
+ "sub": "Anglais 2nde",
+ "img": "an2",
+ "themes": [
+  [
+   "a1",
+   "Représentation de soi et rapport à autrui",
+   "Représentation de soi et rapport à autrui",
+   "C0392B"
+  ],
+  [
+   "a2",
+   "Vivre entre générations",
+   "Vivre entre générations",
+   "D35400"
+  ],
+  [
+   "a3",
+   "Le passé dans le présent",
+   "Le passé dans le présent",
+   "B9770E"
+  ],
+  [
+   "a4",
+   "Défis et transitions",
+   "Défis et transitions",
+   "8E44AD"
+  ],
+  [
+   "a5",
+   "Créer et recréer",
+   "Créer et recréer",
+   "1F6FA8"
+  ],
+  [
+   "a6",
+   "Les pays du Commonwealth : héritages, unité, diversité",
+   "Les pays du Commonwealth : héritages, unité, diversité",
+   "117A65"
+  ],
+  [
+   "gra",
+   "Grammaire",
+   "Grammaire",
+   "34495E"
+  ],
+  [
+   "pho",
+   "Phonologie et prosodie",
+   "Phonologie et prosodie",
+   "6A4C93"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/an2/build"
+ ],
+ "remove": [],
+ "before": null
+}
