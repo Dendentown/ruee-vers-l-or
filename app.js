@@ -197,16 +197,13 @@
           ${rulesHTML()}
         </section>
         <section class="panel menu"><h2>Jouer</h2>
-          <div class="mgrp">En classe</div>
           <div class="mrow">
             <button class="primary mbig" id="mHost"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3z"/><path d="M8 20h8M12 16v4"/></svg>Professeur</button>
             <button class="primary mbig" id="mJoin"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Élève</button>
           </div>
-          <div class="mgrp">Jouer</div>
           <button class="primary blue" id="mSolo"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>Solo contre des bots</button>
           <a class="primary orange" href="tableau.html"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/></svg>Même écran</a>
           <button class="primary purple" id="mPlay"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg>Créer et jouer</button>
-          <div class="mgrp">Outils</div>
           <div class="mrow">
             <button class="ghost mtool" id="mOff"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Hors ligne</button>
             <button class="ghost mtool" id="mInst"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 7v7M9 11l3 3 3-3"/></svg>Installer</button>

@@ -1,0 +1,384 @@
+Q1 (Les aires urbaines) : a) un pôle urbain et sa couronne, dont les actifs travaillent dans le pôle
+Q2 (Les aires urbaines) : b) une ville-centre et sa banlieue, qui concentrent les emplois
+Q3 (Les aires urbaines) : d) plus de 80 %
+Q4 (Les aires urbaines) : d) 13 millions d'habitants
+Q5 (Les aires urbaines) : d) La Défense
+Q6 (Les aires urbaines) : c) Roissy-Charles-de-Gaulle
+Q7 (Les aires urbaines) : d) Toulouse
+Q8 (Les aires urbaines) : d) Strasbourg
+Q9 (Les aires urbaines) : c) des lotissements de maisons individuelles
+Q10 (Les aires urbaines) : d) la voiture
+Q11 (Les aires urbaines) : a) un groupe de grands immeubles de logements construits dans les années 1950-1970
+Q12 (Les aires urbaines) : b) l'installation de populations aisées dans un quartier populaire
+Q13 (Les aires urbaines) : c) deux tiers
+Q14 (Les aires urbaines) : c) Koné
+Q15 (Les espaces productifs) : d) le tertiaire
+Q16 (Les espaces productifs) : c) primaire
+Q17 (Les espaces productifs) : b) de l'Union européenne
+Q18 (Les espaces productifs) : d) des céréales
+Q19 (Les espaces productifs) : d) le recul de l'emploi industriel
+Q20 (Les espaces productifs) : b) le Nord et la Lorraine
+Q21 (Les espaces productifs) : a) un espace qui associe recherche, universités et entreprises de haute technologie
+Q22 (Les espaces productifs) : d) Sophia-Antipolis
+Q23 (Les espaces productifs) : b) du monde
+Q24 (Les espaces productifs) : b) un grand entrepôt où l'on stocke et redistribue des marchandises
+Q25 (Les espaces productifs) : d) la richesse créée par une entreprise
+Q26 (Les espaces productifs) : b) l'ensemble des étapes de la production d'un bien, de la matière première au produit fini
+Q27 (Les espaces productifs) : b) le nickel
+Q28 (Les espaces productifs) : a) Doniambo
+Q29 (Les espaces de faible densité) : b) le nombre d'habitants par km²
+Q30 (Les espaces de faible densité) : c) 120 habitants par km²
+Q31 (Les espaces de faible densité) : a) un citadin venu s'installer à la campagne
+Q32 (Les espaces de faible densité) : d) un logement utilisé pour les vacances ou les week-ends
+Q33 (Les espaces de faible densité) : a) un territoire où il manque des médecins
+Q34 (Les espaces de faible densité) : b) l'isolement d'un territoire, mal relié aux réseaux de transport
+Q35 (Les espaces de faible densité) : d) la Vanoise
+Q36 (Les espaces de faible densité) : d) 11
+Q37 (Les espaces de faible densité) : d) le mont Blanc
+Q38 (Les espaces de faible densité) : b) 4 800 m
+Q39 (Les espaces de faible densité) : d) l'abandon des terres agricoles
+Q40 (Les espaces de faible densité) : a) la capacité d'un territoire à attirer habitants, entreprises et touristes
+Q41 (Les espaces de faible densité) : b) l'intérieur et les côtes hors du Grand Nouméa
+Q42 (Les espaces de faible densité) : b) Lifou
+Q43 (Aménager le territoire) : c) les actions pour organiser le territoire et réduire les inégalités
+Q44 (Aménager le territoire) : d) des différences de richesse et d'équipements entre territoires
+Q45 (Aménager le territoire) : d) 13 régions
+Q46 (Aménager le territoire) : c) 101 départements
+Q47 (Aménager le territoire) : d) en étoile autour de Paris
+Q48 (Aménager le territoire) : a) Lyon
+Q49 (Aménager le territoire) : b) apporter la fibre optique sur tout le territoire
+Q50 (Aménager le territoire) : a) les villes moyennes à redynamiser leur centre
+Q51 (Aménager le territoire) : b) l'Île-de-France
+Q52 (Aménager le territoire) : d) la Seine-Saint-Denis
+Q53 (Aménager le territoire) : a) Notre-Dame-des-Landes
+Q54 (Aménager le territoire) : d) une « zone à défendre » occupée contre un projet
+Q55 (Aménager le territoire) : d) 1986
+Q56 (Aménager le territoire) : c) acheter et protéger des espaces naturels côtiers
+Q57 (Les territoires ultramarins) : b) 5
+Q58 (Les territoires ultramarins) : d) la Polynésie française
+Q59 (Les territoires ultramarins) : d) la Guyane
+Q60 (Les territoires ultramarins) : d) Indien
+Q61 (Les territoires ultramarins) : c) la deuxième ZEE du monde
+Q62 (Les territoires ultramarins) : b) 10 millions de km²
+Q63 (Les territoires ultramarins) : c) Kourou, en Guyane
+Q64 (Les territoires ultramarins) : b) de l'équateur
+Q65 (Les territoires ultramarins) : c) le fait d'être une île, avec ses contraintes d'isolement
+Q66 (Les territoires ultramarins) : c) plus élevés qu'en métropole
+Q67 (Les territoires ultramarins) : a) 1988
+Q68 (Les territoires ultramarins) : c) 1998
+Q69 (Les territoires ultramarins) : a) 28
+Q70 (Les territoires ultramarins) : b) La Réunion
+Q71 (L'Union européenne) : a) 27
+Q72 (L'Union européenne) : d) 450 millions d'habitants
+Q73 (L'Union européenne) : c) 1957
+Q74 (L'Union européenne) : b) 6
+Q75 (L'Union européenne) : a) Strasbourg
+Q76 (L'Union européenne) : b) Bruxelles
+Q77 (L'Union européenne) : c) la dorsale européenne (ou mégalopole européenne)
+Q78 (L'Union européenne) : c) à l'est et au sud
+Q79 (L'Union européenne) : b) 1962
+Q80 (L'Union européenne) : c) aux étudiants et apprentis d'étudier dans un autre pays européen
+Q81 (L'Union européenne) : d) 8
+Q82 (L'Union européenne) : a) Luxembourg
+Q83 (L'Union européenne) : a) municipales et européennes
+Q84 (L'Union européenne) : c) Maastricht
+Q85 (La France et l'Europe dans le monde) : d) 5
+Q86 (La France et l'Europe dans le monde) : b) le droit de veto
+Q87 (La France et l'Europe dans le monde) : a) 320 millions de locuteurs
+Q88 (La France et l'Europe dans le monde) : c) l'Organisation internationale de la Francophonie
+Q89 (La France et l'Europe dans le monde) : b) commerciales du monde
+Q90 (La France et l'Europe dans le monde) : b) d'aide au développement
+Q91 (La France et l'Europe dans le monde) : a) Djibouti
+Q92 (La France et l'Europe dans le monde) : b) Abou Dhabi (Émirats arabes unis)
+Q93 (La France et l'Europe dans le monde) : b) Rotterdam
+Q94 (La France et l'Europe dans le monde) : a) la Northern Range
+Q95 (La France et l'Europe dans le monde) : d) Nouméa
+Q96 (La France et l'Europe dans le monde) : b) 2016
+Q1 B (Les aires urbaines) : d) les communes autour du pôle d'où partent de nombreux actifs pour y travailler
+Q2 B (Les aires urbaines) : a) l'extension des villes vers les campagnes proches
+Q3 B (Les aires urbaines) : c) Lyon
+Q4 B (Les aires urbaines) : b) la mer Méditerranée
+Q5 B (Les aires urbaines) : a) l'UNESCO
+Q6 B (Les aires urbaines) : d) un nouveau réseau de métro automatique autour de Paris
+Q7 B (Les aires urbaines) : a) Marseille-Fos
+Q8 B (Les aires urbaines) : b) l'Eurostar et le TGV
+Q9 B (Les aires urbaines) : d) de grandes zones commerciales
+Q10 B (Les aires urbaines) : d) le partage d'une voiture entre plusieurs personnes pour un même trajet
+Q11 B (Les aires urbaines) : b) un quartier conçu pour limiter son impact sur l'environnement
+Q12 B (Les aires urbaines) : c) des vélos en libre-service à Paris
+Q13 B (Les aires urbaines) : a) VKP (Voh-Koné-Pouembout)
+Q14 B (Les aires urbaines) : c) Dumbéa
+Q15 B (Les espaces productifs) : d) secondaire
+Q16 B (Les espaces productifs) : a) tertiaire
+Q17 B (Les espaces productifs) : c) l'élevage intensif (porcs, volailles)
+Q18 B (Les espaces productifs) : c) un élevage d'animaux en bâtiments, nourris d'aliments achetés
+Q19 B (Les espaces productifs) : d) le nucléaire
+Q20 B (Les espaces productifs) : d) 56 réacteurs nucléaires
+Q21 B (Les espaces productifs) : a) scientifique et universitaire
+Q22 B (Les espaces productifs) : a) une zone industrielle installée dans un port
+Q23 B (Les espaces productifs) : d) près des autoroutes et des grandes villes
+Q24 B (Les espaces productifs) : d) le plus grand marché de produits frais du monde
+Q25 B (Les espaces productifs) : a) un regroupement d'entreprises et de laboratoires sur un même thème pour innover
+Q26 B (Les espaces productifs) : d) un ancien site industriel abandonné
+Q27 B (Les espaces productifs) : b) la province Nord
+Q28 B (Les espaces productifs) : d) plus de 90 %
+Q29 B (Les espaces de faible densité) : a) de la Meuse aux Landes
+Q30 B (Les espaces de faible densité) : a) moins de 30 habitants par km²
+Q31 B (Les espaces de faible densité) : a) un tourisme à la campagne, au contact de la nature
+Q32 B (Les espaces de faible densité) : b) des éoliennes et des parcs solaires
+Q33 B (Les espaces de faible densité) : d) un territoire sans couverture de téléphonie mobile ou d'internet
+Q34 B (Les espaces de faible densité) : a) plus âgée que la moyenne
+Q35 B (Les espaces de faible densité) : d) Marseille
+Q36 B (Les espaces de faible densité) : c) le parc amazonien de Guyane
+Q37 B (Les espaces de faible densité) : d) volcans du Massif central
+Q38 B (Les espaces de faible densité) : c) une station de ski construite d'un seul coup en altitude pour le ski
+Q39 B (Les espaces de faible densité) : b) un service accessible près de chez soi (commerce, école, poste)
+Q40 B (Les espaces de faible densité) : a) les actions pour redonner vie à un territoire
+Q41 B (Les espaces de faible densité) : d) des terres régies par la coutume kanak
+Q42 B (Les espaces de faible densité) : b) un éleveur de bétail à cheval
+Q43 B (Aménager le territoire) : a) mieux relier un territoire isolé aux réseaux
+Q44 B (Aménager le territoire) : c) une personne ou une institution qui agit sur le territoire
+Q45 B (Aménager le territoire) : d) 35 000 communes
+Q46 B (Aménager le territoire) : a) 1982
+Q47 B (Aménager le territoire) : a) A75
+Q48 B (Aménager le territoire) : c) le Massif central
+Q49 B (Aménager le territoire) : c) les petites villes qui jouent un rôle de centralité
+Q50 B (Aménager le territoire) : b) regrouper plusieurs soignants pour lutter contre les déserts médicaux
+Q51 B (Aménager le territoire) : a) quartiers aisés et quartiers prioritaires
+Q52 B (Aménager le territoire) : c) un quartier urbain aux revenus très faibles qui reçoit des aides spécifiques
+Q53 B (Aménager le territoire) : d) une consultation des habitants avant un projet d'aménagement
+Q54 B (Aménager le territoire) : c) stockent de l'eau pour l'irrigation au détriment d'autres usages
+Q55 B (Aménager le territoire) : b) de l'érosion du trait de côte
+Q56 B (Aménager le territoire) : c) la limite entre la terre et la mer
+Q57 B (Les territoires ultramarins) : d) Mayotte
+Q58 B (Les territoires ultramarins) : b) une collectivité à statut particulier
+Q59 B (Les territoires ultramarins) : b) la mer des Caraïbes (Antilles)
+Q60 B (Les territoires ultramarins) : b) des Comores
+Q61 B (Les territoires ultramarins) : a) la Polynésie française
+Q62 B (Les territoires ultramarins) : b) 2008
+Q63 B (Les territoires ultramarins) : c) dans tous les océans
+Q64 B (Les territoires ultramarins) : a) des TAAF
+Q65 B (Les territoires ultramarins) : c) une taxe sur les produits qui entrent dans les DROM
+Q66 B (Les territoires ultramarins) : a) plus élevé qu'en métropole
+Q67 B (Les territoires ultramarins) : b) 3 provinces
+Q68 B (Les territoires ultramarins) : a) le Congrès
+Q69 B (Les territoires ultramarins) : d) Guadeloupe
+Q70 B (Les territoires ultramarins) : a) Martinique
+Q71 B (L'Union européenne) : d) le Royaume-Uni
+Q72 B (L'Union européenne) : d) 2002
+Q73 B (L'Union européenne) : b) la France
+Q74 B (L'Union européenne) : a) la citoyenneté européenne
+Q75 B (L'Union européenne) : a) Francfort
+Q76 B (L'Union européenne) : b) 1979
+Q77 B (L'Union européenne) : c) un territoire de l'UE éloigné du continent européen
+Q78 B (L'Union européenne) : b) La Réunion
+Q79 B (L'Union européenne) : a) des personnes, des marchandises, des services et des capitaux
+Q80 B (L'Union européenne) : c) le système européen de navigation par satellite
+Q81 B (L'Union européenne) : b) la Belgique
+Q82 B (L'Union européenne) : b) l'Allemagne
+Q83 B (L'Union européenne) : a) d'être soigné lors d'un séjour dans un autre pays de l'UE
+Q84 B (L'Union européenne) : c) sans frais d'itinérance supplémentaires
+Q85 B (La France et l'Europe dans le monde) : d) sept grandes puissances économiques
+Q86 B (La France et l'Europe dans le monde) : c) l'arme nucléaire
+Q87 B (La France et l'Europe dans le monde) : c) 2010
+Q88 B (La France et l'Europe dans le monde) : c) Cannes
+Q89 B (La France et l'Europe dans le monde) : a) la deuxième monnaie la plus utilisée dans le monde
+Q90 B (La France et l'Europe dans le monde) : d) l'OTAN
+Q91 B (La France et l'Europe dans le monde) : c) l'Indo-Pacifique
+Q92 B (La France et l'Europe dans le monde) : a) La Réunion, Mayotte, la Nouvelle-Calédonie et la Polynésie
+Q93 B (La France et l'Europe dans le monde) : c) la Manche et la mer du Nord
+Q94 B (La France et l'Europe dans le monde) : a) Belgique
+Q95 B (La France et l'Europe dans le monde) : a) la Nouvelle-Zélande
+Q96 B (La France et l'Europe dans le monde) : c) coordonner l'aide après les catastrophes naturelles dans le Pacifique
+Q1 C (Les aires urbaines) : d) une grande ville qui concentre population, emplois et fonctions de commandement
+Q2 C (Les aires urbaines) : d) l'aller-retour quotidien entre domicile et travail
+Q3 C (Les aires urbaines) : a) la Garonne
+Q4 C (Les aires urbaines) : a) du Rhône et de la Saône
+Q5 C (Les aires urbaines) : b) 2024
+Q6 C (Les aires urbaines) : c) l'Île-de-France
+Q7 C (Les aires urbaines) : a) son vin
+Q8 C (Les aires urbaines) : c) Nice
+Q9 C (Les aires urbaines) : a) un citadin installé à la campagne qui travaille en ville
+Q10 C (Les aires urbaines) : b) la consommation de terres agricoles
+Q11 C (Les aires urbaines) : d) des années 1980-2000
+Q12 C (Les aires urbaines) : a) limiter la circulation des véhicules les plus polluants
+Q13 C (Les aires urbaines) : d) 270 000 habitants
+Q14 C (Les aires urbaines) : c) les embouteillages et le manque de logements abordables
+Q15 C (Les espaces productifs) : b) primaire
+Q16 C (Les espaces productifs) : b) plus des trois quarts
+Q17 C (Les espaces productifs) : b) la politique agricole commune de l'UE
+Q18 C (Les espaces productifs) : a) l'origine et le savoir-faire d'un produit
+Q19 C (Les espaces productifs) : b) LVMH
+Q20 C (Les espaces productifs) : c) Airbus
+Q21 C (Les espaces productifs) : b) Fos-sur-Mer
+Q22 C (Les espaces productifs) : a) le transfert d'une activité vers un pays où les coûts sont plus bas
+Q23 C (Les espaces productifs) : c) les entrepôts et les livraisons
+Q24 C (Les espaces productifs) : c) le travail à domicile grâce au numérique
+Q25 C (Les espaces productifs) : a) une industrie qui utilise les technologies les plus avancées
+Q26 C (Les espaces productifs) : d) la transformation des produits agricoles en aliments
+Q27 C (Les espaces productifs) : c) de l'acier inoxydable et des batteries
+Q28 C (Les espaces productifs) : c) la crevette d'élevage
+Q29 C (Les espaces de faible densité) : b) la Lozère
+Q30 C (Les espaces de faible densité) : c) une grande partie du territoire français
+Q31 C (Les espaces de faible densité) : c) un cadre de vie calme et des logements moins chers
+Q32 C (Les espaces de faible densité) : d) de vivre à la campagne loin de leur entreprise
+Q33 C (Les espaces de faible densité) : c) en voiture
+Q34 C (Les espaces de faible densité) : a) le départ des habitants des campagnes vers les villes
+Q35 C (Les espaces de faible densité) : d) une île et ses fonds marins en Méditerranée
+Q36 C (Les espaces de faible densité) : a) de Forêts (Champagne-Bourgogne)
+Q37 C (Les espaces de faible densité) : a) protéger et développer les territoires de montagne
+Q38 C (Les espaces de faible densité) : d) les stations de ski de basse et moyenne altitude
+Q39 C (Les espaces de faible densité) : d) un espace de campagne, où dominent les champs, forêts et villages
+Q40 C (Les espaces de faible densité) : a) le départ de la population d'un territoire
+Q41 C (Les espaces de faible densité) : c) plus sèche, avec des plaines d'élevage
+Q42 C (Les espaces de faible densité) : d) plus humide et montagneuse
+Q43 C (Aménager le territoire) : c) une commune, un département ou une région administrés par des élus
+Q44 C (Aménager le territoire) : b) la réduction des écarts entre territoires
+Q45 C (Aménager le territoire) : b) le transfert de pouvoirs de l'État vers les collectivités territoriales
+Q46 C (Aménager le territoire) : a) le préfet
+Q47 C (Aménager le territoire) : d) au Royaume-Uni
+Q48 C (Aménager le territoire) : b) les Alpes
+Q49 C (Aménager le territoire) : c) un câble très fin qui transporte internet à très haut débit
+Q50 C (Aménager le territoire) : b) des services publics (impôts, emploi, retraite…)
+Q51 C (Aménager le territoire) : b) les métropoles et les littoraux du sud et de l'ouest
+Q52 C (Aménager le territoire) : a) plus faibles que ceux de la métropole
+Q53 C (Aménager le territoire) : c) Castres
+Q54 C (Aménager le territoire) : d) la discussion entre les acteurs d'un projet avant la décision
+Q55 C (Aménager le territoire) : c) interdire de construire dans une zone inondable
+Q56 C (Aménager le territoire) : c) le passage des énergies fossiles vers des énergies moins polluantes
+Q57 C (Les territoires ultramarins) : d) les Terres australes et antarctiques françaises
+Q58 C (Les territoires ultramarins) : b) une collectivité d'outre-mer
+Q59 C (Les territoires ultramarins) : b) le Brésil
+Q60 C (Les territoires ultramarins) : c) le Pacifique Nord-Est, au large du Mexique
+Q61 C (Les territoires ultramarins) : c) dans les outre-mer
+Q62 C (Les territoires ultramarins) : c) barrières de corail du monde
+Q63 C (Les territoires ultramarins) : a) la légine
+Q64 C (Les territoires ultramarins) : d) les FANC (Forces armées de Nouvelle-Calédonie)
+Q65 C (Les territoires ultramarins) : b) décembre 2024
+Q66 C (Les territoires ultramarins) : c) Mayotte
+Q67 C (Les territoires ultramarins) : a) les huit aires coutumières kanak
+Q68 C (Les territoires ultramarins) : c) le franc pacifique (XPF)
+Q69 C (Les territoires ultramarins) : a) le shimaoré
+Q70 C (Les territoires ultramarins) : d) Lifou
+Q71 C (L'Union européenne) : c) d'une vingtaine de pays de l'UE
+Q72 C (L'Union européenne) : b) de circuler sans contrôle aux frontières intérieures
+Q73 C (L'Union européenne) : b) dix nouveaux pays, surtout d'Europe centrale et orientale
+Q74 C (L'Union européenne) : a) le charbon et l'acier
+Q75 C (L'Union européenne) : a) 12
+Q76 C (L'Union européenne) : d) l'« Ode à la joie » de Beethoven
+Q77 C (L'Union européenne) : a) un pays et territoire d'outre-mer (PTOM) associé
+Q78 C (L'Union européenne) : d) espagnole
+Q79 C (L'Union européenne) : c) réduire les écarts de richesse entre régions
+Q80 C (L'Union européenne) : d) la neutralité carbone en 2050
+Q81 C (L'Union européenne) : d) une personne qui vit dans un pays et travaille dans le pays voisin
+Q82 C (L'Union européenne) : d) 1994
+Q83 C (L'Union européenne) : c) 5 ans
+Q84 C (L'Union européenne) : b) dans n'importe quel pays de l'UE
+Q85 C (La France et l'Europe dans le monde) : b) parmi les dix premières
+Q86 C (La France et l'Europe dans le monde) : b) d'ambassades dans le monde
+Q87 C (La France et l'Europe dans le monde) : a) enseigner le français et diffuser la culture française à l'étranger
+Q88 C (La France et l'Europe dans le monde) : d) TV5Monde
+Q89 C (La France et l'Europe dans le monde) : a) les lanceurs Ariane
+Q90 C (La France et l'Europe dans le monde) : c) le manque d'unité diplomatique et militaire
+Q91 C (La France et l'Europe dans le monde) : a) une opération militaire extérieure
+Q92 C (La France et l'Europe dans le monde) : d) à ses territoires ultramarins
+Q93 C (La France et l'Europe dans le monde) : a) Allemagne
+Q94 C (La France et l'Europe dans le monde) : a) le tourisme international
+Q95 C (La France et l'Europe dans le monde) : b) l'Australie
+Q96 C (La France et l'Europe dans le monde) : a) franco-britannique
+Q1 D (Les aires urbaines) : a) l'extension de la ville sur les espaces agricoles et naturels
+Q2 D (Les aires urbaines) : c) les communes urbanisées qui entourent la ville-centre
+Q3 D (Les aires urbaines) : b) Lille
+Q4 D (Les aires urbaines) : c) les couronnes périurbaines
+Q5 D (Les aires urbaines) : c) la gare du Nord
+Q6 D (Les aires urbaines) : c) un réseau de trains qui relie Paris et sa banlieue
+Q7 D (Les aires urbaines) : b) la recherche et les hautes technologies au pied des Alpes
+Q8 D (Les aires urbaines) : d) Nantes
+Q9 D (Les aires urbaines) : a) un train régional
+Q10 D (Les aires urbaines) : b) limiter la consommation d'espaces naturels et agricoles
+Q11 D (Les aires urbaines) : a) la rénovation des quartiers en difficulté
+Q12 D (Les aires urbaines) : b) la cohabitation de populations aux revenus différents dans un même quartier
+Q13 D (Les aires urbaines) : d) des quartiers d'habitat informel
+Q14 D (Les aires urbaines) : d) Nouméa à Dumbéa
+Q15 D (Les espaces productifs) : b) moins de 3 %
+Q16 D (Les espaces productifs) : c) un espace aménagé pour produire des richesses
+Q17 D (Les espaces productifs) : b) dans le nord-est de la France, autour de Reims
+Q18 D (Les espaces productifs) : d) une agriculture sans pesticides ni engrais chimiques de synthèse
+Q19 D (Les espaces productifs) : c) le changement d'activité d'un territoire après la fermeture de ses industries
+Q20 D (Les espaces productifs) : d) Clermont-Ferrand
+Q21 D (Les espaces productifs) : b) une grande entreprise implantée dans plusieurs pays
+Q22 D (Les espaces productifs) : d) la Seine
+Q23 D (Les espaces productifs) : b) au tourisme
+Q24 D (Les espaces productifs) : d) Disneyland Paris
+Q25 D (Les espaces productifs) : b) une petite ou moyenne entreprise
+Q26 D (Les espaces productifs) : a) l'espace où la plupart des habitants vivent et travaillent
+Q27 D (Les espaces productifs) : b) Bourail
+Q28 D (Les espaces productifs) : d) des cours mondiaux du métal
+Q29 D (Les espaces de faible densité) : c) rural, montagnard ou forestier
+Q30 D (Les espaces de faible densité) : c) très faible
+Q31 D (Les espaces de faible densité) : c) le retour d'habitants dans certaines campagnes
+Q32 D (Les espaces de faible densité) : d) un hébergement touristique à la campagne
+Q33 D (Les espaces de faible densité) : d) regrouper les services publics près des habitants
+Q34 D (Les espaces de faible densité) : c) l'éloignement des lycées et des universités
+Q35 D (Les espaces de faible densité) : d) protéger la nature tout en permettant sa découverte
+Q36 D (Les espaces de faible densité) : a) concilier protection de la nature et développement local
+Q37 D (Les espaces de faible densité) : c) l'Espagne
+Q38 D (Les espaces de faible densité) : b) la Suisse
+Q39 D (Les espaces de faible densité) : d) un gros village qui offre des commerces et services aux villages voisins
+Q40 D (Les espaces de faible densité) : a) une vente avec au plus un intermédiaire entre producteur et consommateur
+Q41 D (Les espaces de faible densité) : a) une des trois provinces de la Nouvelle-Calédonie
+Q42 D (Les espaces de faible densité) : d) Air Calédonie
+Q43 D (Aménager le territoire) : a) les actions de l'État en faveur des quartiers en difficulté
+Q44 D (Aménager le territoire) : c) une infrastructure ou un service (route, hôpital, école)
+Q45 D (Aménager le territoire) : d) un regroupement de communes pour gérer ensemble des services
+Q46 D (Aménager le territoire) : a) européen de développement régional
+Q47 D (Aménager le territoire) : b) une ligne à grande vitesse
+Q48 D (Aménager le territoire) : c) l'interconnexion en Île-de-France
+Q49 D (Aménager le territoire) : c) l'installation d'antennes-relais
+Q50 D (Aménager le territoire) : d) 2020
+Q51 D (Aménager le territoire) : a) les métropoles dynamiques et certains espaces ruraux ou anciennement industriels en difficulté
+Q52 D (Aménager le territoire) : d) la richesse moyenne produite par habitant
+Q53 D (Aménager le territoire) : a) de leur impact sur les paysages
+Q54 D (Aménager le territoire) : b) des débats publics sur les grands projets
+Q55 D (Aménager le territoire) : a) protéger contre la mer
+Q56 D (Aménager le territoire) : b) la mission Racine (Languedoc-Roussillon)
+Q57 D (Les territoires ultramarins) : b) 2,7 millions d'habitants
+Q58 D (Les territoires ultramarins) : b) Saint-Pierre-et-Miquelon
+Q59 D (Les territoires ultramarins) : d) le piton de la Fournaise
+Q60 D (Les territoires ultramarins) : a) Martinique
+Q61 D (Les territoires ultramarins) : d) La Réunion
+Q62 D (Les territoires ultramarins) : b) la Nouvelle-Calédonie
+Q63 D (Les territoires ultramarins) : c) aux essais nucléaires français (1966-1996)
+Q64 D (Les territoires ultramarins) : c) nickel
+Q65 D (Les territoires ultramarins) : a) la pollution des rivières au mercure
+Q66 D (Les territoires ultramarins) : b) importée
+Q67 D (Les territoires ultramarins) : c) 3
+Q68 D (Les territoires ultramarins) : b) le haut-commissaire de la République
+Q69 D (Les territoires ultramarins) : b) des Bushinengés (Noirs marrons)
+Q70 D (Les territoires ultramarins) : b) la culture kanak
+Q71 D (L'Union européenne) : c) la Suisse
+Q72 D (L'Union européenne) : b) l'Allemagne
+Q73 D (L'Union européenne) : c) la Croatie
+Q74 D (L'Union européenne) : a) le traité de Lisbonne (2007)
+Q75 D (L'Union européenne) : a) « Unie dans la diversité »
+Q76 D (L'Union européenne) : d) 9 mai
+Q77 D (L'Union européenne) : d) portugaises
+Q78 D (L'Union européenne) : c) Varsovie
+Q79 D (L'Union européenne) : d) 1993
+Q80 D (L'Union européenne) : c) Airbus
+Q81 D (L'Union européenne) : d) Genève
+Q82 D (L'Union européenne) : d) l'Espagne
+Q83 D (L'Union européenne) : c) 2024
+Q84 D (L'Union européenne) : a) s'ajoute à la citoyenneté nationale
+Q85 D (La France et l'Europe dans le monde) : a) la Russie
+Q86 D (La France et l'Europe dans le monde) : c) de l'ONU (1945)
+Q87 D (La France et l'Europe dans le monde) : d) l'influence par la culture et l'attractivité
+Q88 D (La France et l'Europe dans le monde) : c) l'Afrique
+Q89 D (La France et l'Europe dans le monde) : c) 2009
+Q90 D (La France et l'Europe dans le monde) : b) 1949
+Q91 D (La France et l'Europe dans le monde) : b) le \emph{Charles-de-Gaulle}
+Q92 D (La France et l'Europe dans le monde) : b) les États-Unis
+Q93 D (La France et l'Europe dans le monde) : a) d'immigration
+Q94 D (La France et l'Europe dans le monde) : a) Allemagne
+Q95 D (La France et l'Europe dans le monde) : a) les sportifs des pays et territoires du Pacifique
+Q96 D (La France et l'Europe dans le monde) : b) Nouméa
