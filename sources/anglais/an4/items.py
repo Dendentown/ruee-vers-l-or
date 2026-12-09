@@ -1,0 +1,196 @@
+# Anglais 4e — programme d'anglais pour les classes de collège (BO n° 22 du 29 mai 2025), classe de 4e.
+THEMES = {"a1": ("Sport et société", "C0392B"), "a2": ("Voyages et explorations", "D35400"),
+          "a3": ("Villes, villages, quartiers", "B9770E"), "a4": ("Inventer, innover, créer", "8E44AD"),
+          "a5": ("Langages et messages artistiques", "1F6FA8"), "a6": ("L'Irlande", "117A65"),
+          "gra": ("Grammaire", "34495E"), "pho": ("Phonologie et prosodie", "6A4C93")}
+exec(open("/home/claude/e5/head.py").read())
+fixed("a1", "Sport et société : Wimbledon (tennis, Londres, depuis 1877), the Super Bowl (football américain), the NBA, the Ashes (cricket Angleterre-Australie), the Commonwealth Games, les Jeux du Pacifique ; Jesse Owens (Berlin 1936), Serena Williams, Cathy Freeman (Sydney 2000) ; vocabulaire : a match, a referee, a coach, a fan, to win / to lose, a trophy.", [
+    ("Le célèbre tournoi de tennis sur gazon à Londres est :", "Wimbledon", "Roland-Garros", "l'US Open", "le Super Bowl"),
+    ("Le *Super Bowl* est la finale de :", "football américain", "baseball", "basket", "hockey"),
+    ("*the Ashes* opposent au cricket :", "l'Angleterre et l'Australie", "l'Inde et le Pakistan", "l'Écosse et l'Irlande", "les États-Unis et le Canada"),
+    ("Jesse Owens remporte 4 médailles d'or aux Jeux de :", "Berlin 1936", "Londres 1948", "Los Angeles 1984", "Sydney 2000"),
+    ("*a referee* signifie :", "un arbitre", "une référence", "un entraîneur", "un supporter"),
+    ("*a coach* (sport) signifie :", "un entraîneur", "un car seulement", "un capitaine", "un joueur"),
+    ("Le prétérit de *win* est :", "*won*", "*winned*", "*wan*", "*wun*"),
+    ("Cathy Freeman, aborigène australienne, gagne le 400 m aux Jeux de :", "Sydney 2000", "Atlanta 1996", "Londres 2012", "Tokyo 2020"),
+])
+fixed("a1", "Le sport, miroir de la société : égalité femmes-hommes (Billie Jean King, *Battle of the Sexes*, 1973), lutte contre le racisme (Jackie Robinson, premier joueur noir de baseball en ligue majeure, 1947 ; Tommie Smith et John Carlos, poing levé à Mexico 1968), *fair play*, sport et argent.", [
+    ("Jackie Robinson est le premier joueur noir de la ligue majeure de :", "baseball (1947)", "basket (1950)", "football américain", "golf"),
+    ("Le poing levé de Tommie Smith et John Carlos a lieu aux Jeux de :", "Mexico 1968", "Munich 1972", "Rome 1960", "Moscou 1980"),
+    ("Billie Jean King a défendu :", "l'égalité entre femmes et hommes dans le sport", "le dopage", "la ségrégation", "le cricket"),
+    ("*fair play* signifie :", "l'esprit sportif, le respect des règles et de l'adversaire", "jouer à la foire", "un match truqué", "un jeu facile"),
+    ("*a trophy* signifie :", "un trophée", "un tropique", "une troupe", "une trompette"),
+    ("*to lose a match* signifie :", "perdre un match", "lâcher un match", "gagner un match", "regarder un match"),
+    ("*equal pay* signifie :", "salaire égal", "paye équitable des arbitres", "paiement en espèces", "égalité au score"),
+    ("La *NBA* est la ligue professionnelle de :", "basket", "baseball", "hockey", "football"),
+])
+fixed("a2", "Voyages et explorations : James Cook (Endeavour, 1768-1771 ; nomme la Nouvelle-Calédonie en 1774), Lewis et Clark (1804-1806), Neil Armstrong sur la Lune (20 juillet 1969 : *That's one small step for man, one giant leap for mankind*), Edmund Hillary et Tenzing Norgay (Everest, 1953), Amelia Earhart (traversée de l'Atlantique en solitaire, 1932).", [
+    ("Le premier homme à marcher sur la Lune (1969) est :", "Neil Armstrong", "Buzz Aldrin", "Youri Gagarine", "John Glenn"),
+    ("Le Néo-Zélandais qui atteint le sommet de l'Everest en 1953 avec Tenzing Norgay est :", "Edmund Hillary", "George Mallory", "James Cook", "Ernest Shackleton"),
+    ("Amelia Earhart est la première femme à :", "traverser l'Atlantique seule en avion", "aller dans l'espace", "atteindre le pôle Sud", "gravir l'Everest"),
+    ("Le navire de James Cook lors de son premier voyage est :", "l'*Endeavour*", "le *Titanic*", "le *Mayflower*", "le *Beagle*"),
+    ("*one giant leap for mankind* signifie :", "un bond de géant pour l'humanité", "un grand pas pour un homme", "un saut de géant", "une grande fuite"),
+    ("L'Antarctique est exploré au début du XXe siècle notamment par :", "Ernest Shackleton", "Neil Armstrong", "Mark Twain", "James Cook seulement"),
+    ("*a journey* signifie :", "un voyage", "une journée", "un journal", "un jour férié"),
+    ("Darwin voyage autour du monde à bord du :", "*Beagle*", "*Endeavour*", "*Bounty*", "*Victoria*"),
+])
+fixed("a2", "Voyager : *to travel*, *a trip*, *a suitcase*, *a passport*, *a ticket*, *a flight*, *to book a room*, *to check in*, *departures / arrivals* ; demander son chemin : *Excuse me, how can I get to…? Go straight on, turn left / right, it's on your left*.", [
+    ("*a suitcase* signifie :", "une valise", "un costume", "un sac à dos", "un cas"),
+    ("*to book a room* signifie :", "réserver une chambre", "lire dans une chambre", "ranger une chambre", "louer un livre"),
+    ("*Go straight on* signifie :", "allez tout droit", "tournez à droite", "montez", "arrêtez-vous"),
+    ("*departures* à l'aéroport signifie :", "départs", "arrivées", "douane", "bagages"),
+    ("*a flight* signifie :", "un vol", "une fuite seulement", "un drapeau", "une flèche"),
+    ("« Excusez-moi, comment aller à la gare ? » :", "*Excuse me, how can I get to the station?*", "*Excuse me, how I go the station?*", "*Sorry, where go station?*", "*Excuse me, what is the station way?*"),
+    ("*Turn left* signifie :", "tournez à gauche", "tournez à droite", "restez", "faites demi-tour"),
+    ("*a trip* signifie :", "un voyage, une excursion", "une tripe", "un piège", "un trou"),
+])
+fixed("a3", "Villes et quartiers : London (Westminster, the City, Camden, Notting Hill Carnival), New York (five boroughs : Manhattan, Brooklyn, Queens, the Bronx, Staten Island ; Central Park, Times Square), Sydney (Opera House, Harbour Bridge) ; *downtown, suburbs, neighbourhood, skyscraper*.", [
+    ("New York compte ... *boroughs* (arrondissements) :", "5", "3", "10", "20"),
+    ("Le grand parc de Manhattan est :", "Central Park", "Hyde Park", "Golden Gate Park", "Regent's Park"),
+    ("L'Opéra de Sydney est célèbre pour :", "ses toits en forme de voiles", "sa coupole dorée", "sa tour de 300 m", "son pont suspendu"),
+    ("*the suburbs* signifie :", "la banlieue", "le centre-ville", "les égouts", "les quartiers d'affaires"),
+    ("*a neighbourhood* signifie :", "un quartier", "un voisin", "une neige", "un hameau"),
+    ("Le carnaval de Notting Hill a lieu à :", "Londres", "New York", "Dublin", "Sydney"),
+    ("*downtown* (américain) signifie :", "le centre-ville", "la banlieue", "la ville basse uniquement", "le port"),
+    ("Brooklyn est un quartier de :", "New York", "Londres", "Chicago", "Boston"),
+])
+fixed("a3", "Villages et vie locale : *a village*, *a market town*, *a pub*, *a village green*, *a church* ; la campagne anglaise (*the countryside*, les Cotswolds) ; la petite ville américaine (*Main Street*) ; décrire où l'on vit : *There is / There are*, *I live in a quiet street*.", [
+    ("*the countryside* signifie :", "la campagne", "le pays", "le comté", "la côte"),
+    ("*There are* s'emploie avec :", "un nom au pluriel", "un nom au singulier", "un verbe", "un adjectif"),
+    ("*a quiet street* signifie :", "une rue calme", "une rue rapide", "une rue bruyante", "une rue étroite"),
+    ("Aux États-Unis, la rue principale d'une petite ville est appelée :", "*Main Street*", "*High Street*", "*Wall Street*", "*Broadway*"),
+    ("Au Royaume-Uni, la rue principale commerçante est appelée :", "*the High Street*", "*Main Street*", "*the Avenue*", "*Downtown*"),
+    ("*a pub* est :", "un bar traditionnel britannique", "une publicité", "un parc public", "un bus"),
+    ("Les Cotswolds sont :", "une région de villages pittoresques en Angleterre", "des montagnes d'Écosse", "un quartier de Londres", "des îles"),
+    ("*noisy* signifie :", "bruyant", "nuageux", "propre", "calme"),
+])
+fixed("a4", "Inventeurs et inventions : Alexander Graham Bell (téléphone, 1876), Thomas Edison (ampoule), the Wright brothers (avion, 1903), Tim Berners-Lee (World Wide Web, 1989), Alan Turing (informatique), Steve Jobs (Apple), Ada Lovelace (premier programme), Hedy Lamarr ; *to invent, an invention, an inventor*.", [
+    ("Le World Wide Web est inventé en 1989 par :", "Tim Berners-Lee", "Bill Gates", "Steve Jobs", "Mark Zuckerberg"),
+    ("Les frères Wright réalisent le premier vol motorisé en :", "1903", "1876", "1969", "1927"),
+    ("Ada Lovelace est considérée comme :", "la première programmeuse de l'histoire", "la première astronaute", "l'inventrice du téléphone", "une reine d'Angleterre"),
+    ("Alan Turing a notamment aidé à décrypter :", "la machine Enigma", "les hiéroglyphes", "le code Morse", "les manuscrits de la mer Morte"),
+    ("*an inventor* signifie :", "un inventeur", "une invention", "un inventaire", "un investisseur"),
+    ("Le téléphone (1876) est inventé par :", "Alexander Graham Bell", "Thomas Edison", "Nikola Tesla", "Henry Ford"),
+    ("Henry Ford est célèbre pour :", "la production en chaîne d'automobiles", "l'ampoule", "le cinéma", "le vaccin"),
+    ("Steve Jobs a cofondé :", "Apple", "Microsoft", "Google", "Amazon"),
+])
+fixed("a4", "Sciences et innovation : *science, a scientist, a lab, an experiment, a robot, artificial intelligence, renewable energy, solar panels, wind farms* ; Marie Curie (deux prix Nobel), Isaac Newton, Charles Darwin (*On the Origin of Species*, 1859), Stephen Hawking.", [
+    ("*an experiment* signifie :", "une expérience (scientifique)", "un expert", "une expérience de vie seulement", "une exploration"),
+    ("*a wind farm* est :", "un parc éolien", "une ferme venteuse", "un moulin à vent ancien", "un élevage"),
+    ("Charles Darwin publie *On the Origin of Species* en :", "1859", "1769", "1905", "1953"),
+    ("*a scientist* signifie :", "un scientifique", "un science-fictionniste", "un scientologue", "un sculpteur"),
+    ("Stephen Hawking était spécialiste :", "de la physique théorique et des trous noirs", "de la biologie marine", "de la chimie", "de la médecine"),
+    ("*renewable energy* signifie :", "l'énergie renouvelable", "l'énergie rénovée", "l'énergie nucléaire", "l'énergie fossile"),
+    ("Isaac Newton est célèbre pour :", "la loi de la gravitation", "la théorie de l'évolution", "le téléphone", "la radioactivité"),
+    ("*a lab* signifie :", "un laboratoire", "un labyrinthe", "un labrador", "une lampe"),
+])
+fixed("a5", "Langages artistiques : la musique comme message politique (Bob Dylan, *Blowin' in the Wind* ; Bob Marley, *Get Up, Stand Up* ; *We Shall Overcome*), la comédie et le gag (Charlie Chaplin, Mr Bean / Rowan Atkinson, Laurel and Hardy), du théâtre au cinéma (Shakespeare et le Globe Theatre, Hollywood).", [
+    ("*Blowin' in the Wind* est une chanson de :", "Bob Dylan", "Bob Marley", "Elvis Presley", "the Beatles"),
+    ("Bob Marley était un chanteur de reggae :", "jamaïcain", "américain", "britannique", "irlandais"),
+    ("Le personnage de *Mr Bean* est joué par :", "Rowan Atkinson", "Charlie Chaplin", "Hugh Grant", "Benedict Cumberbatch"),
+    ("Charlie Chaplin est célèbre pour son personnage de :", "Charlot (*the Tramp*)", "Mr Bean", "James Bond", "Sherlock Holmes"),
+    ("Le théâtre de Shakespeare à Londres s'appelle :", "the Globe", "the Old Vic", "the Odeon", "the Royal Albert Hall"),
+    ("*a gag* signifie :", "un gag, un effet comique", "un bâillon seulement", "une gaffe", "une blague écrite"),
+    ("Hollywood est le quartier du cinéma de :", "Los Angeles", "New York", "San Francisco", "Chicago"),
+    ("*We Shall Overcome* est un chant du mouvement :", "des droits civiques aux États-Unis", "punk britannique", "hippie australien", "irlandais"),
+])
+fixed("a5", "Tradition et modernité dans l'art : *street art* (Banksy, artiste anonyme britannique), *pop art* (Andy Warhol, ses boîtes de soupe Campbell), l'art aborigène (*dot painting*), l'art maori (tatouages *tā moko*, sculptures) ; vocabulaire : *a painter, a portrait, a landscape, in the foreground / background*.", [
+    ("Banksy est un artiste de :", "street art", "pop art", "peinture classique", "sculpture antique"),
+    ("Andy Warhol a peint des boîtes de soupe :", "Campbell", "Heinz", "Knorr", "Kellogg's"),
+    ("Le *dot painting* (peinture par points) est caractéristique de l'art :", "aborigène d'Australie", "maori", "britannique", "amérindien"),
+    ("*in the foreground* signifie :", "au premier plan", "à l'arrière-plan", "au sol", "en haut"),
+    ("*in the background* signifie :", "à l'arrière-plan", "au premier plan", "en bas", "sur le côté"),
+    ("*a landscape* (peinture) signifie :", "un paysage", "une échelle", "un paysan", "un portrait"),
+    ("Le *tā moko* est un tatouage traditionnel :", "maori", "aborigène", "hawaïen", "kanak"),
+    ("L'identité de Banksy est :", "inconnue du grand public", "celle d'un roi", "celle d'un musicien célèbre", "révélée depuis 1990"),
+])
+fixed("a6", "L'Irlande (Ireland, Éire) : capitale Dublin, environ 5 millions d'habitants, indépendante du Royaume-Uni depuis 1922 (État libre) puis République ; deux langues officielles (l'irlandais/gaélique et l'anglais) ; membre de l'UE (euro) ; *Céad míle fáilte* (cent mille bienvenues) ; Grande Famine (1845-1849) et émigration vers l'Amérique.", [
+    ("*Céad míle fáilte* signifie :", "cent mille fois bienvenue", "bonne chance", "joyeux Noël", "santé"),
+    ("La Grande Famine irlandaise a lieu de :", "1845 à 1849", "1914 à 1918", "1690 à 1700", "1920 à 1922"),
+    ("La Grande Famine est causée par une maladie :", "de la pomme de terre", "du blé", "des moutons", "des humains seulement"),
+    ("L'Irlande compte environ :", "5 millions d'habitants", "50 millions d'habitants", "500 000 habitants", "15 millions d'habitants"),
+    ("La monnaie de la République d'Irlande est :", "l'euro", "la livre sterling", "le dollar irlandais", "la couronne"),
+    ("Les deux langues officielles de l'Irlande sont :", "l'irlandais et l'anglais", "le gallois et l'anglais", "le français et l'anglais", "l'écossais et l'anglais"),
+    ("L'Irlande (État libre) obtient son indépendance en :", "1922", "1801", "1945", "1999"),
+    ("Après la Grande Famine, beaucoup d'Irlandais émigrent vers :", "les États-Unis", "l'Australie seulement", "la France", "l'Inde"),
+])
+fixed("a6", "Traditions irlandaises et modernité : St Patrick's Day (17 mars, trèfle *shamrock*, couleur verte), la harpe (symbole national), la musique traditionnelle (fiddle, Riverdance), le football gaélique et le hurling, Halloween (né de la fête celte de Samhain) ; la *Wild Atlantic Way* (route côtière de 2 500 km) ; écrivains : James Joyce, Oscar Wilde, Bram Stoker (*Dracula*).", [
+    ("Le symbole porté à la Saint-Patrick est :", "le trèfle (*shamrock*)", "la rose", "le chardon", "la jonquille"),
+    ("Le symbole officiel de l'Irlande (sur les pièces d'euro) est :", "la harpe", "le trèfle", "le dragon", "la couronne"),
+    ("Halloween vient de la fête celte de :", "Samhain", "Beltane", "Thanksgiving", "Yule"),
+    ("*Dracula* a été écrit par l'Irlandais :", "Bram Stoker", "Oscar Wilde", "James Joyce", "Jonathan Swift"),
+    ("La *Wild Atlantic Way* est :", "une route côtière sur la côte ouest de l'Irlande", "un sentier écossais", "un bateau", "une compagnie aérienne"),
+    ("Le *hurling* est :", "un sport traditionnel irlandais", "une danse", "un chant", "un plat"),
+    ("L'auteur d'*Ulysses* (1922) est :", "James Joyce", "Oscar Wilde", "Samuel Beckett", "W. B. Yeats"),
+    ("La Saint-Patrick a lieu le :", "17 mars", "1er novembre", "23 avril", "30 novembre"),
+])
+fixed("gra", "Le prétérit be + -ing (past continuous) : action en cours dans le passé, souvent interrompue par un prétérit simple : *I was reading when the phone rang* ; *while* + past continuous.", [
+    ("*I ... TV when you called.*", "*was watching*", "*watched*", "*am watching*", "*were watching*"),
+    ("*They ... football when it started to rain.*", "*were playing*", "*was playing*", "*played*", "*are playing*"),
+    ("*While she was cooking, the phone ...*", "*rang*", "*was ringing*", "*rings*", "*ring*"),
+    ("Le past continuous exprime :", "une action en cours dans le passé", "une habitude présente", "un futur", "une action terminée au présent"),
+    ("*What ... you doing at 8 last night?*", "*were*", "*did*", "*was*", "*are*"),
+    ("*He ... sleeping at midnight.*", "*was*", "*were*", "*is*", "*did*"),
+    ("*We were walking ... it began to snow.*", "*when*", "*while*", "*during*", "*since*"),
+    ("*... I was waiting, I read a book.*", "*While*", "*During*", "*When I*", "*For*"),
+])
+fixed("gra", "Le present perfect (have/has + participe passé) : lien entre passé et présent, expérience (*Have you ever been to London?*), bilan (*I've finished*), avec *ever, never, already, yet, just* ; *for* (durée) / *since* (point de départ) : *I've lived here for 3 years / since 2022*.", [
+    ("*Have you ever ... to Australia?*", "*been*", "*go*", "*went*", "*be*"),
+    ("*I've lived in Nouméa ... 2020.*", "*since*", "*for*", "*during*", "*ago*"),
+    ("*She has studied English ... five years.*", "*for*", "*since*", "*ago*", "*during*"),
+    ("*I have ... finished my homework* (déjà) :", "*already*", "*yet*", "*ever*", "*since*"),
+    ("*Have you done it ...?* (déjà, dans une question) :", "*yet*", "*already*", "*since*", "*ago*"),
+    ("Le participe passé de *eat* est :", "*eaten*", "*ate*", "*eated*", "*eat*"),
+    ("*He ... never seen snow.*", "*has*", "*have*", "*is*", "*did*"),
+    ("*They have just ...* (ils viennent de partir) :", "*left*", "*leave*", "*leaved*", "*leaving*"),
+])
+fixed("gra", "Les modaux : *must* (obligation, déduction), *mustn't* (interdiction), *have to* (obligation extérieure), *don't have to* (absence d'obligation), *may / might* (probabilité), *would* (conditionnel : *I would like*). Ils sont suivis de la base verbale.", [
+    ("*You ... smoke here* (c'est interdit) :", "*mustn't*", "*don't have to*", "*may not to*", "*can to*"),
+    ("*You ... wear a uniform, it's optional.*", "*don't have to*", "*mustn't*", "*can't*", "*shouldn't to*"),
+    ("*It ... rain later* (c'est possible) :", "*might*", "*must to*", "*have to*", "*shall*"),
+    ("« Je voudrais un thé » :", "*I would like a tea.*", "*I will like a tea.*", "*I would to like a tea.*", "*I want would a tea.*"),
+    ("*She ... be at home: the lights are on* (déduction) :", "*must*", "*mustn't*", "*has to*", "*should to*"),
+    ("*I ... get up early tomorrow* (obligation extérieure) :", "*have to*", "*must to*", "*has to*", "*don't have*"),
+    ("Le contraire de *must* (obligation) au sens « pas obligé » est :", "*don't have to*", "*mustn't*", "*can't*", "*won't*"),
+    ("*may* exprime ici « *You may leave* » :", "la permission", "l'interdiction", "l'obligation", "le passé"),
+])
+fixed("gra", "Les propositions relatives et conditionnelles : *who* (personnes), *which* (choses), *that* (les deux), *where* (lieu), *whose* (dont) ; conditionnelle réelle : *If it rains, I will stay at home* (if + présent, will) ; irréelle : *If I were rich, I would travel* (if + prétérit, would).", [
+    ("*The girl ... lives next door is my friend.*", "*who*", "*which*", "*where*", "*whose*"),
+    ("*The book ... I read was great.*", "*which*", "*who*", "*where*", "*whose*"),
+    ("*This is the town ... I was born.*", "*where*", "*which*", "*who*", "*when*"),
+    ("*If it rains, I ... at home.*", "*will stay*", "*would stay*", "*stay will*", "*stayed*"),
+    ("*If I ... rich, I would travel.*", "*were*", "*am*", "*will be*", "*would be*"),
+    ("*The man ... car was stolen called the police.*", "*whose*", "*who*", "*which*", "*that's*"),
+    ("*If I had time, I ... you.*", "*would help*", "*will help*", "*help*", "*helped*"),
+    ("*If you heat ice, it ...*", "*melts.*", "*would melt.*", "*melted.*", "*will melted.*"),
+])
+fixed("gra", "Le discours indirect et les verbes pronominaux : *She said (that) she was tired* (décalage des temps : présent → prétérit) ; *He told me to wait* ; *He asked me where I lived* ; pronoms réfléchis : myself, yourself, himself, herself, ourselves, themselves ; réciproque : *each other*.", [
+    ("*\"I am hungry,\" he said.* → *He said that he ... hungry.*", "*was*", "*is*", "*were*", "*has been*"),
+    ("*\"Wait!\" she told me.* → *She told me ...*", "*to wait.*", "*wait.*", "*waiting.*", "*that wait.*"),
+    ("*\"Where do you live?\"* → *He asked me where ...*", "*I lived.*", "*did I live.*", "*do I live.*", "*I live?*"),
+    ("« Il s'est fait mal » :", "*He hurt himself.*", "*He hurt him.*", "*He hurt hisself.*", "*He hurted himself.*"),
+    ("« Ils se regardent l'un l'autre » :", "*They look at each other.*", "*They look at themselves.*", "*They look each.*", "*They look at them.*"),
+    ("Le pronom réfléchi de *we* est :", "*ourselves*", "*ourself*", "*weselves*", "*usselves*"),
+    ("*\"I like pizza,\" she said.* → *She said she ... pizza.*", "*liked*", "*likes*", "*like*", "*is liking*"),
+    ("« Amuse-toi bien ! » :", "*Enjoy yourself!*", "*Enjoy you!*", "*Enjoy!yourselves*", "*Enjoy yours!*"),
+])
+fixed("pho", "Prosodie : rythme et mise en relief des mots-clés (les mots porteurs de sens sont accentués : *I WANT to GO to the BEACH*) ; sons *th* : /θ/ sourd (*think, three, month*) et /ð/ sonore (*this, mother, the*) ; prononciation du génitif ('s) et des terminaisons.", [
+    ("Le *th* de *think* est :", "/θ/ (sourd)", "/ð/ (sonore)", "/t/", "/s/"),
+    ("Le *th* de *mother* est :", "/ð/ (sonore)", "/θ/ (sourd)", "/d/", "/z/"),
+    ("Dans une phrase anglaise, on accentue surtout :", "les mots porteurs de sens (noms, verbes, adjectifs)", "les articles et prépositions", "tous les mots également", "le dernier mot seulement"),
+    ("Le *th* de *three* est :", "/θ/", "/ð/", "/f/", "/tr/"),
+    ("Le *th* de *this* est :", "/ð/", "/θ/", "/d/", "/s/"),
+    ("Le génitif de *James's* se prononce avec :", "/ɪz/ à la fin", "/s/ seulement", "un z muet", "/es/ comme en français"),
+    ("Dans *I WANT to GO*, *to* est :", "inaccentué", "très accentué", "muet", "chanté"),
+    ("Le *th* de *month* est :", "/θ/", "/ð/", "/t/", "/s/"),
+])
+fixed("pho", "Accent des mots polysyllabiques et lettres muettes : *phoTOgraphy* / *PHOtograph* / *photoGRAphic* (l'accent se déplace), *inforMAtion* (-tion : accent sur la syllabe juste avant), *Wednesday* (d muet), *island* (s muet), *castle* (t muet), *honest* (h muet).", [
+    ("Dans *information*, l'accent tombe sur :", "MA", "IN", "FOR", "TION"),
+    ("Dans *photography*, l'accent tombe sur :", "TO", "PHO", "GRA", "PHY"),
+    ("Dans *photograph*, l'accent tombe sur :", "PHO", "TO", "GRAPH", "aucune syllabe"),
+    ("Dans *Wednesday*, la lettre muette est :", "le premier d", "le W", "le y", "le s"),
+    ("Dans *island*, la lettre muette est :", "s", "i", "l", "d"),
+    ("Dans *castle*, la lettre muette est :", "t", "c", "s", "l"),
+    ("Dans *honest*, la lettre muette est :", "h", "o", "n", "t"),
+    ("Avec le suffixe *-tion*, l'accent tombe :", "sur la syllabe juste avant", "sur -tion", "sur la 1re syllabe toujours", "n'importe où"),
+])
