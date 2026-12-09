@@ -227,6 +227,15 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
 .checks label { display: flex; gap: 8px; align-items: center; font-size: 15px; }
 .checks input { accent-color: var(--gold); width: 18px; height: 18px; }
 .err { color: #f6b3a7; font-size: 14px; }
+.seg button.sbt { border-color: var(--sc); color: var(--sc); }
+.seg button.sbt[aria-pressed="true"] { background: var(--sc); color: #1a1008; border-color: var(--sc); }
+.sbox { border: 2px solid var(--sc); border-radius: 12px; padding: 10px 12px 12px; margin: 10px 0; background: color-mix(in srgb, var(--sc) 9%, transparent); display: flex; flex-direction: column; gap: 8px; }
+.sbox h3 { margin: 0; color: var(--sc); font-size: 18px; }
+.sbox .sbl, .sbox .lvt { font-weight: 700; font-size: 14px; color: var(--sc); }
+.sbox .seg button[aria-pressed="true"] { background: var(--sc); color: #1a1008; border-color: var(--sc); }
+.sbox .lvth { border-top: 1px dashed color-mix(in srgb, var(--sc) 45%, transparent); padding-top: 6px; }
+.sbox .checks input { accent-color: var(--sc); }
+.sbe { margin: 0; font-size: 14px; opacity: .75; font-style: italic; }
 
 /* Overlay */
 .overlay { position: fixed; inset: 0; background: #0b0806e6; display: grid; place-items: center; z-index: 20; padding: 20px max(16px, env(safe-area-inset-right, 0px)) 20px max(16px, env(safe-area-inset-left, 0px)); }
@@ -421,7 +430,7 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
       L.themes.forEach(t => themes.push({ id: k + "_" + t.id, label: tagOf(k) + " · " + t.label }));
       L.qs.forEach(([n, th, a, h]) => qs.push([base + n, k + "_" + th, a, L.hints[h]]));
     });
-    return { label: "Mélange", sub: "Mélange · " + keys.map(tagOf).join(" + "), qs, half: null, img: "mix", themes };
+    return { label: "Mélange", sub: keys.length ? "Mélange · " + keys.map(tagOf).join(" + ") : "Aucun niveau choisi", qs, half: null, img: "mix", themes };
   }
   const isMix = key => String(key).startsWith("mix:");
   const mixKeys = key => String(key).slice(4).split(",").filter(k => LEVELS[k]);
@@ -447,15 +456,23 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
   }
   // a theme's id in a mixed game is "<level>_<theme>": the same name for both, to keep ticks when the choice changes
   const thKey = (key, id) => isMix(key) ? id : key + "_" + id;
+  // each subject has its colour; its box gathers its levels and their themes
+  const SCOL = { maths: "#E3B23C", hist: "#D2654B", geo: "#3FB0A8", esp: "#A47BE0", ang: "#5A9BE6", pc: "#72C25E", svt: "#9AC23C", fr: "#E67FA3", philo: "#C29A6A" };
+  const subCol = sb => SCOL[sb] || "#E3B23C";
+  const subsOfKey = lv => [...new Set((isMix(lv) ? mixKeys(lv) : [lv]).filter(k => LEVELS[k]).map(k => LEVELS[k].subject))];
   function selHTML() {
-    const keys = isMix(S.level) ? mixKeys(S.level) : [S.level];
-    const subs = Object.keys(SUBJECTS).filter(sb => keys.some(k => LEVELS[k].subject === sb));
+    const lv = S.level, keys = isMix(lv) ? mixKeys(lv) : [lv], subs = S.subs || subsOfKey(lv);
     const tog = (id, vals, on, lab) => `<div class="seg" id="${id}">${vals.map(v => `<button type="button" data-v="${v}" aria-pressed="${on(v)}">${lab(v)}</button>`).join("")}</div>`;
-    return `<label class="f">${Object.keys(SUBJECTS).length > 1 ? "Matières" : "Matière"} ${tog("mat", Object.keys(SUBJECTS), sb => subs.includes(sb), sb => SUBJECTS[sb])}</label>` +
-      subs.map(sb => `<label class="f">${subs.length > 1 ? "Niveaux en " + SUBJECTS[sb].toLowerCase() : "Niveaux"} ${tog("lv-" + sb, LKEYS.filter(k => LEVELS[k].subject === sb), k => keys.includes(k), k => LEVELS[k].label)}</label>`).join("");
+    const mat = `<div class="seg" id="mat">${Object.keys(SUBJECTS).map(sb => `<button type="button" class="sbt" data-v="${sb}" aria-pressed="${subs.includes(sb)}" style="--sc:${subCol(sb)}">${SUBJECTS[sb]}</button>`).join("")}</div>`;
+    const boxes = Object.keys(SUBJECTS).filter(sb => subs.includes(sb)).map(sb => {
+      const lvs = LKEYS.filter(k => LEVELS[k].subject === sb);
+      const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(LEVELS[k].label)}</div><div class="checks">${LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<label><input type="checkbox" id="th-${id}" ${S.themes[id] ? "checked" : ""}> ${esc(t.label)}</label>`; }).join("")}</div></div>`).join("");
+      return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => LEVELS[k].label)}${th || '<p class="sbe">Aucun niveau coché : pas de question dans cette matière.</p>'}</div>`;
+    }).join("");
+    return `<label class="f">Matières ${mat}</label>${boxes || '<p class="sbe">Coche au moins une matière.</p>'}`;
   }
   function setLevel(key) {
-    const L = isMix(key) && mixKeys(key).length ? mixLevel(mixKeys(key)) : (LEVELS[key] || LEVELS["5e"]);
+    const L = isMix(key) ? mixLevel(mixKeys(key)) : (LEVELS[key] || LEVELS["5e"]);
     QS = L.qs; THEMES = L.themes; HALF = L.half; IMG = L.img; LEVEL_SUB = L.sub;
     for (const k in ANSWER) delete ANSWER[k];
     for (const k in THEME_OF) delete THEME_OF[k];
@@ -577,13 +594,10 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
       </section>
       <section class="panel">
         <h2>Préparer la partie</h2>
-        ${selHTML()}
         <label class="f">Nombre de joueurs ${segs("nt", [1, 2, 3, 4, 5, 6], S.nTeams)}</label>
         <div class="names">${Array.from({ length: S.nTeams }, (_, i) => `<input id="name${i}" aria-label="Nom du joueur ${i + 1}" value="${esc(S.names[i])}" maxlength="24" style="--pc:${pc(i)}">`).join("")}</div>
         <label class="f">Nombre de questions ${segs("nq", [10, 20, 40, 60], S.nQ)}</label>
-        <div class="f" style="font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:6px">Thèmes
-          <div class="checks">${THEMES.map(t => `<label><input type="checkbox" id="th-${t.id}" ${S.themes[t.id] ? "checked" : ""}> ${t.label}</label>`).join("")}</div>
-        </div>
+        ${selHTML()}
         <div class="err" id="err" hidden></div>
         <button class="primary" id="go">Partir à la mine</button>
       </section>
@@ -594,27 +608,31 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
     bindSeg("nt", "nTeams", true); bindSeg("nq", "nQ");
     // subjects and levels: each button is ticked or unticked; several levels make one mixed game
     const selKeys = isMix(S.level) ? mixKeys(S.level) : [S.level];
-    const applySel = keys => {
+    const subs = S.subs || subsOfKey(S.level);
+    // a subject stays ticked without any level: it simply gives no question
+    const applySel = (keys, sbs) => {
+      S.subs = Object.keys(SUBJECTS).filter(x => sbs.includes(x));
       keys = LKEYS.filter(k => keys.includes(k));
-      if (!keys.length) return; // at least one level
       const key = keys.length === 1 ? keys[0] : "mix:" + keys.join(",");
-      if (key === S.level) return;
-      // ticked themes stay ticked, new themes start ticked
-      const old = {}; Object.entries(S.themes || {}).forEach(([id, on]) => { old[thKey(S.level, id)] = on; });
-      S.level = key; setLevel(key);
-      S.themes = {}; THEMES.forEach(t => { const o = old[thKey(key, t.id)]; S.themes[t.id] = o === undefined ? true : o; });
+      if (key !== S.level) {
+        // ticked themes stay ticked, new themes start ticked
+        const old = {}; Object.entries(S.themes || {}).forEach(([id, on]) => { old[thKey(S.level, id)] = on; });
+        S.level = key; setLevel(key);
+        S.themes = {}; THEMES.forEach(t => { const o = old[thKey(key, t.id)]; S.themes[t.id] = o === undefined ? true : o; });
+      }
       renderSetup();
     };
     app.querySelectorAll("#mat button").forEach(b => b.onclick = () => {
       saveNames();
-      const sb = b.dataset.v, on = selKeys.some(k => LEVELS[k].subject === sb);
-      applySel(on ? selKeys.filter(k => LEVELS[k].subject !== sb) : [...selKeys, (S.lastLv || {})[sb] || LKEYS.find(k => LEVELS[k].subject === sb)]);
+      const sb = b.dataset.v;
+      if (subs.includes(sb)) applySel(selKeys.filter(k => LEVELS[k].subject !== sb), subs.filter(x => x !== sb));
+      else applySel([...selKeys, (S.lastLv || {})[sb] || LKEYS.find(k => LEVELS[k].subject === sb)], [...subs, sb]);
     });
     Object.keys(SUBJECTS).forEach(sb => app.querySelectorAll(`#lv-${sb} button`).forEach(b => b.onclick = () => {
       saveNames();
       const k = b.dataset.v;
       S.lastLv = Object.assign({}, S.lastLv, { [sb]: k });
-      applySel(selKeys.includes(k) ? selKeys.filter(x => x !== k) : [...selKeys, k]);
+      applySel(selKeys.includes(k) ? selKeys.filter(x => x !== k) : [...selKeys, k], subs);
     }));
     THEMES.forEach(t => document.getElementById("th-" + t.id).onchange = e => { S.themes[t.id] = e.target.checked; });
     document.getElementById("go").onclick = start;
@@ -632,7 +650,7 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
     const inSeries = n => inAB(n) && (S.series === "AB" || (S.series === "B" ? isB(n) : !isB(n)));
     QS.forEach(([n, th]) => { if (S.themes[th] && inSeries(n)) pool.push(n); });
     const err = document.getElementById("err");
-    if (!pool.length) { err.textContent = "Coche au moins un thème pour lancer la partie."; err.hidden = false; return; }
+    if (!pool.length) { err.textContent = "Coche au moins un niveau et un thème pour lancer la partie."; err.hidden = false; return; }
     if (![10, 20, 40, 60].includes(S.nQ)) S.nQ = 20;
     S.deck = balancedDeck(pool, Math.min(S.nQ, pool.length));
     // filons are drawn turn by turn, see filonChance()

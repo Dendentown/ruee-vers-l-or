@@ -51,23 +51,6 @@
   const dec = v => { try { return v && v.j ? JSON.parse(v.j) : null; } catch (e) { return null; } };
   const extraQS = () => "";
 
-  // "Tester la connexion": write to the base and read it back
-  function testConnection() {
-    const out = $("#nettest");
-    out.innerHTML = '<p>Test en cours…</p>';
-    const fail = why => { out.innerHTML = `<div class="feedback ko">Le jeu en réseau ne passe pas sur ce réseau (${esc(why)}). Essayez la 4G ou un autre wifi. Le jeu au tableau, lui, fonctionne.</div>`; };
-    if (!fbase()) return fail("bibliothèque non chargée");
-    const r = gref("_t" + Math.random().toString(36).slice(2, 7));
-    const t0 = Date.now(); let done = false;
-    const to = setTimeout(() => { if (!done) { done = true; fail("pas de réponse en 10 s"); } }, 10000);
-    r.child("createdAt").set(TS()).then(() => r.child("createdAt").once("value")).then(snap => {
-      if (done) return; done = true; clearTimeout(to);
-      r.remove().catch(() => {});
-      if (!snap.exists()) return fail("lecture impossible");
-      out.innerHTML = `<div class="feedback ok">La connexion fonctionne sur ce réseau (${Date.now() - t0} ms). Le jeu en réseau peut être utilisé.</div>`;
-    }).catch(e => { if (done) return; done = true; clearTimeout(to); fail(e && e.code ? e.code : "accès refusé"); });
-  }
-
   // mixed subjects: level key "mix:5e,h3"; question n of level number i becomes (i + 1) * 10000 + n
   const LKEYS = Object.keys(D.LEVELS);
   const tagOf = k => (D.LEVELS[k].subject === "maths" ? "Maths" : D.SUBJECTS[D.LEVELS[k].subject]) + " " + D.LEVELS[k].label;
@@ -87,23 +70,31 @@
   }
   // a theme's id in a mixed game is "<level>_<theme>": the same name for both, to keep ticks when the choice changes
   const thKey = (key, id) => isMix(key) ? id : key + "_" + id;
-  function selHTML(lv) {
+  // each subject has its colour; its box gathers its levels and their themes
+  const SCOL = { maths: "#E3B23C", hist: "#D2654B", geo: "#3FB0A8", esp: "#A47BE0", ang: "#5A9BE6", pc: "#72C25E", svt: "#9AC23C", fr: "#E67FA3", philo: "#C29A6A" };
+  const subCol = sb => SCOL[sb] || "#E3B23C";
+  const subsOfKey = lv => [...new Set((isMix(lv) ? mixKeys(lv) : [lv]).filter(k => D.LEVELS[k]).map(k => D.LEVELS[k].subject))];
+  function selHTML(lv, subs, ths) {
     const keys = isMix(lv) ? mixKeys(lv) : [lv];
-    const subs = Object.keys(D.SUBJECTS).filter(sb => keys.some(k => D.LEVELS[k].subject === sb));
     const tog = (id, vals, on, lab) => `<div class="seg" id="${id}" role="group">${vals.map(v => `<button type="button" data-v="${v}" aria-pressed="${on(v)}">${lab(v)}</button>`).join("")}</div>`;
-    return `<label class="f">Matières ${tog("mat", Object.keys(D.SUBJECTS), sb => subs.includes(sb), sb => D.SUBJECTS[sb])}</label>` +
-      subs.map(sb => `<label class="f">${subs.length > 1 ? "Niveaux en " + D.SUBJECTS[sb].toLowerCase() : "Niveaux"} ${tog("lv-" + sb, LKEYS.filter(k => D.LEVELS[k].subject === sb), k => keys.includes(k), k => D.LEVELS[k].label)}</label>`).join("");
+    const mat = `<div class="seg" id="mat" role="group">${Object.keys(D.SUBJECTS).map(sb => `<button type="button" class="sbt" data-v="${sb}" aria-pressed="${subs.includes(sb)}" style="--sc:${subCol(sb)}">${D.SUBJECTS[sb]}</button>`).join("")}</div>`;
+    const boxes = Object.keys(D.SUBJECTS).filter(sb => subs.includes(sb)).map(sb => {
+      const lvs = LKEYS.filter(k => D.LEVELS[k].subject === sb);
+      const th = lvs.filter(k => keys.includes(k)).map(k => `<div class="lvth"><div class="lvt">${esc(D.LEVELS[k].label)}</div><div class="checks">${D.LEVELS[k].themes.map(t => { const id = isMix(lv) ? k + "_" + t.id : t.id; return `<label><input type="checkbox" data-th="${id}" ${ths[id] ? "checked" : ""}> ${esc(t.label)}</label>`; }).join("")}</div></div>`).join("");
+      return `<div class="sbox" style="--sc:${subCol(sb)}"><h3>${D.SUBJECTS[sb]}</h3><div class="sbl">Niveaux</div>${tog("lv-" + sb, lvs, k => keys.includes(k), k => D.LEVELS[k].label)}${th || '<p class="sbe">Aucun niveau coché : pas de question dans cette matière.</p>'}</div>`;
+    }).join("");
+    return `<label class="f">Matières ${mat}</label>${boxes || '<p class="sbe">Coche au moins une matière.</p>'}`;
   }
   function level(key) {
     let L;
-    if (isMix(key) && mixKeys(key).length) {
+    if (isMix(key)) {
       const qs = [], themes = [];
       mixKeys(key).forEach(k => {
         const M = D.LEVELS[k], base = (LKEYS.indexOf(k) + 1) * 10000;
         M.themes.forEach(t => themes.push({ id: k + "_" + t.id, label: tagOf(k) + " · " + t.label }));
         M.qs.forEach(([n, th, a, h]) => qs.push([base + n, k + "_" + th, a, M.hints[h]]));
       });
-      L = { subject: "mix", label: "Mélange", sub: "Mélange · " + mixKeys(key).map(tagOf).join(" + "), qs, half: null, img: "mix", themes };
+      L = { subject: "mix", label: "Mélange", sub: mixKeys(key).length ? "Mélange · " + mixKeys(key).map(tagOf).join(" + ") : "Aucun niveau choisi", qs, half: null, img: "mix", themes };
     } else { L = D.LEVELS[key] || D.LEVELS["5e"]; key = D.LEVELS[key] ? key : "5e"; }
     const ANSWER = {}, THEME_OF = {}, HINT_OF = {};
     L.qs.forEach(([n, th, l, h]) => { ANSWER[n] = l; THEME_OF[n] = th; HINT_OF[n] = typeof h === "string" ? h : (L.hints || [])[h] || ""; });
@@ -207,22 +198,13 @@
         </section>
         <section class="panel menu"><h2>Jouer</h2>
           <button class="primary" id="mHost">Créer une partie (professeur)</button>
-          <p>Affiche un code pour que les joueurs rejoignent la partie, puis suis le classement en direct.</p>
           <button class="primary" id="mJoin">Rejoindre une partie (élève)</button>
-          <p>Entre le code de la partie pour jouer à ton rythme.</p>
           <button class="primary purple" id="mPlay">Créer une partie et y jouer</button>
-          <p>Crée une partie, invite les autres avec ton code et joue avec eux.</p>
           <button class="primary blue" id="mSolo">Jouer en solo contre des bots</button>
-          <p>Joue seul à ton rythme contre des bots, du plus facile au plus fort.</p>
-          <button class="ghost" id="mTest">Tester la connexion de ce réseau</button>
-          <div id="nettest" aria-live="polite"></div>
           <a class="primary orange" href="tableau.html" style="text-align:center;text-decoration:none">Jouer sur le même appareil</a>
-          <p>Jouez chacun votre tour sur le même écran.</p>
           <button class="primary green" id="mOff">Télécharger la version hors ligne</button>
-          <p>Télécharge le jeu et ouvre le fichier <strong>jouer.html</strong> pour y jouer sans internet.</p>
           <div id="offst" aria-live="polite"></div>
           <button class="primary" id="mInst">Installer l'application</button>
-          <p>Installe le jeu sur cet appareil avec son icône pour l'ouvrir comme une application.</p>
           <div id="instst" aria-live="polite"></div>
         </section>
       </div>` + credit;
@@ -231,7 +213,6 @@
     $("#mPlay").onclick = () => Host.initPlay();
     $("#mSolo").onclick = () => Host.initSolo();
     $("#mOff").onclick = downloadOffline;
-    $("#mTest").onclick = testConnection;
     setupInstall();
   }
 
@@ -469,7 +450,7 @@
     function newGame() {
       detach(true);
       conns = {};
-      H = { code: newCode(), level: (H && H.level) || "5e", nQ: (H && H.nQ) || 20, series: (H && H.series) || "A", themes: null, phase: "lobby", players: {}, links: {}, feed: [], seq: 0, cids: {},
+      H = { code: newCode(), level: (H && H.level) || "5e", nQ: (H && H.nQ) || 20, series: (H && H.series) || "A", themes: null, subs: H && H.subs, lastLv: H && H.lastLv, phase: "lobby", players: {}, links: {}, feed: [], seq: 0, cids: {},
         selfPlay, selfName: selfPlay ? store.get("ruee-name") || "Chercheur" : null, solo, nBots: (H && H.nBots) || 3, botLvl: (H && H.botLvl) || 2 };
       selfJoined = false;
       L = level(H.level);
@@ -939,7 +920,7 @@
     function startGame() {
       H.series = "AB";
       const err = $("#herr");
-      if (!pool().length) { if (err) err.textContent = "Coche au moins un thème."; return; }
+      if (!pool().length) { if (err) err.textContent = "Coche au moins un niveau et un thème."; return; }
       if (!players().length) { if (err) err.textContent = "Attends qu'au moins un élève ait rejoint la partie."; return; }
       if (H.solo && !players().some(p => !p.bot)) { if (err) err.textContent = "Un instant, la partie se prépare…"; return; }
       H.phase = "play";
@@ -995,10 +976,8 @@
           </section>`}
           <section class="panel setup1">
             <h2>Préparer la partie</h2>
-            ${selHTML(H.level)}
             <label class="f">Questions par joueur ${segs("nq", [10, 20, 40], H.nQ)}</label>
-            <div class="f"><span style="font-weight:700;font-size:15px">Thèmes</span>
-              <div class="checks">${L.themes.map(t => `<label><input type="checkbox" data-th="${t.id}" ${H.themes[t.id] ? "checked" : ""}> ${esc(t.label)}</label>`).join("")}</div></div>
+            ${selHTML(H.level, H.subs || subsOfKey(H.level), H.themes)}
             ${H.solo ? "" : `<div class="f"><span style="font-weight:700;font-size:15px">Joueurs connectés : ${ps.length}</span>
               <div class="chips">${ps.length ? ps.map(p => `<span class="chip ${p.online ? "" : "off"}" style="--pc:${p.color}">${esc(p.name)}</span>`).join("") : '<span class="muted">En attente des élèves…</span>'}</div></div>`}
             <button class="primary" id="hgo">Lancer la partie</button>
@@ -1015,15 +994,23 @@
       };
       // subjects and levels: each button is ticked or unticked; several levels make one mixed game
       const selKeys = isMix(H.level) ? mixKeys(H.level) : [H.level];
-      const applySel = keys => { keys = LKEYS.filter(k => keys.includes(k)); if (keys.length) setLv(keys.length === 1 ? keys[0] : "mix:" + keys.join(",")); };
+      const subs = H.subs || subsOfKey(H.level);
+      // a subject stays ticked without any level: it simply gives no question
+      const applySel = (keys, sbs) => {
+        H.subs = Object.keys(D.SUBJECTS).filter(x => sbs.includes(x));
+        keys = LKEYS.filter(k => keys.includes(k));
+        const v = keys.length === 1 ? keys[0] : "mix:" + keys.join(",");
+        if (v === H.level) { save(); draw(); } else setLv(v);
+      };
       document.querySelectorAll("#mat button").forEach(b => { b.onclick = () => {
-        const sb = b.dataset.v, on = selKeys.some(k => D.LEVELS[k].subject === sb);
-        applySel(on ? selKeys.filter(k => D.LEVELS[k].subject !== sb) : [...selKeys, (H.lastLv || {})[sb] || LKEYS.find(k => D.LEVELS[k].subject === sb)]);
+        const sb = b.dataset.v;
+        if (subs.includes(sb)) applySel(selKeys.filter(k => D.LEVELS[k].subject !== sb), subs.filter(x => x !== sb));
+        else applySel([...selKeys, (H.lastLv || {})[sb] || LKEYS.find(k => D.LEVELS[k].subject === sb)], [...subs, sb]);
       }; });
       Object.keys(D.SUBJECTS).forEach(sb => document.querySelectorAll(`#lv-${sb} button`).forEach(b => { b.onclick = () => {
         const k = b.dataset.v;
         H.lastLv = Object.assign({}, H.lastLv, { [sb]: k });
-        applySel(selKeys.includes(k) ? selKeys.filter(x => x !== k) : [...selKeys, k]);
+        applySel(selKeys.includes(k) ? selKeys.filter(x => x !== k) : [...selKeys, k], subs);
       }; }));
       bindSeg("nq", v => { H.nQ = +v; save(); draw(); });
       bindSeg("nb", v => { H.nBots = +v; rebuildBots(); draw(); });

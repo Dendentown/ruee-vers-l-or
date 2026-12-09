@@ -163,6 +163,15 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
 .checks label { display: flex; gap: 8px; align-items: center; font-size: 15px; }
 .checks input { accent-color: var(--gold); width: 18px; height: 18px; }
 .err { color: #f6b3a7; font-size: 14px; }
+.seg button.sbt { border-color: var(--sc); color: var(--sc); }
+.seg button.sbt[aria-pressed="true"] { background: var(--sc); color: #1a1008; border-color: var(--sc); }
+.sbox { border: 2px solid var(--sc); border-radius: 12px; padding: 10px 12px 12px; margin: 10px 0; background: color-mix(in srgb, var(--sc) 9%, transparent); display: flex; flex-direction: column; gap: 8px; }
+.sbox h3 { margin: 0; color: var(--sc); font-size: 18px; }
+.sbox .sbl, .sbox .lvt { font-weight: 700; font-size: 14px; color: var(--sc); }
+.sbox .seg button[aria-pressed="true"] { background: var(--sc); color: #1a1008; border-color: var(--sc); }
+.sbox .lvth { border-top: 1px dashed color-mix(in srgb, var(--sc) 45%, transparent); padding-top: 6px; }
+.sbox .checks input { accent-color: var(--sc); }
+.sbe { margin: 0; font-size: 14px; opacity: .75; font-style: italic; }
 
 /* Overlay */
 .overlay { position: fixed; inset: 0; background: #0b0806e6; display: grid; place-items: center; z-index: 20; padding: 20px max(16px, env(safe-area-inset-right, 0px)) 20px max(16px, env(safe-area-inset-left, 0px)); }
@@ -334,10 +343,10 @@ body.hasfbar { padding-bottom: 170px; }
 @media (max-width: 600px) { .mebar .sc { font-size: 20px; } .mebar .nm { font-size: 15px; } .codebig { letter-spacing: 4px; } }
 </style>
 <div class="wrap" id="app"></div>
-<script src="lib/firebase-app-compat.js?v=20261209180240"></script>
-<script src="lib/firebase-database-compat.js?v=20261209180240"></script>
-<script src="lib/qrcode.js?v=20261209180240"></script>
-<script src="data.js?v=20261209180240"></script>
-<script src="app.js?v=20261209180240"></script>
+<script src="lib/firebase-app-compat.js?v=20261209184301"></script>
+<script src="lib/firebase-database-compat.js?v=20261209184301"></script>
+<script src="lib/qrcode.js?v=20261209184301"></script>
+<script src="data.js?v=20261209184301"></script>
+<script src="app.js?v=20261209184301"></script>
 </body>
 </html>
