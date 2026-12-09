@@ -71,7 +71,7 @@
   // a theme's id in a mixed game is "<level>_<theme>": the same name for both, to keep ticks when the choice changes
   const thKey = (key, id) => isMix(key) ? id : key + "_" + id;
   // each subject has its colour; its box gathers its levels and their themes
-  const SCOL = { maths: "#E3B23C", hist: "#D2654B", geo: "#3FB0A8", esp: "#A47BE0", ang: "#5A9BE6", pc: "#72C25E", svt: "#9AC23C", fr: "#E67FA3", philo: "#C29A6A" };
+  const SCOL = { maths: "#E3B23C", hg: "#D2654B", hist: "#D2654B", geo: "#3FB0A8", esp: "#A47BE0", ang: "#5A9BE6", pc: "#72C25E", svt: "#9AC23C", fr: "#E67FA3", philo: "#C29A6A" };
   const subCol = sb => SCOL[sb] || "#E3B23C";
   const subsOfKey = lv => [...new Set((isMix(lv) ? mixKeys(lv) : [lv]).filter(k => D.LEVELS[k]).map(k => D.LEVELS[k].subject))];
   function selHTML(lv, subs, ths) {
