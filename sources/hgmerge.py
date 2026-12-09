@@ -50,7 +50,7 @@ for mb in C.get("minis", []):
     by = {}
     for n, th, a, hi in q:
         assert th in tids, th
-        by.setdefault((n - 1) % h, {})[(n - 1) // h] = (a, hs[hi], ("png", f"{mb}/png/p-{n:03d}.png"), th)
+        by.setdefault((n - 1) % h, {})[(n - 1) // h] = (a, hs[hi], ("png", f"{mb}/png/p-{n:0{len(str(len(q)))}d}.png"), th)
     for r in range(h):
         v = by[r]; types[v[0][3]].append([v[s][:3] for s in range(4)])
 order = [(t, ty) for t in tids for ty in types[t]]
