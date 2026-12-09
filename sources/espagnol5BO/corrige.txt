@@ -1,0 +1,184 @@
+Q97 (Portrait, autoportrait) : a) \emph{perezoso}
+Q98 (Portrait, autoportrait) : b) timide
+Q99 (Le quotidien : lieux, rythmes, saisons) : d) l'hiver
+Q100 (Le quotidien : lieux, rythmes, saisons) : d) le printemps
+Q101 (Le quotidien : lieux, rythmes, saisons) : d) 21-22 h
+Q102 (Le quotidien : lieux, rythmes, saisons) : c) 14 h
+Q103 (École et loisirs) : d) la récréation
+Q104 (École et loisirs) : d) la cantine
+Q105 (École et loisirs) : c) retrouver des amis
+Q106 (École et loisirs) : d) jouer de la guitare
+Q107 (Le réel et l'imaginaire) : a) \emph{Reyes Magos}
+Q108 (Le réel et l'imaginaire) : b) se lance des tomates
+Q109 (Le réel et l'imaginaire) : c) Il était une fois...
+Q110 (Le réel et l'imaginaire) : c) la sorcière
+Q111 (Des langues, des lieux, des histoires) : d) 20 pays
+Q112 (Des langues, des lieux, des histoires) : c) l'arabe
+Q113 (Des langues, des lieux, des histoires) : b) Grenade
+Q114 (Des langues, des lieux, des histoires) : d) les Romains
+Q115 (Le Mexique) : d) Mexico (Ciudad de México)
+Q116 (Le Mexique) : b) \emph{el peso}
+Q117 (Le Mexique) : a) des puits naturels d'eau douce
+Q118 (Le Mexique) : d) un volcan
+Q119 (Le Mexique) : b) maïs
+Q120 (Le Mexique) : b) l'avocat (fruit)
+Q121 (Le Mexique) : d) les 1er et 2 novembre
+Q122 (Le Mexique) : b) un autel avec des offrandes
+Q123 (Grammaire) : b) \emph{voy a comer}
+Q124 (Grammaire) : a) \emph{vamos a jugar}
+Q125 (Grammaire) : b) \emph{estoy leyendo}
+Q126 (Grammaire) : c) \emph{hablando}
+Q127 (Grammaire) : a) \emph{¡Ven!}
+Q128 (Grammaire) : d) \emph{¡Haz los deberes!}
+Q129 (Grammaire) : a) \emph{jugaba}
+Q130 (Grammaire) : b) \emph{era}
+Q131 (Grammaire) : d) \emph{buen}
+Q132 (Grammaire) : d) \emph{mal}
+Q133 (Grammaire) : d) \emph{este}
+Q134 (Grammaire) : b) \emph{esas}
+Q135 (Grammaire) : d) \emph{quiero comprarlo}
+Q136 (Grammaire) : a) \emph{¡Cómpralo!}
+Q137 (Grammaire) : b) \emph{hay que estudiar}
+Q138 (Grammaire) : b) \emph{veo a mi madre}
+Q139 (Phonologie et orthographe) : c) \emph{ca}
+Q140 (Phonologie et orthographe) : d) \emph{ñol}
+Q141 (Phonologie et orthographe) : d) comme un r raclé du fond de la gorge
+Q142 (Phonologie et orthographe) : c) « tch »
+Q97 B (Portrait, autoportrait) : d) \emph{alegre}
+Q98 B (Portrait, autoportrait) : a) drôle
+Q99 B (Le quotidien : lieux, rythmes, saisons) : b) \emph{el verano}
+Q100 B (Le quotidien : lieux, rythmes, saisons) : a) \emph{el invierno}
+Q101 B (Le quotidien : lieux, rythmes, saisons) : b) la forêt tropicale
+Q102 B (Le quotidien : lieux, rythmes, saisons) : d) le désert
+Q103 B (École et loisirs) : a) la matière (scolaire)
+Q104 B (École et loisirs) : d) réussir un examen
+Q105 B (École et loisirs) : d) dans beaucoup d'écoles d'Amérique latine
+Q106 B (École et loisirs) : c) je mets une heure à pied pour aller à l'école
+Q107 B (Le réel et l'imaginaire) : b) Valence
+Q108 B (Le réel et l'imaginaire) : d) Pampelune
+Q109 B (Le réel et l'imaginaire) : d) Don Quijote
+Q110 B (Le réel et l'imaginaire) : d) \emph{el Libertador}
+Q111 B (Des langues, des lieux, des histoires) : c) du nahuatl (Aztèques)
+Q112 B (Des langues, des lieux, des histoires) : b) l'arabe
+Q113 B (Des langues, des lieux, des histoires) : c) Gaudí
+Q114 B (Des langues, des lieux, des histoires) : b) inca, au Pérou
+Q115 B (Le Mexique) : c) un aigle sur un cactus
+Q116 B (Le Mexique) : c) 130 millions d'habitants
+Q117 B (Le Mexique) : a) Teotihuacan
+Q118 B (Le Mexique) : c) le monarque
+Q119 B (Le Mexique) : a) de l'avocat
+Q120 B (Le Mexique) : b) le piment
+Q121 B (Le Mexique) : a) des têtes de mort
+Q122 B (Le Mexique) : d) un squelette de femme élégante
+Q123 B (Grammaire) : c) \emph{van}
+Q124 B (Grammaire) : b) \emph{vas a ver}
+Q125 B (Grammaire) : a) \emph{comiendo}
+Q126 B (Grammaire) : b) \emph{escribiendo}
+Q127 B (Grammaire) : c) \emph{¡Escucha!}
+Q128 B (Grammaire) : c) \emph{¡Ponte el abrigo!}
+Q129 B (Grammaire) : b) \emph{iba}
+Q130 B (Grammaire) : c) \emph{comíamos}
+Q131 B (Grammaire) : d) \emph{primer}
+Q132 B (Grammaire) : a) \emph{gran}
+Q133 B (Grammaire) : a) \emph{aquellas}
+Q134 B (Grammaire) : c) \emph{esta}
+Q135 B (Grammaire) : d) \emph{la veo}
+Q136 B (Grammaire) : b) \emph{¡Dímelo!}
+Q137 B (Grammaire) : a) \emph{aquí se habla español}
+Q138 B (Grammaire) : c) \emph{Pedro es más alto que Pablo}
+Q139 B (Phonologie et orthographe) : b) \emph{canción}
+Q140 B (Phonologie et orthographe) : b) \emph{mú}
+Q141 B (Phonologie et orthographe) : a) « gn »
+Q142 B (Phonologie et orthographe) : b) « ou »
+Q97 C (Portrait, autoportrait) : b) \emph{antipático}
+Q98 C (Portrait, autoportrait) : a) \emph{es generoso}
+Q99 C (Le quotidien : lieux, rythmes, saisons) : d) l'automne
+Q100 C (Le quotidien : lieux, rythmes, saisons) : b) \emph{el invierno}
+Q101 C (Le quotidien : lieux, rythmes, saisons) : d) la côte
+Q102 C (Le quotidien : lieux, rythmes, saisons) : a) la plaine
+Q103 C (École et loisirs) : c) échouer, avoir une mauvaise note
+Q104 C (École et loisirs) : b) l'emploi du temps
+Q105 C (École et loisirs) : a) une école de la campagne
+Q106 C (École et loisirs) : d) j'adore lire
+Q107 C (Le réel et l'imaginaire) : a) Noël
+Q108 C (Le réel et l'imaginaire) : b) la semaine de Pâques
+Q109 C (Le réel et l'imaginaire) : d) une peintre mexicaine
+Q110 C (Le réel et l'imaginaire) : d) \emph{el Cid}
+Q111 C (Des langues, des lieux, des histoires) : b) le Mexique
+Q112 C (Des langues, des lieux, des histoires) : c) du latin
+Q113 C (Des langues, des lieux, des histoires) : a) maya, au Mexique
+Q114 C (Des langues, des lieux, des histoires) : c) Les pierres parlent
+Q115 C (Le Mexique) : d) les États-Unis
+Q116 C (Le Mexique) : a) \emph{los mexicanos}
+Q117 C (Le Mexique) : c) la mer des Caraïbes
+Q118 C (Le Mexique) : c) Mayas
+Q119 C (Le Mexique) : d) une sauce au cacao et aux piments
+Q120 C (Le Mexique) : d) le maïs
+Q121 C (Le Mexique) : a) orange
+Q122 C (Le Mexique) : a) une fête joyeuse pour se souvenir des défunts
+Q123 C (Grammaire) : d) \emph{voy}
+Q124 C (Grammaire) : d) \emph{va a cantar}
+Q125 C (Grammaire) : a) \emph{están}
+Q126 C (Grammaire) : d) \emph{durmiendo}
+Q127 C (Grammaire) : b) \emph{¡Siéntate!}
+Q128 C (Grammaire) : d) \emph{¡Di la verdad!}
+Q129 C (Grammaire) : a) \emph{veía}
+Q130 C (Grammaire) : a) \emph{hablaban}
+Q131 C (Grammaire) : a) \emph{tercer}
+Q132 C (Grammaire) : b) \emph{ningún}
+Q133 C (Grammaire) : d) la 3e personne du singulier
+Q134 C (Grammaire) : a) \emph{¿Cómo está usted?}
+Q135 C (Grammaire) : d) \emph{les hablo}
+Q136 C (Grammaire) : c) \emph{nos mira}
+Q137 C (Grammaire) : d) \emph{tan alto como}
+Q138 C (Grammaire) : c) \emph{a}
+Q139 C (Phonologie et orthographe) : b) \emph{co}
+Q140 C (Phonologie et orthographe) : a) \emph{árbol}
+Q141 C (Phonologie et orthographe) : d) roulé
+Q142 C (Phonologie et orthographe) : b) le th anglais
+Q97 D (Portrait, autoportrait) : a) bavard
+Q98 D (Portrait, autoportrait) : c) \emph{amable}
+Q99 D (Le quotidien : lieux, rythmes, saisons) : d) \emph{el verano}
+Q100 D (Le quotidien : lieux, rythmes, saisons) : a) les saisons de l'année
+Q101 D (Le quotidien : lieux, rythmes, saisons) : a) \emph{una cadena de montañas}
+Q102 D (Le quotidien : lieux, rythmes, saisons) : c) \emph{una isla del Pacífico}
+Q103 D (École et loisirs) : c) la note
+Q104 D (École et loisirs) : b) deux mois et demi
+Q105 D (École et loisirs) : a) faire les courses / du shopping
+Q106 D (École et loisirs) : c) le temps libre
+Q107 D (Le réel et l'imaginaire) : d) douze raisins
+Q108 D (Le réel et l'imaginaire) : c) Que fêtons-nous aujourd'hui ?
+Q109 D (Le réel et l'imaginaire) : b) le dragon
+Q110 D (Le réel et l'imaginaire) : c) la légende
+Q111 D (Des langues, des lieux, des histoires) : d) d'une langue amérindienne des Caraïbes
+Q112 D (Des langues, des lieux, des histoires) : b) la Guinée équatoriale
+Q113 D (Des langues, des lieux, des histoires) : b) musulmane en Espagne
+Q114 D (Des langues, des lieux, des histoires) : b) Barcelone
+Q115 D (Le Mexique) : a) les Aztèques
+Q116 D (Le Mexique) : b) l'espagnol
+Q117 D (Le Mexique) : c) le volcan
+Q118 D (Le Mexique) : a) la pyramide
+Q119 D (Le Mexique) : c) les Aztèques et les Mayas
+Q120 D (Le Mexique) : a) épicé, piquant
+Q121 D (Le Mexique) : b) un pain sucré préparé pour la fête
+Q122 D (Le Mexique) : a) l'UNESCO
+Q123 D (Grammaire) : d) \emph{vais a bailar}
+Q124 D (Grammaire) : a) \emph{ir a} + infinitif
+Q125 D (Grammaire) : d) \emph{estamos comiendo}
+Q126 D (Grammaire) : d) une action en cours
+Q127 D (Grammaire) : b) \emph{¡Sal!}
+Q128 D (Grammaire) : a) \emph{¡Lee el texto!}
+Q129 D (Grammaire) : a) \emph{vivía}
+Q130 D (Grammaire) : b) \emph{estábamos}
+Q131 D (Grammaire) : c) \emph{buena}
+Q132 D (Grammaire) : b) \emph{algún}
+Q133 D (Grammaire) : a) \emph{¿Ustedes hablan español?}
+Q134 D (Grammaire) : c) \emph{estos}
+Q135 D (Grammaire) : b) \emph{leyéndolo}
+Q136 D (Grammaire) : b) \emph{tienes que hacerlos}
+Q137 D (Grammaire) : a) \emph{menos caro que}
+Q138 D (Grammaire) : c) \emph{hay que comer fruta}
+Q139 D (Phonologie et orthographe) : d) \emph{blar}
+Q140 D (Phonologie et orthographe) : c) \emph{café}
+Q141 D (Phonologie et orthographe) : c) « ill » (comme y)
+Q142 D (Phonologie et orthographe) : c) comme la jota
