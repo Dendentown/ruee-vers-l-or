@@ -1,0 +1,392 @@
+Q97 (Nombres et calculs) : a) $-30$
+Q98 (Nombres et calculs) : b) $18$
+Q99 (Nombres et calculs) : d) la différence de 3 et du produit de 4 par 2
+Q100 (Nombres et calculs) : d) le produit de la différence de 5 et 6 par 9
+Q101 (Nombres et calculs) : d) $1$
+Q102 (Nombres et calculs) : c) $8$
+Q103 (Nombres et calculs) : d) $\dfrac{10}{7}$
+Q104 (Nombres et calculs) : d) $\dfrac{5}{3}$
+Q105 (Nombres et calculs) : c) un quotient de deux entiers
+Q106 (Nombres et calculs) : d) $-\dfrac{3}{5}$
+Q107 (Nombres et calculs) : a) $\dfrac{9}{8}$
+Q108 (Nombres et calculs) : b) $\dfrac{4}{5}$
+Q109 (Nombres et calculs) : c) $\dfrac{5}{8}$
+Q110 (Nombres et calculs) : c) $\dfrac{2}{3}$
+Q111 (Nombres et calculs) : d) $6$
+Q112 (Nombres et calculs) : c) $18$
+Q113 (Nombres et calculs) : b) $49$
+Q114 (Nombres et calculs) : d) $11$
+Q115 (Nombres et calculs) : d) $10^4$
+Q116 (Nombres et calculs) : b) $10^3$
+Q117 (Nombres et calculs) : a) $1\,000$
+Q118 (Nombres et calculs) : d) $27$
+Q119 (Nombres et calculs) : b) $(a \times 5)^{5}$
+Q120 (Nombres et calculs) : b) $3^{8}$
+Q121 (Nombres et calculs) : d) $2^5 = 32$
+Q122 (Nombres et calculs) : b) $2^3 = 8$
+Q123 (Nombres et calculs) : b) $3x$
+Q124 (Nombres et calculs) : a) $2x$
+Q125 (Nombres et calculs) : b) $-2$
+Q126 (Nombres et calculs) : c) $1$
+Q127 (Nombres et calculs) : a) $x = 1$
+Q128 (Nombres et calculs) : d) $x = 4$
+Q129 (Nombres et calculs) : a) $3$
+Q130 (Nombres et calculs) : b) un multiple de 4
+Q131 (Nombres et calculs) : d) $x = -4$
+Q132 (Nombres et calculs) : d) $x = 7$
+Q133 (Espace et géométrie) : d) O est le milieu de [MM']
+Q134 (Espace et géométrie) : b) $(-4\,;\,1)$
+Q135 (Espace et géométrie) : d) $A(5\,;\,-4)$
+Q136 (Espace et géométrie) : a) en bas à droite
+Q137 (Espace et géométrie) : b) $4$
+Q138 (Espace et géométrie) : b) $7$
+Q139 (Espace et géométrie) : c) $208\text{ cm}^3$
+Q140 (Espace et géométrie) : d) $64\pi\text{ cm}^3$
+Q141 (Espace et géométrie) : d) $169\pi\text{ cm}^2$
+Q142 (Espace et géométrie) : c) $30\text{ cm}^2$
+Q143 (Espace et géométrie) : d) les longueurs, les angles et les aires
+Q144 (Espace et géométrie) : a) une droite parallèle
+Q145 (Espace et géométrie) : b) $70^{\circ}$
+Q146 (Espace et géométrie) : a) $110^{\circ}$
+Q147 (Espace et géométrie) : b) une hauteur
+Q148 (Espace et géométrie) : d) une médiane
+Q149 (Espace et géométrie) : a) parallèle à (BC)
+Q150 (Espace et géométrie) : d) $5$ cm
+Q151 (Espace et géométrie) : d) rectangle
+Q152 (Espace et géométrie) : c) est rectangle
+Q153 (Espace et géométrie) : b) rectangle en A
+Q154 (Espace et géométrie) : d) le milieu de l'hypoténuse
+Q155 (Données et probabilités) : d) $11$
+Q156 (Données et probabilités) : d) $13$
+Q157 (Données et probabilités) : c) $13$
+Q158 (Données et probabilités) : b) $3$
+Q159 (Données et probabilités) : c) $14{,}75$
+Q160 (Données et probabilités) : b) $15{,}78$
+Q161 (Données et probabilités) : c) $19{,}5$
+Q162 (Données et probabilités) : c) $24{,}5$
+Q163 (Données et probabilités) : a) la moyenne
+Q164 (Données et probabilités) : c) $12$
+Q165 (Données et probabilités) : a) =MOYENNE(A1:A10)
+Q166 (Données et probabilités) : b) =MEDIANE(B2:B20)
+Q167 (Données et probabilités) : a) $\{1, 2, 3, 4, 5, 6\}$
+Q168 (Données et probabilités) : d) $\{6\}$
+Q169 (Données et probabilités) : c) $4$
+Q170 (Données et probabilités) : b) $\dfrac{1}{4}$
+Q171 (Données et probabilités) : a) normal, c'est la fluctuation
+Q172 (Données et probabilités) : b) proche de $\dfrac{1}{6}$
+Q173 (Proportionnalité, fonctions) : c) $6$
+Q174 (Proportionnalité, fonctions) : c) $18$
+Q175 (Proportionnalité, fonctions) : b) $2{,}5\text{ g/cm}^3$
+Q176 (Proportionnalité, fonctions) : c) $46\text{ L/min}$
+Q177 (Proportionnalité, fonctions) : d) $600\text{ g de sucre}$
+Q178 (Proportionnalité, fonctions) : a) $600\text{ g de sucre}$
+Q179 (Proportionnalité, fonctions) : a) $12$
+Q180 (Proportionnalité, fonctions) : c) $40$
+Q181 (Proportionnalité, fonctions) : d) $0{,}8$
+Q182 (Proportionnalité, fonctions) : b) $76\text{ €}$
+Q183 (Proportionnalité, fonctions) : a) $12\text{ €}$
+Q184 (Proportionnalité, fonctions) : c) $92\text{ €}$
+Q185 (Proportionnalité, fonctions) : b) $2(5x + 9)$
+Q186 (Proportionnalité, fonctions) : b) $7$
+Q187 (Proportionnalité, fonctions) : a) $P = 8n$
+Q188 (Proportionnalité, fonctions) : b) $P = 2\pi r$
+Q189 (La pensée informatique) : b) $2$
+Q190 (La pensée informatique) : a) $2$
+Q191 (La pensée informatique) : d) $9$
+Q192 (La pensée informatique) : b) $5$
+Q193 (La pensée informatique) : d) une condition sur le reste de la division par 2
+Q194 (La pensée informatique) : a) une variable et une boucle
+Q97 B (Nombres et calculs) : c) $3$
+Q98 B (Nombres et calculs) : b) $-4$
+Q99 B (Nombres et calculs) : a) $\dfrac{3 + 6}{5}$
+Q100 B (Nombres et calculs) : d) le produit de la différence de 9 et 4 par 3
+Q101 B (Nombres et calculs) : a) $14$
+Q102 B (Nombres et calculs) : b) $60$
+Q103 B (Nombres et calculs) : d) $\dfrac{7}{8}$
+Q104 B (Nombres et calculs) : d) $\dfrac{2}{3}$
+Q105 B (Nombres et calculs) : b) $\dfrac{5}{3}$
+Q106 B (Nombres et calculs) : c) $\dfrac{1}{4}$
+Q107 B (Nombres et calculs) : a) $\dfrac{5}{1}$
+Q108 B (Nombres et calculs) : c) $\dfrac{3}{20}$
+Q109 B (Nombres et calculs) : d) $\dfrac{13}{20}$
+Q110 B (Nombres et calculs) : a) $\dfrac{3}{8}$
+Q111 B (Nombres et calculs) : c) $26{,}6667$
+Q112 B (Nombres et calculs) : c) $9$
+Q113 B (Nombres et calculs) : d) $5$
+Q114 B (Nombres et calculs) : d) $64$
+Q115 B (Nombres et calculs) : a) $10^3$
+Q116 B (Nombres et calculs) : a) $10^5$
+Q117 B (Nombres et calculs) : d) $25$
+Q118 B (Nombres et calculs) : d) $125$
+Q119 B (Nombres et calculs) : a) $5^{9}$
+Q120 B (Nombres et calculs) : d) $2^{7}$
+Q121 B (Nombres et calculs) : b) $10^3\text{ cm}^3$
+Q122 B (Nombres et calculs) : d) $3^4 = 81$
+Q123 B (Nombres et calculs) : a) $x^2$
+Q124 B (Nombres et calculs) : a) $6x^2$
+Q125 B (Nombres et calculs) : a) $0$
+Q126 B (Nombres et calculs) : b) $4$
+Q127 B (Nombres et calculs) : d) $x = 6$
+Q128 B (Nombres et calculs) : a) $x = -6$
+Q129 B (Nombres et calculs) : d) $2x$
+Q130 B (Nombres et calculs) : c) $2$
+Q131 B (Nombres et calculs) : d) $x = -5$
+Q132 B (Nombres et calculs) : c) $x = -2$
+Q133 B (Espace et géométrie) : b) $(2\,;\,-5)$
+Q134 B (Espace et géométrie) : a) superposable, retournée de 180°
+Q135 B (Espace et géométrie) : d) en bas à droite
+Q136 B (Espace et géométrie) : b) en haut à gauche
+Q137 B (Espace et géométrie) : a) un disque
+Q138 B (Espace et géométrie) : c) d'un disque et d'un secteur de disque
+Q139 B (Espace et géométrie) : d) $70\text{ cm}^3$
+Q140 B (Espace et géométrie) : a) $125\text{ cm}^3$
+Q141 B (Espace et géométrie) : a) $24\text{ cm}^2$
+Q142 B (Espace et géométrie) : c) $65\text{ cm}^2$
+Q143 B (Espace et géométrie) : c) ABDC est un parallélogramme
+Q144 B (Espace et géométrie) : b) une direction, un sens et une longueur
+Q145 B (Espace et géométrie) : a) $360^{\circ}$
+Q146 B (Espace et géométrie) : c) supplémentaires
+Q147 B (Espace et géométrie) : d) une médiatrice
+Q148 B (Espace et géométrie) : c) une bissectrice
+Q149 B (Espace et géométrie) : b) $8$ cm
+Q150 B (Espace et géométrie) : c) en son milieu
+Q151 B (Espace et géométrie) : d) n'est pas rectangle
+Q152 B (Espace et géométrie) : b) rectangle
+Q153 B (Espace et géométrie) : b) $5$ cm
+Q154 B (Espace et géométrie) : b) $4$ cm
+Q155 B (Données et probabilités) : a) $14$
+Q156 B (Données et probabilités) : b) $14$
+Q157 B (Données et probabilités) : c) $10$
+Q158 B (Données et probabilités) : a) $12$
+Q159 B (Données et probabilités) : c) $14{,}38$
+Q160 B (Données et probabilités) : a) $12{,}2$
+Q161 B (Données et probabilités) : b) $8$
+Q162 B (Données et probabilités) : a) $18{,}5$
+Q163 B (Données et probabilités) : d) $29{,}2$
+Q164 B (Données et probabilités) : a) la médiane
+Q165 B (Données et probabilités) : d) =MAX(C1:C9)-MIN(C1:C9)
+Q166 B (Données et probabilités) : d) le signe =
+Q167 B (Données et probabilités) : b) $\{2, 4, 5, 6\}$
+Q168 B (Données et probabilités) : a) « obtenir un nombre impair »
+Q169 B (Données et probabilités) : a) $\dfrac{1}{2}$
+Q170 B (Données et probabilités) : b) $12$
+Q171 B (Données et probabilités) : c) à 6 barres de hauteurs voisines
+Q172 B (Données et probabilités) : b) répète l'expérience un grand nombre de fois
+Q173 B (Proportionnalité, fonctions) : a) $6$
+Q174 B (Proportionnalité, fonctions) : c) $24$
+Q175 B (Proportionnalité, fonctions) : b) $0{,}5\text{ g/cm}^3$
+Q176 B (Proportionnalité, fonctions) : b) $5{,}5\text{ €/kg}$
+Q177 B (Proportionnalité, fonctions) : a) $700\text{ g de sucre}$
+Q178 B (Proportionnalité, fonctions) : c) $600\text{ g de sucre}$
+Q179 B (Proportionnalité, fonctions) : d) $21$
+Q180 B (Proportionnalité, fonctions) : c) $24$
+Q181 B (Proportionnalité, fonctions) : c) $0{,}88$
+Q182 B (Proportionnalité, fonctions) : c) $36\text{ €}$
+Q183 B (Proportionnalité, fonctions) : a) $124\text{ €}$
+Q184 B (Proportionnalité, fonctions) : d) $88\text{ €}$
+Q185 B (Proportionnalité, fonctions) : c) $2(4x + 6)$
+Q186 B (Proportionnalité, fonctions) : a) $-64$
+Q187 B (Proportionnalité, fonctions) : c) $A = c^2$
+Q188 B (Proportionnalité, fonctions) : a) $150$ km
+Q189 B (La pensée informatique) : a) oui
+Q190 B (La pensée informatique) : c) $1$
+Q191 B (La pensée informatique) : d) $3\,072$
+Q192 B (La pensée informatique) : d) $5$
+Q193 B (La pensée informatique) : a) « répéter jusqu'à score > 100 »
+Q194 B (La pensée informatique) : a) une entrée et une instruction conditionnelle
+Q97 C (Nombres et calculs) : b) $17$
+Q98 C (Nombres et calculs) : c) $30$
+Q99 C (Nombres et calculs) : a) $8 \times (8 + 2)$
+Q100 C (Nombres et calculs) : c) la différence de 5 et du produit de 5 par 3
+Q101 C (Nombres et calculs) : a) $9$
+Q102 C (Nombres et calculs) : b) $10$
+Q103 C (Nombres et calculs) : d) $\dfrac{3}{4}$
+Q104 C (Nombres et calculs) : a) $\dfrac{1}{3}$
+Q105 C (Nombres et calculs) : d) $0$
+Q106 C (Nombres et calculs) : c) $1$
+Q107 C (Nombres et calculs) : b) $\dfrac{2}{9}$
+Q108 C (Nombres et calculs) : b) $\dfrac{3}{5}$
+Q109 C (Nombres et calculs) : b) $\dfrac{9}{4}$
+Q110 C (Nombres et calculs) : a) $\dfrac{13}{24}$
+Q111 C (Nombres et calculs) : b) $16$
+Q112 C (Nombres et calculs) : c) $30$
+Q113 C (Nombres et calculs) : b) $144$
+Q114 C (Nombres et calculs) : a) $8$
+Q115 C (Nombres et calculs) : c) $10^2$
+Q116 C (Nombres et calculs) : c) $10^5$
+Q117 C (Nombres et calculs) : a) $8$
+Q118 C (Nombres et calculs) : d) $81$
+Q119 C (Nombres et calculs) : c) $7^{8}$
+Q120 C (Nombres et calculs) : c) $(a \times 3)^{3}$
+Q121 C (Nombres et calculs) : b) $8^2 = 64$
+Q122 C (Nombres et calculs) : c) $1\,000$ (exactement $1\,024$)
+Q123 C (Nombres et calculs) : c) $7x$
+Q124 C (Nombres et calculs) : d) $5x^2$
+Q125 C (Nombres et calculs) : c) $2$
+Q126 C (Nombres et calculs) : a) $1$
+Q127 C (Nombres et calculs) : d) $x = 8$
+Q128 C (Nombres et calculs) : a) $x = -1$
+Q129 C (Nombres et calculs) : a) rien pour tous les nombres, c'est une conjecture
+Q130 C (Nombres et calculs) : d) une démonstration avec des lettres
+Q131 C (Nombres et calculs) : d) $x = 7$
+Q132 C (Nombres et calculs) : a) $x = -5$
+Q133 C (Espace et géométrie) : c) images l'une de l'autre par un demi-tour
+Q134 C (Espace et géométrie) : d) un centre de symétrie
+Q135 C (Espace et géométrie) : c) en haut à droite
+Q136 C (Espace et géométrie) : b) en bas à gauche
+Q137 C (Espace et géométrie) : b) d'un carré et de 4 triangles
+Q138 C (Espace et géométrie) : a) $8$
+Q139 C (Espace et géométrie) : d) $100\pi\text{ cm}^3$
+Q140 C (Espace et géométrie) : b) $136\text{ cm}^3$
+Q141 C (Espace et géométrie) : c) $121\pi\text{ cm}^2$
+Q142 C (Espace et géométrie) : b) $36\pi\text{ cm}^2$
+Q143 C (Espace et géométrie) : b) un carré de côté 3 cm
+Q144 C (Espace et géométrie) : a) une translation
+Q145 C (Espace et géométrie) : c) quatre angles droits
+Q146 C (Espace et géométrie) : d) égaux
+Q147 C (Espace et géométrie) : c) du cercle circonscrit
+Q148 C (Espace et géométrie) : c) au centre de gravité
+Q149 C (Espace et géométrie) : d) que deux droites sont parallèles
+Q150 C (Espace et géométrie) : b) la moitié de ceux du grand
+Q151 C (Espace et géométrie) : b) n'est pas rectangle car $36 \neq 16 + 25$
+Q152 C (Espace et géométrie) : c) « si le sol n'est pas mouillé, il ne pleut pas »
+Q153 C (Espace et géométrie) : c) deux diagonales de même longueur et de même milieu
+Q154 C (Espace et géométrie) : c) un rectangle
+Q155 C (Données et probabilités) : a) $16$
+Q156 C (Données et probabilités) : d) $13$
+Q157 C (Données et probabilités) : b) $5$
+Q158 C (Données et probabilités) : c) $14$
+Q159 C (Données et probabilités) : a) $15{,}83$
+Q160 C (Données et probabilités) : c) $12{,}6$
+Q161 C (Données et probabilités) : a) $18{,}5$
+Q162 C (Données et probabilités) : d) $15{,}5$
+Q163 C (Données et probabilités) : c) deux groupes de même effectif
+Q164 C (Données et probabilités) : b) plus dispersées
+Q165 C (Données et probabilités) : b) la moyenne de 5 valeurs
+Q166 C (Données et probabilités) : a) colonne B, ligne 3
+Q167 C (Données et probabilités) : a) impossible
+Q168 C (Données et probabilités) : d) « A et B »
+Q169 C (Données et probabilités) : a) $36$
+Q170 C (Données et probabilités) : d) $\dfrac{1}{36}$
+Q171 C (Données et probabilités) : c) la variation des fréquences d'une série d'essais à l'autre
+Q172 C (Données et probabilités) : d) tout à fait possible
+Q173 C (Proportionnalité, fonctions) : d) $24$
+Q174 C (Proportionnalité, fonctions) : d) $56$
+Q175 C (Proportionnalité, fonctions) : c) $0{,}8\text{ g/cm}^3$
+Q176 C (Proportionnalité, fonctions) : b) $12\text{ L/min}$
+Q177 C (Proportionnalité, fonctions) : b) $700\text{ g de sucre}$
+Q178 C (Proportionnalité, fonctions) : b) $600\text{ g de sucre}$
+Q179 C (Proportionnalité, fonctions) : a) $12$
+Q180 C (Proportionnalité, fonctions) : d) $12$
+Q181 C (Proportionnalité, fonctions) : a) $0{,}6$
+Q182 C (Proportionnalité, fonctions) : c) $1{,}12$
+Q183 C (Proportionnalité, fonctions) : a) $20\text{ €}$
+Q184 C (Proportionnalité, fonctions) : d) $27\text{ €}$
+Q185 C (Proportionnalité, fonctions) : a) $4$
+Q186 C (Proportionnalité, fonctions) : a) $-3$
+Q187 C (Proportionnalité, fonctions) : b) sur l'axe horizontal
+Q188 C (Proportionnalité, fonctions) : a) $20 + 0{,}5x$
+Q189 C (La pensée informatique) : a) non
+Q190 C (La pensée informatique) : c) $2$
+Q191 C (La pensée informatique) : b) $8$
+Q192 C (La pensée informatique) : c) $2$
+Q193 C (La pensée informatique) : c) le nombre de répétitions (6) et l'angle (60°)
+Q194 C (La pensée informatique) : c) le pas de 3 en 5
+Q97 D (Nombres et calculs) : b) $-10$
+Q98 D (Nombres et calculs) : d) $-37$
+Q99 D (Nombres et calculs) : a) $\dfrac{9 + 3}{9}$
+Q100 D (Nombres et calculs) : b) le produit de la différence de 7 et 2 par 3
+Q101 D (Nombres et calculs) : a) $6$
+Q102 D (Nombres et calculs) : b) $12$
+Q103 D (Nombres et calculs) : d) $\dfrac{4}{3}$
+Q104 D (Nombres et calculs) : d) $\dfrac{11}{8}$
+Q105 D (Nombres et calculs) : b) $\dfrac{1}{x}$ ou $x^{-1}$
+Q106 D (Nombres et calculs) : c) $0$
+Q107 D (Nombres et calculs) : b) $\dfrac{1}{4}$
+Q108 D (Nombres et calculs) : d) $\dfrac{2}{1}$
+Q109 D (Nombres et calculs) : c) $\dfrac{3}{5}$
+Q110 D (Nombres et calculs) : d) $\dfrac{1}{2}$
+Q111 D (Nombres et calculs) : b) $12$
+Q112 D (Nombres et calculs) : d) $20$
+Q113 D (Nombres et calculs) : b) $9$
+Q114 D (Nombres et calculs) : d) $4$
+Q115 D (Nombres et calculs) : b) $10^3$
+Q116 D (Nombres et calculs) : a) $10^2$
+Q117 D (Nombres et calculs) : b) $100$
+Q118 D (Nombres et calculs) : d) $16$
+Q119 D (Nombres et calculs) : c) $(5 \times b)^{2}$
+Q120 D (Nombres et calculs) : c) $(7 \times 3)^{3}$
+Q121 D (Nombres et calculs) : c) $2^3 = 8$
+Q122 D (Nombres et calculs) : d) un million
+Q123 D (Nombres et calculs) : d) $10x$
+Q124 D (Nombres et calculs) : c) $x^3$
+Q125 D (Nombres et calculs) : d) $0$
+Q126 D (Nombres et calculs) : a) $-3$
+Q127 D (Nombres et calculs) : c) $x = -3$
+Q128 D (Nombres et calculs) : b) $x = -2$
+Q129 D (Nombres et calculs) : d) paire
+Q130 D (Nombres et calculs) : a) pair
+Q131 D (Nombres et calculs) : a) $x = -3$
+Q132 D (Nombres et calculs) : d) $x = 0$
+Q133 D (Espace et géométrie) : a) un segment parallèle de même longueur
+Q134 D (Espace et géométrie) : c) retournée comme dans un miroir
+Q135 D (Espace et géométrie) : d) en bas à gauche
+Q136 D (Espace et géométrie) : a) en bas à gauche
+Q137 D (Espace et géométrie) : b) les deux faces superposables et parallèles
+Q138 D (Espace et géométrie) : c) $6$
+Q139 D (Espace et géométrie) : c) $88\text{ cm}^3$
+Q140 D (Espace et géométrie) : d) $12\text{ cm}^3$
+Q141 D (Espace et géométrie) : a) $42\text{ cm}^2$
+Q142 D (Espace et géométrie) : d) $36\text{ cm}^2$
+Q143 D (Espace et géométrie) : a) déplacée sans être tournée ni retournée
+Q144 D (Espace et géométrie) : b) $50^{\circ}$
+Q145 D (Espace et géométrie) : a) égaux
+Q146 D (Espace et géométrie) : b) parallèles
+Q147 D (Espace et géométrie) : b) à l'orthocentre
+Q148 D (Espace et géométrie) : b) du cercle inscrit
+Q149 D (Espace et géométrie) : d) les milieux de deux côtés
+Q150 D (Espace et géométrie) : a) la moitié
+Q151 D (Espace et géométrie) : d) « si un nombre est pair, il est multiple de 4 » (fausse)
+Q152 D (Espace et géométrie) : b) toujours vraies ou fausses en même temps
+Q153 D (Espace et géométrie) : c) rectangle en A
+Q154 D (Espace et géométrie) : c) $90^{\circ}$
+Q155 D (Données et probabilités) : a) $11$
+Q156 D (Données et probabilités) : b) $13$
+Q157 D (Données et probabilités) : c) $11$
+Q158 D (Données et probabilités) : b) $6$
+Q159 D (Données et probabilités) : b) $11{,}36$
+Q160 D (Données et probabilités) : b) $13$
+Q161 D (Données et probabilités) : c) $12$
+Q162 D (Données et probabilités) : b) $7$
+Q163 D (Données et probabilités) : c) $11$
+Q164 D (Données et probabilités) : a) vrai
+Q165 D (Données et probabilités) : a) =A2*2
+Q166 D (Données et probabilités) : d) le nombre de valeurs
+Q167 D (Données et probabilités) : d) « A ou B »
+Q168 D (Données et probabilités) : c) $0{,}7$
+Q169 D (Données et probabilités) : d) $7$
+Q170 D (Données et probabilités) : c) $\dfrac{1}{36}$
+Q171 D (Données et probabilités) : d) de moins en moins
+Q172 D (Données et probabilités) : d) proches
+Q173 D (Proportionnalité, fonctions) : c) $21$
+Q174 D (Proportionnalité, fonctions) : a) $48$
+Q175 D (Proportionnalité, fonctions) : a) $84\text{ L/min}$
+Q176 D (Proportionnalité, fonctions) : c) $4\text{ €/kg}$
+Q177 D (Proportionnalité, fonctions) : d) $300\text{ g de sucre}$
+Q178 D (Proportionnalité, fonctions) : c) $1000\text{ g de sucre}$
+Q179 D (Proportionnalité, fonctions) : c) $33$
+Q180 D (Proportionnalité, fonctions) : b) $15$
+Q181 D (Proportionnalité, fonctions) : b) $0{,}7$
+Q182 D (Proportionnalité, fonctions) : b) $170\text{ €}$
+Q183 D (Proportionnalité, fonctions) : a) $48\text{ €}$
+Q184 D (Proportionnalité, fonctions) : a) $28\text{ €}$
+Q185 D (Proportionnalité, fonctions) : a) $135$
+Q186 D (Proportionnalité, fonctions) : b) $2(5x + 7)$
+Q187 D (Proportionnalité, fonctions) : b) une courbe qui n'est pas une droite
+Q188 D (Proportionnalité, fonctions) : c) la température
+Q189 D (La pensée informatique) : a) $1$
+Q190 D (La pensée informatique) : a) non
+Q191 D (La pensée informatique) : a) $12\,500$
+Q192 D (La pensée informatique) : b) $224$
+Q193 D (La pensée informatique) : d) conditionnelle (on ne connaît pas toujours le nombre de tours)
+Q194 D (La pensée informatique) : b) lire les 3 notes, les additionner, diviser par 3

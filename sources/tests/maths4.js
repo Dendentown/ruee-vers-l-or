@@ -1,0 +1,10 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const errs = [];
+ const p = await b.newPage({ viewport: { width: 1280, height: 1000 } }); p.on('pageerror', e => errs.push(e.message));
+ await p.goto('http://127.0.0.1:8775/tableau.html'); await p.waitForTimeout(600);
+ const on = await p.$$eval('#lv-maths button[aria-pressed=true]', l => l.map(x => x.dataset.v));
+ if (!on.includes('5e')) await p.click('#lv-maths button[data-v="4e"]');
+ for (const k of on) if (k !== '5e') await p.click(`#lv-maths button[data-v="${k}"]`);
+ const th = await p.$$eval('.sbox .checks label', l => l.map(x => x.textContent.trim()));
+ await p.click('#go'); await p.waitForFunction(() => { const im = document.querySelector('.board img'); return im && /^data:image\/png/.test(im.src) && im.naturalWidth > 1; }, null, { timeout: 15000 });
+ console.log('4e OK, thèmes :', th.join(' | '), errs); await b.close(); })();
