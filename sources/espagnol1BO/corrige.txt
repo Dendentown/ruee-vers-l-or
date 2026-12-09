@@ -1,0 +1,120 @@
+Q97 (Identités et échanges) : a) en Afrique du Nord
+Q98 (Identités et échanges) : b) 3 100 km
+Q99 (Diversité et inclusion) : d) le handicap
+Q100 (Diversité et inclusion) : d) les Roms / Gitans d'Espagne
+Q101 (Art et pouvoir) : d) la censure
+Q102 (Art et pouvoir) : c) la liberté d'expression
+Q103 (Innovations scientifiques et responsabilité) : d) la fracture numérique
+Q104 (Innovations scientifiques et responsabilité) : d) l'entrepreneur
+Q105 (Innovations scientifiques et responsabilité) : c) 1906
+Q106 (Innovations scientifiques et responsabilité) : d) neurones distincts
+Q107 (Innovations scientifiques et responsabilité) : a) la chirurgie esthétique
+Q108 (Innovations scientifiques et responsabilité) : b) le consentement
+Q109 (L'être humain et la nature) : c) l'Équateur
+Q110 (L'être humain et la nature) : c) l'Atacama (Chili)
+Q111 (L'être humain et la nature) : d) la sécheresse
+Q112 (L'être humain et la nature) : c) la déforestation
+Q113 (L'espace andin) : b) 7 000 km
+Q114 (L'espace andin) : d) l'Aconcagua
+Q115 (L'espace andin) : d) Cuzco
+Q116 (L'espace andin) : b) la Terre-Mère andine
+Q117 (L'espace andin) : a) cuivre
+Q118 (L'espace andin) : d) la Bolivie, le Chili et l'Argentine
+Q119 (Grammaire et lexique) : b) \emph{lo importante es participar}
+Q120 (Grammaire et lexique) : b) \emph{lo que quiero}
+Q121 (Grammaire et lexique) : d) il a beau étudier, il ne réussit pas
+Q122 (Grammaire et lexique) : b) bien que ce soit cher, je l'achète
+Q123 (Grammaire et lexique) : b) \emph{me gustaría que vinieras}
+Q124 (Grammaire et lexique) : a) \emph{habla como si lo supiera todo}
+Q125 (Phonologie et orthographe) : b) \emph{sé}
+Q126 (Phonologie et orthographe) : c) \emph{un té}
+Q97 B (Identités et échanges) : a) la clôture, la barrière
+Q98 B (Identités et échanges) : d) le poste-frontière
+Q99 B (Diversité et inclusion) : a) Colombie et à Cuba
+Q100 B (Diversité et inclusion) : b) l'inclusion
+Q101 B (Art et pouvoir) : d) la censure qu'un artiste s'impose à lui-même
+Q102 B (Art et pouvoir) : d) la censure d'État
+Q103 B (Innovations scientifiques et responsabilité) : d) une start-up
+Q104 B (Innovations scientifiques et responsabilité) : b) la précarité de l'emploi
+Q105 B (Innovations scientifiques et responsabilité) : d) des neurosciences
+Q106 B (Innovations scientifiques et responsabilité) : a) microscope
+Q107 B (Innovations scientifiques et responsabilité) : b) le canon de beauté
+Q108 B (Innovations scientifiques et responsabilité) : b) les risques
+Q109 B (L'être humain et la nature) : c) une zone humide d'Andalousie
+Q110 B (L'être humain et la nature) : d) sa théorie de l'évolution
+Q111 B (L'être humain et la nature) : d) la surexploitation
+Q112 B (L'être humain et la nature) : c) les énergies renouvelables
+Q113 B (L'espace andin) : d) 6 960 m
+Q114 B (L'espace andin) : a) le Pérou et la Bolivie
+Q115 B (L'espace andin) : b) le quechua
+Q116 B (L'espace andin) : a) une célèbre mélodie andine
+Q117 B (L'espace andin) : b) l'exploitation minière
+Q118 B (L'espace andin) : d) la fonte des glaciers
+Q119 B (Grammaire et lexique) : a) \emph{lo mejor es la playa}
+Q120 B (Grammaire et lexique) : d) très rapide
+Q121 B (Grammaire et lexique) : d) \emph{es más difícil de lo que pensaba}
+Q122 B (Grammaire et lexique) : c) bien qu'il pleuve, nous sortons
+Q123 B (Grammaire et lexique) : b) si je l'avais su, je ne serais pas venu
+Q124 B (Grammaire et lexique) : d) \emph{¡Ojalá haga buen tiempo!}
+Q125 B (Phonologie et orthographe) : d) \emph{para mí}
+Q126 B (Phonologie et orthographe) : d) \emph{aún no ha llegado}
+Q97 C (Identités et échanges) : c) Erasmus
+Q98 C (Identités et échanges) : b) connaître l'autre
+Q99 C (Diversité et inclusion) : c) l'accessibilité
+Q100 C (Diversité et inclusion) : b) la discrimination
+Q101 C (Art et pouvoir) : c) l'art comme résistance
+Q102 C (Art et pouvoir) : c) la guerre civile (1939)
+Q103 C (Innovations scientifiques et responsabilité) : a) l'automatisation
+Q104 C (Innovations scientifiques et responsabilité) : c) l'éthique
+Q105 C (Innovations scientifiques et responsabilité) : a) le neurone
+Q106 C (Innovations scientifiques et responsabilité) : b) des neurones
+Q107 C (Innovations scientifiques et responsabilité) : a) les questions morales posées par la biologie et la médecine
+Q108 C (Innovations scientifiques et responsabilité) : d) la pression sociale
+Q109 C (L'être humain et la nature) : c) l'Argentine et le Chili
+Q110 C (L'être humain et la nature) : b) la forêt amazonienne
+Q111 C (L'être humain et la nature) : a) rare, insuffisant
+Q112 C (L'être humain et la nature) : b) la biodiversité
+Q113 C (L'espace andin) : c) un haut plateau andin
+Q114 C (L'espace andin) : c) à l'ouest
+Q115 C (L'espace andin) : b) le condor
+Q116 C (L'espace andin) : c) camélidés andins
+Q117 C (L'espace andin) : d) les batteries
+Q118 C (L'espace andin) : a) l'exode rural
+Q119 C (Grammaire et lexique) : a) sous la table
+Q120 C (Grammaire et lexique) : c) après / derrière la tempête
+Q121 C (Grammaire et lexique) : d) \emph{gana menos de lo que cree}
+Q122 C (Grammaire et lexique) : b) \emph{por mucho que corra, llego tarde}
+Q123 C (Grammaire et lexique) : a) \emph{quería que viniera}
+Q124 C (Grammaire et lexique) : c) \emph{quiero que me escuches}
+Q125 C (Phonologie et orthographe) : b) \emph{es para él}
+Q126 C (Phonologie et orthographe) : b) \emph{sí, vengo}
+Q97 D (Identités et échanges) : a) le mur
+Q98 D (Identités et échanges) : b) l'accueil
+Q99 D (Diversité et inclusion) : b) rendre visibles les minorités
+Q100 D (Diversité et inclusion) : a) l'intégration
+Q101 D (Art et pouvoir) : d) interdire
+Q102 D (Art et pouvoir) : b) le pouvoir
+Q103 D (Innovations scientifiques et responsabilité) : d) les progrès technologiques
+Q104 D (Innovations scientifiques et responsabilité) : a) le poste de travail, l'emploi
+Q105 D (Innovations scientifiques et responsabilité) : c) d'Espagne (Aragon)
+Q106 D (Innovations scientifiques et responsabilité) : b) le microscope
+Q107 D (Innovations scientifiques et responsabilité) : a) les limites de la science
+Q108 D (Innovations scientifiques et responsabilité) : d) être responsable de
+Q109 D (L'être humain et la nature) : a) la nature
+Q110 D (L'être humain et la nature) : b) la zone humide
+Q111 D (L'être humain et la nature) : d) protéger l'environnement
+Q112 D (L'être humain et la nature) : d) la désertification
+Q113 D (L'espace andin) : b) les plus hautes du monde (environ 3 600 m)
+Q114 D (L'espace andin) : c) la chaîne de montagnes
+Q115 D (L'espace andin) : a) \emph{Tahuantinsuyo}
+Q116 D (L'espace andin) : c) un vêtement de laine andin
+Q117 D (L'espace andin) : d) l'accès à l'eau
+Q118 D (L'espace andin) : a) la pauvreté
+Q119 D (Grammaire et lexique) : c) devant le juge
+Q120 D (Grammaire et lexique) : c) \emph{lo peor es la espera}
+Q121 D (Grammaire et lexique) : d) une concession
+Q122 D (Grammaire et lexique) : d) le subjonctif
+Q123 D (Grammaire et lexique) : a) le subjonctif imparfait
+Q124 D (Grammaire et lexique) : a) \emph{necesitaría que me ayudaras}
+Q125 D (Phonologie et orthographe) : d) \emph{tu libro}
+Q126 D (Phonologie et orthographe) : d) le verbe \emph{dar} au subjonctif
