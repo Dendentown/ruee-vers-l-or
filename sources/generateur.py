@@ -30,13 +30,19 @@ def lot(theme, hint, items):
 
 NAME = sys.argv[2]
 exec(open(sys.argv[1], encoding="utf-8").read())
+# mode complément (RUEE_MINI=<nombre de questions par série déjà dans la banque>) : un nombre libre de types,
+# numérotés à la suite de la banque existante (affichage « Question <ancien + k> »)
+MINI = os.environ.get("RUEE_MINI")
+NUMOFF = int(MINI) if MINI else 0
+if MINI:
+    HALF = 2 * len(TYPES)
 
 # ============================================================ BUILD
 ORDER = list(THEMES)
 PER = 8
 Q, HINT = {}, {}
 FALLBACK = []
-assert len(TYPES) == 48, f"{len(TYPES)} types au lieu de 48"
+assert MINI or len(TYPES) == 48, f"{len(TYPES)} types au lieu de 48"
 assert all(t[0] in THEMES for t in TYPES), "thème inconnu"
 for th in ORDER:
     assert any(t[0] == th for t in TYPES), f"thème sans question : {th}"
@@ -93,7 +99,7 @@ for n in sorted(Q):
     good = "abcd"[perm.index(0)]
     KEY.append([n, th, good, opts[0], HINT[n]])
     lab = THEMES[th][0]
-    num = n if n <= HALF else f"{(n - 1) % HALF + 1} {'ABCD'[(n - 1) // HALF]}"
+    num = n + NUMOFF if n <= HALF else f"{(n - 1) % HALF + 1 + NUMOFF} {'ABCD'[(n - 1) // HALF]}"
     shown = [o.replace("%", r"\%").replace(r"\\%", r"\%") for o in shown]
     ob = lambda i: (rf"\begin{{tcolorbox}}[enhanced,nobeforeafter,width=7.1cm,height=2.1cm,valign=center,colback=c{th}!6,colframe=c{th},arc=2.5mm,boxrule=0.9pt,left=3mm]"
                     rf"{{\Large\bfseries\color{{c{th}}}{'abcd'[i]})}}\quad\begin{{minipage}}[c]{{5.3cm}}\raggedright{'\\Large' if len(shown[i]) < 26 else '\\large'} {shown[i]}\end{{minipage}}\end{{tcolorbox}}")
@@ -118,5 +124,5 @@ json.dump([[n, th, g, h] for n, th, g, _, h in KEY], open(f"{OUT}/questions.json
 json.dump([t[3].replace("*", "") for t in TYPES], open(f"{OUT}/hints.json", "w"), ensure_ascii=False, indent=0)
 with open(f"{OUT}/corrige.txt", "w", encoding="utf-8") as f:
     for n, th, g, a, h in KEY:
-        f.write(f"Q{n if n <= HALF else str((n - 1) % HALF + 1) + ' ' + 'ABCD'[(n - 1) // HALF]} ({THEMES[th][0]}) : {g}) {a}\n")
+        f.write(f"Q{n + NUMOFF if n <= HALF else str((n - 1) % HALF + 1 + NUMOFF) + ' ' + 'ABCD'[(n - 1) // HALF]} ({THEMES[th][0]}) : {g}) {a}\n")
 print(len(KEY), NAME, "questions ; fallback:", FALLBACK)

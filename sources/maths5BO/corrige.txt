@@ -1,0 +1,704 @@
+Q251 (Nombres et calculs) : a) $2\,990$
+Q252 (Nombres et calculs) : b) $4\,895$
+Q253 (Nombres et calculs) : d) $1\,656$
+Q254 (Nombres et calculs) : d) $993$
+Q255 (Nombres et calculs) : d) $q = 13,\ r = 3$
+Q256 (Nombres et calculs) : c) $q = 28,\ r = 3$
+Q257 (Nombres et calculs) : d) $9$
+Q258 (Nombres et calculs) : d) $5$
+Q259 (Nombres et calculs) : c) $0{,}24$
+Q260 (Nombres et calculs) : d) $0{,}42$
+Q261 (Nombres et calculs) : a) $0{,}8045$
+Q262 (Nombres et calculs) : b) $443\,300$
+Q263 (Nombres et calculs) : c) $0{,}3$
+Q264 (Nombres et calculs) : c) $76{,}6$
+Q265 (Nombres et calculs) : d) $4$
+Q266 (Nombres et calculs) : c) $13$
+Q267 (Nombres et calculs) : b) $8 \times 5 + 4$
+Q268 (Nombres et calculs) : d) $3 \times (6 + 6)$
+Q269 (Nombres et calculs) : d) un produit
+Q270 (Nombres et calculs) : b) une somme
+Q271 (Nombres et calculs) : a) $70$
+Q272 (Nombres et calculs) : d) $40$
+Q273 (Nombres et calculs) : b) $3 \times 100 + 3 \times 2$
+Q274 (Nombres et calculs) : b) $3 \times 100 + 3 \times 1$
+Q275 (Nombres et calculs) : d) $72$
+Q276 (Nombres et calculs) : b) $216$
+Q277 (Nombres et calculs) : b) $7$
+Q278 (Nombres et calculs) : a) $20$
+Q279 (Nombres et calculs) : b) $2 \times 7 \times 7$
+Q280 (Nombres et calculs) : c) $2 \times 3$
+Q281 (Nombres et calculs) : a) $3\text{ h } 45\text{ min}$
+Q282 (Nombres et calculs) : d) $1\text{ h } 30\text{ min}$
+Q283 (Nombres et calculs) : a) $4\,590$
+Q284 (Nombres et calculs) : b) $8\,184$
+Q285 (Nombres et calculs) : d) $45 + 18$
+Q286 (Nombres et calculs) : d) $12 \times 7$
+Q287 (Nombres et calculs) : d) $4$
+Q288 (Nombres et calculs) : b) $3{,}6$
+Q289 (Nombres et calculs) : d) à la fois positif et négatif
+Q290 (Nombres et calculs) : a) strictement négatif
+Q291 (Nombres et calculs) : b) $4 + 1$
+Q292 (Nombres et calculs) : b) $-9 + 14$
+Q293 (Nombres et calculs) : c) $-2$
+Q294 (Nombres et calculs) : d) $27$
+Q295 (Nombres et calculs) : d) $23$
+Q296 (Nombres et calculs) : c) $13$
+Q297 (Nombres et calculs) : d) $1{,}8$
+Q298 (Nombres et calculs) : a) $27$
+Q299 (Nombres et calculs) : b) $0{,}6$
+Q300 (Nombres et calculs) : a) $0{,}25$
+Q301 (Nombres et calculs) : b) $\dfrac{4}{9}$
+Q302 (Nombres et calculs) : d) $\dfrac{11}{7}$
+Q303 (Nombres et calculs) : a) $5 + \dfrac{2}{5}$
+Q304 (Nombres et calculs) : d) $4 + \dfrac{2}{3}$
+Q305 (Nombres et calculs) : d) $500$
+Q306 (Nombres et calculs) : c) $4\,500$
+Q307 (Nombres et calculs) : b) $0{,}3$
+Q308 (Nombres et calculs) : d) $\dfrac{1}{5}$
+Q309 (Nombres et calculs) : d) $11 \times 11 \times 11$
+Q310 (Nombres et calculs) : d) $2 \times 2 \times 2$
+Q311 (Nombres et calculs) : c) $25$
+Q312 (Nombres et calculs) : b) $7$
+Q313 (Nombres et calculs) : c) $1\,000$
+Q314 (Nombres et calculs) : b) $100$
+Q315 (Nombres et calculs) : c) $9^2$
+Q316 (Nombres et calculs) : c) $4^2$
+Q317 (Nombres et calculs) : a) $41$
+Q318 (Nombres et calculs) : c) $112$
+Q319 (Nombres et calculs) : a) $41$
+Q320 (Nombres et calculs) : b) $81$
+Q321 (Nombres et calculs) : a) $49$
+Q322 (Nombres et calculs) : d) $37$
+Q323 (Nombres et calculs) : c) $2n$
+Q324 (Nombres et calculs) : b) $n^2$
+Q325 (Nombres et calculs) : a) $14$
+Q326 (Nombres et calculs) : b) $84$
+Q327 (Nombres et calculs) : c) Non : $16$ d'un côté et $19$ de l'autre
+Q328 (Nombres et calculs) : c) Non : $18$ d'un côté et $20$ de l'autre
+Q329 (Nombres et calculs) : b) un produit
+Q330 (Nombres et calculs) : c) une somme
+Q331 (Nombres et calculs) : d) $9x + 72$
+Q332 (Nombres et calculs) : a) $9x - 63$
+Q333 (Nombres et calculs) : a) $7(2x + 6)$
+Q334 (Nombres et calculs) : c) $8(6x + 3)$
+Q335 (Nombres et calculs) : d) $13x$
+Q336 (Nombres et calculs) : b) $-9x$
+Q337 (Nombres et calculs) : a) $0$
+Q338 (Nombres et calculs) : c) $0{,}5$
+Q339 (Nombres et calculs) : b) $2n + 1$
+Q340 (Nombres et calculs) : b) impaire
+Q341 (Nombres et calculs) : a) $x = 0{,}4$
+Q342 (Nombres et calculs) : b) $x = 0{,}8$
+Q343 (Nombres et calculs) : b) $x + 5 = 20$
+Q344 (Nombres et calculs) : a) $8x = 80$
+Q345 (Espace et géométrie) : d) $12$ cubes
+Q346 (Espace et géométrie) : b) $12$ cubes
+Q347 (Espace et géométrie) : d) $6$
+Q348 (Espace et géométrie) : a) $12$
+Q349 (Espace et géométrie) : c) $6$
+Q350 (Espace et géométrie) : b) deux disques et un rectangle
+Q351 (Espace et géométrie) : a) $63\text{ cm}^3$
+Q352 (Espace et géométrie) : d) $68\text{ cm}^3$
+Q353 (Espace et géométrie) : a) $24\text{ L}$
+Q354 (Espace et géométrie) : b) $2{,}7\text{ L}$
+Q355 (Espace et géométrie) : d) $36\pi\text{ cm}^2$
+Q356 (Espace et géométrie) : d) $539\pi\text{ cm}^3$
+Q357 (Espace et géométrie) : b) $5$ cm
+Q358 (Espace et géométrie) : c) la médiatrice de [MM']
+Q359 (Espace et géométrie) : a) $180^{\circ}$
+Q360 (Espace et géométrie) : c) une droite parallèle
+Q361 (Espace et géométrie) : d) $4$
+Q362 (Espace et géométrie) : a) $2$
+Q363 (Espace et géométrie) : c) droit
+Q364 (Espace et géométrie) : c) plat
+Q365 (Espace et géométrie) : d) $111^{\circ}$
+Q366 (Espace et géométrie) : d) $16^{\circ}$
+Q367 (Espace et géométrie) : a) $40^{\circ}$
+Q368 (Espace et géométrie) : a) $45^{\circ}$
+Q369 (Espace et géométrie) : d) isocèle
+Q370 (Espace et géométrie) : d) équilatéral
+Q371 (Espace et géométrie) : a) la droite perpendiculaire au segment en son milieu
+Q372 (Espace et géométrie) : d) à égale distance de A et de B
+Q373 (Espace et géométrie) : b) perpendiculaire au côté opposé
+Q374 (Espace et géométrie) : d) $3$
+Q375 (Espace et géométrie) : a) au milieu du côté opposé
+Q376 (Espace et géométrie) : a) de même aire
+Q377 (Espace et géométrie) : a) Non, car $3 + 4 < 9$
+Q378 (Espace et géométrie) : b) Oui, car $5 + 6 > 10$
+Q379 (Espace et géométrie) : d) les côtés opposés sont parallèles
+Q380 (Espace et géométrie) : a) se coupent en leur milieu
+Q381 (Espace et géométrie) : d) un rectangle
+Q382 (Espace et géométrie) : c) un losange
+Q383 (Espace et géométrie) : d) $5$ côtés
+Q384 (Espace et géométrie) : c) $6$ côtés
+Q385 (Espace et géométrie) : b) $2700\text{ m}$
+Q386 (Espace et géométrie) : a) $900\text{ m}$
+Q387 (Espace et géométrie) : d) $79\text{ cm}^2$
+Q388 (Espace et géométrie) : b) $67{,}5\text{ cm}^2$
+Q389 (Données et probabilités) : a) $3$
+Q390 (Données et probabilités) : c) $1$
+Q391 (Données et probabilités) : d) un diagramme circulaire
+Q392 (Données et probabilités) : a) un graphique cartésien (courbe)
+Q393 (Données et probabilités) : a) une expérience aléatoire
+Q394 (Données et probabilités) : c) une issue
+Q395 (Données et probabilités) : c) $\dfrac{1}{4}$
+Q396 (Données et probabilités) : b) $50\,\%$
+Q397 (Proportionnalité, fonctions) : a) le prix payé et la masse de pommes achetées
+Q398 (Proportionnalité, fonctions) : c) l'âge d'une personne et sa masse
+Q399 (Proportionnalité, fonctions) : d) des points alignés avec l'origine
+Q400 (Proportionnalité, fonctions) : c) une situation qui n'est pas de proportionnalité
+Q401 (Proportionnalité, fonctions) : b) $75\text{ m}$
+Q402 (Proportionnalité, fonctions) : c) $300\text{ m}$
+Q403 (Proportionnalité, fonctions) : d) $11\text{ €}$
+Q404 (Proportionnalité, fonctions) : b) $6\text{ €}$
+Q405 (Proportionnalité, fonctions) : b) $80$
+Q406 (Proportionnalité, fonctions) : b) $480$
+Q407 (Proportionnalité, fonctions) : a) le prix à payer
+Q408 (Proportionnalité, fonctions) : b) le temps
+Q409 (Proportionnalité, fonctions) : c) $y = 25$
+Q410 (Proportionnalité, fonctions) : a) $y = 36$
+Q411 (Proportionnalité, fonctions) : c) $29$
+Q412 (Proportionnalité, fonctions) : a) $13$
+Q413 (La pensée informatique) : b) $20$
+Q414 (La pensée informatique) : a) $14$
+Q415 (La pensée informatique) : d) le nombre demandé
+Q416 (La pensée informatique) : a) le résultat dit
+Q417 (La pensée informatique) : d) « (2) × ( ( x ) - (1) ) »
+Q418 (La pensée informatique) : d) $x(x + 5)$
+Q419 (La pensée informatique) : b) $8$
+Q420 (La pensée informatique) : a) $5$
+Q421 (La pensée informatique) : a) avancer de 100
+Q422 (La pensée informatique) : b) $90^{\circ}$ à chaque coin
+Q423 (La pensée informatique) : c) $90\text{ pas}$
+Q424 (La pensée informatique) : b) $60\text{ pas}$
+Q425 (La pensée informatique) : a) impair
+Q426 (La pensée informatique) : c) impair
+Q251 B (Nombres et calculs) : b) $1\,140$
+Q252 B (Nombres et calculs) : b) $290$
+Q253 B (Nombres et calculs) : a) $2\,676$
+Q254 B (Nombres et calculs) : c) $1\,056$
+Q255 B (Nombres et calculs) : d) $q = 5,\ r = 1$
+Q256 B (Nombres et calculs) : c) $q = 11,\ r = 1$
+Q257 B (Nombres et calculs) : c) $3$
+Q258 B (Nombres et calculs) : c) $9$
+Q259 B (Nombres et calculs) : a) $4{,}2$
+Q260 B (Nombres et calculs) : d) $6{,}4$
+Q261 B (Nombres et calculs) : c) $6\,995$
+Q262 B (Nombres et calculs) : a) $0{,}1764$
+Q263 B (Nombres et calculs) : c) $139{,}7$
+Q264 B (Nombres et calculs) : a) $67$
+Q265 B (Nombres et calculs) : a) $22$
+Q266 B (Nombres et calculs) : c) $23$
+Q267 B (Nombres et calculs) : d) $(6 + 2) \times 6$
+Q268 B (Nombres et calculs) : d) $7 \times (3 + 5)$
+Q269 B (Nombres et calculs) : a) les facteurs
+Q270 B (Nombres et calculs) : a) les termes
+Q271 B (Nombres et calculs) : b) $64$
+Q272 B (Nombres et calculs) : c) $24$
+Q273 B (Nombres et calculs) : a) $4 \times 100 + 4 \times 2$
+Q274 B (Nombres et calculs) : c) $8 \times 1000 + 8 \times 1$
+Q275 B (Nombres et calculs) : a) $8$
+Q276 B (Nombres et calculs) : b) $150$
+Q277 B (Nombres et calculs) : d) $24$
+Q278 B (Nombres et calculs) : a) $13$
+Q279 B (Nombres et calculs) : d) $3 \times 3 \times 7$
+Q280 B (Nombres et calculs) : c) $3 \times 3 \times 5$
+Q281 B (Nombres et calculs) : b) $40\text{ min}$
+Q282 B (Nombres et calculs) : b) $160\text{ min}$
+Q283 B (Nombres et calculs) : b) $966$
+Q284 B (Nombres et calculs) : a) $1\,848$
+Q285 B (Nombres et calculs) : b) $84 \div 6$
+Q286 B (Nombres et calculs) : c) $230 - 145$
+Q287 B (Nombres et calculs) : b) $54$
+Q288 B (Nombres et calculs) : a) $4{,}5$
+Q289 B (Nombres et calculs) : c) $0{,}01$
+Q290 B (Nombres et calculs) : c) $-2{,}7$
+Q291 B (Nombres et calculs) : a) $6 + 12$
+Q292 B (Nombres et calculs) : d) $4 + 11$
+Q293 B (Nombres et calculs) : c) $-11$
+Q294 B (Nombres et calculs) : c) $9$
+Q295 B (Nombres et calculs) : b) $-10$
+Q296 B (Nombres et calculs) : c) $16$
+Q297 B (Nombres et calculs) : c) $6{,}6$
+Q298 B (Nombres et calculs) : d) $0{,}064$
+Q299 B (Nombres et calculs) : c) $0{,}9$
+Q300 B (Nombres et calculs) : a) $0{,}125$
+Q301 B (Nombres et calculs) : d) $\dfrac{3}{7}$
+Q302 B (Nombres et calculs) : a) $\dfrac{3}{2}$
+Q303 B (Nombres et calculs) : a) $5 + \dfrac{3}{6}$
+Q304 B (Nombres et calculs) : d) $5 + \dfrac{1}{4}$
+Q305 B (Nombres et calculs) : d) $35$
+Q306 B (Nombres et calculs) : a) $87$
+Q307 B (Nombres et calculs) : c) $\dfrac{3}{4}$
+Q308 B (Nombres et calculs) : d) $\dfrac{1}{10}$
+Q309 B (Nombres et calculs) : c) $7 \times 7 \times 7$
+Q310 B (Nombres et calculs) : b) $3 \times 3 \times 3$
+Q311 B (Nombres et calculs) : b) $4$
+Q312 B (Nombres et calculs) : a) $8$
+Q313 B (Nombres et calculs) : d) $\text{cm}^2$
+Q314 B (Nombres et calculs) : b) $\text{cm}^3$
+Q315 B (Nombres et calculs) : c) $5^2$
+Q316 B (Nombres et calculs) : b) $9^3$
+Q317 B (Nombres et calculs) : b) $22$
+Q318 B (Nombres et calculs) : a) $-18$
+Q319 B (Nombres et calculs) : c) $216$
+Q320 B (Nombres et calculs) : d) $7$
+Q321 B (Nombres et calculs) : c) $18$
+Q322 B (Nombres et calculs) : c) $29$
+Q323 B (Nombres et calculs) : d) $n + 1$
+Q324 B (Nombres et calculs) : b) $n - 1$
+Q325 B (Nombres et calculs) : b) $84$
+Q326 B (Nombres et calculs) : c) $21$
+Q327 B (Nombres et calculs) : c) Non : $8$ d'un côté et $10$ de l'autre
+Q328 B (Nombres et calculs) : c) Oui, les deux membres valent $10$
+Q329 B (Nombres et calculs) : a) une différence
+Q330 B (Nombres et calculs) : d) un produit
+Q331 B (Nombres et calculs) : b) $27x - 27$
+Q332 B (Nombres et calculs) : c) $16x - 6$
+Q333 B (Nombres et calculs) : a) $6(6x - 5)$
+Q334 B (Nombres et calculs) : c) $3(2x - 1)$
+Q335 B (Nombres et calculs) : a) $21x$
+Q336 B (Nombres et calculs) : d) $44x$
+Q337 B (Nombres et calculs) : c) $9$
+Q338 B (Nombres et calculs) : b) $n = 4$
+Q339 B (Nombres et calculs) : b) $3n$
+Q340 B (Nombres et calculs) : a) un multiple de 3
+Q341 B (Nombres et calculs) : a) $x = 1$
+Q342 B (Nombres et calculs) : d) $x = 29$
+Q343 B (Nombres et calculs) : a) $8x = 16$
+Q344 B (Nombres et calculs) : d) $6x = 24$
+Q345 B (Espace et géométrie) : c) $6$ cubes
+Q346 B (Espace et géométrie) : d) un carré
+Q347 B (Espace et géométrie) : d) $8$
+Q348 B (Espace et géométrie) : d) en pointillés
+Q349 B (Espace et géométrie) : c) 6 rectangles, égaux deux à deux
+Q350 B (Espace et géométrie) : b) 2 triangles et 3 rectangles
+Q351 B (Espace et géométrie) : b) $203\text{ cm}^3$
+Q352 B (Espace et géométrie) : b) $125\text{ cm}^3$
+Q353 B (Espace et géométrie) : a) $30\text{ L}$
+Q354 B (Espace et géométrie) : d) $7\text{ L}$
+Q355 B (Espace et géométrie) : a) $49\pi\text{ cm}^2$
+Q356 B (Espace et géométrie) : c) $100\pi\text{ cm}^2$
+Q357 B (Espace et géométrie) : a) le point lui-même
+Q358 B (Espace et géométrie) : d) $40^{\circ}$
+Q359 B (Espace et géométrie) : a) O lui-même
+Q360 B (Espace et géométrie) : a) $6$ cm
+Q361 B (Espace et géométrie) : b) $3$
+Q362 B (Espace et géométrie) : a) $1$
+Q363 B (Espace et géométrie) : a) plein
+Q364 B (Espace et géométrie) : c) aigu
+Q365 B (Espace et géométrie) : b) $148^{\circ}$
+Q366 B (Espace et géométrie) : c) $108^{\circ}$
+Q367 B (Espace et géométrie) : c) $90^{\circ}$
+Q368 B (Espace et géométrie) : c) $70^{\circ}$
+Q369 B (Espace et géométrie) : b) rectangle
+Q370 B (Espace et géométrie) : d) isocèle rectangle
+Q371 B (Espace et géométrie) : a) au centre du cercle circonscrit
+Q372 B (Espace et géométrie) : b) par les trois sommets
+Q373 B (Espace et géométrie) : a) concourantes (elles se coupent en un même point)
+Q374 B (Espace et géométrie) : b) les côtés de l'angle droit
+Q375 B (Espace et géométrie) : d) $15\text{ cm}^2$
+Q376 B (Espace et géométrie) : d) $3$
+Q377 B (Espace et géométrie) : b) alignés, B est sur le segment [AC]
+Q378 B (Espace et géométrie) : c) la règle et le compas
+Q379 B (Espace et géométrie) : b) un parallélogramme
+Q380 B (Espace et géométrie) : d) un parallélogramme
+Q381 B (Espace et géométrie) : c) un rectangle
+Q382 B (Espace et géométrie) : d) un losange
+Q383 B (Espace et géométrie) : b) deux côtés parallèles
+Q384 B (Espace et géométrie) : d) $4$ côtés
+Q385 B (Espace et géométrie) : b) $5700\text{ m}$
+Q386 B (Espace et géométrie) : d) $3700\text{ m}$
+Q387 B (Espace et géométrie) : b) $45\text{ cm}^2$
+Q388 B (Espace et géométrie) : a) $61\text{ cm}^2$
+Q389 B (Données et probabilités) : b) $3$
+Q390 B (Données et probabilités) : d) $1$
+Q391 B (Données et probabilités) : c) un diagramme en barres
+Q392 B (Données et probabilités) : c) $90^{\circ}$
+Q393 B (Données et probabilités) : c) 3 issues : 2, 4 et 6
+Q394 B (Données et probabilités) : d) $2$
+Q395 B (Données et probabilités) : d) $0{,}5$
+Q396 B (Données et probabilités) : c) $\dfrac{1}{6}$
+Q397 B (Proportionnalité, fonctions) : d) Oui, il vaut 4 fois le côté
+Q398 B (Proportionnalité, fonctions) : a) Non
+Q399 B (Proportionnalité, fonctions) : c) oui
+Q400 B (Proportionnalité, fonctions) : b) $3$
+Q401 B (Proportionnalité, fonctions) : d) $40\text{ m}$
+Q402 B (Proportionnalité, fonctions) : a) $150\text{ m}$
+Q403 B (Proportionnalité, fonctions) : a) $64\text{ €}$
+Q404 B (Proportionnalité, fonctions) : d) $10\text{ €}$
+Q405 B (Proportionnalité, fonctions) : a) $200$
+Q406 B (Proportionnalité, fonctions) : c) $150$
+Q407 B (Proportionnalité, fonctions) : d) l'axe horizontal
+Q408 B (Proportionnalité, fonctions) : a) l'axe vertical
+Q409 B (Proportionnalité, fonctions) : b) $y = 19$
+Q410 B (Proportionnalité, fonctions) : c) $y = 28$
+Q411 B (Proportionnalité, fonctions) : c) $2\text{ h}$
+Q412 B (Proportionnalité, fonctions) : d) $2\text{ h}$
+Q413 B (La pensée informatique) : a) $-2$
+Q414 B (La pensée informatique) : d) chauffer l'eau, mettre le sachet, attendre, retirer le sachet
+Q415 B (La pensée informatique) : a) lire une entrée
+Q416 B (La pensée informatique) : b) afficher une sortie
+Q417 B (La pensée informatique) : a) $8x + 6$
+Q418 B (La pensée informatique) : b) $x(x + 6)$
+Q419 B (La pensée informatique) : b) $14$
+Q420 B (La pensée informatique) : b) $2$
+Q421 B (La pensée informatique) : d) $120^{\circ}$
+Q422 B (La pensée informatique) : a) $60^{\circ}$
+Q423 B (La pensée informatique) : d) $140\text{ pas}$
+Q424 B (La pensée informatique) : b) $178$
+Q425 B (La pensée informatique) : c) impair
+Q426 B (La pensée informatique) : c) gagné
+Q251 C (Nombres et calculs) : a) $1\,156$
+Q252 C (Nombres et calculs) : b) $8\,810$
+Q253 C (Nombres et calculs) : c) $87$
+Q254 C (Nombres et calculs) : b) $8\,154$
+Q255 C (Nombres et calculs) : b) $q = 39,\ r = 2$
+Q256 C (Nombres et calculs) : b) $q = 6,\ r = 2$
+Q257 C (Nombres et calculs) : c) $3$
+Q258 C (Nombres et calculs) : b) $4$
+Q259 C (Nombres et calculs) : c) $6{,}3$
+Q260 C (Nombres et calculs) : a) $0{,}06$
+Q261 C (Nombres et calculs) : a) $209\,800$
+Q262 C (Nombres et calculs) : d) $33{,}13$
+Q263 C (Nombres et calculs) : d) $0{,}55$
+Q264 C (Nombres et calculs) : c) $61{,}76$
+Q265 C (Nombres et calculs) : d) $7$
+Q266 C (Nombres et calculs) : c) $26$
+Q267 C (Nombres et calculs) : d) $(5 + 6) \times 3$
+Q268 C (Nombres et calculs) : d) $4 \times (4 + 9)$
+Q269 C (Nombres et calculs) : c) un quotient
+Q270 C (Nombres et calculs) : a) une différence
+Q271 C (Nombres et calculs) : a) $3$
+Q272 C (Nombres et calculs) : c) $110$
+Q273 C (Nombres et calculs) : d) $4 \times 1000 + 4 \times 1$
+Q274 C (Nombres et calculs) : c) $5 \times 1000 - 5 \times 1$
+Q275 C (Nombres et calculs) : c) $9$
+Q276 C (Nombres et calculs) : b) $2$
+Q277 C (Nombres et calculs) : b) $30$
+Q278 C (Nombres et calculs) : b) $10$
+Q279 C (Nombres et calculs) : a) $2 \times 3 \times 3$
+Q280 C (Nombres et calculs) : a) $2 \times 2 \times 3 \times 7$
+Q281 C (Nombres et calculs) : a) $4\text{ h } 45\text{ min}$
+Q282 C (Nombres et calculs) : b) $55\text{ min}$
+Q283 C (Nombres et calculs) : b) $1\,288$
+Q284 C (Nombres et calculs) : c) $3\,400$
+Q285 C (Nombres et calculs) : a) $9$ boîtes
+Q286 C (Nombres et calculs) : a) $4$ bus
+Q287 C (Nombres et calculs) : a) $84$
+Q288 C (Nombres et calculs) : b) $62$
+Q289 C (Nombres et calculs) : d) 400 m sous le niveau de la mer
+Q290 C (Nombres et calculs) : b) 12 degrés en dessous de zéro
+Q291 C (Nombres et calculs) : a) $10 - 18$
+Q292 C (Nombres et calculs) : b) $-2 + 14$
+Q293 C (Nombres et calculs) : d) $-2$
+Q294 C (Nombres et calculs) : c) $4$
+Q295 C (Nombres et calculs) : d) $14$
+Q296 C (Nombres et calculs) : c) $6$
+Q297 C (Nombres et calculs) : c) $0{,}144$
+Q298 C (Nombres et calculs) : d) $4{,}48$
+Q299 C (Nombres et calculs) : c) $0{,}2$
+Q300 C (Nombres et calculs) : b) $1{,}5$
+Q301 C (Nombres et calculs) : d) $\dfrac{6}{5}$
+Q302 C (Nombres et calculs) : c) $\dfrac{5}{11}$
+Q303 C (Nombres et calculs) : d) $4 + \dfrac{2}{7}$
+Q304 C (Nombres et calculs) : b) $5 + \dfrac{1}{6}$
+Q305 C (Nombres et calculs) : c) $3\,200$
+Q306 C (Nombres et calculs) : c) $380$
+Q307 C (Nombres et calculs) : a) $\dfrac{2}{5}$
+Q308 C (Nombres et calculs) : b) $75\,\%$
+Q309 C (Nombres et calculs) : a) $8 \times 8$
+Q310 C (Nombres et calculs) : a) $5 \times 5 \times 5$
+Q311 C (Nombres et calculs) : c) $5$
+Q312 C (Nombres et calculs) : d) $144$
+Q313 C (Nombres et calculs) : a) $1\,000\text{ cm}^3$
+Q314 C (Nombres et calculs) : a) $1\text{ m}$
+Q315 C (Nombres et calculs) : c) $2^3$
+Q316 C (Nombres et calculs) : b) $8^3$
+Q317 C (Nombres et calculs) : c) $-39$
+Q318 C (Nombres et calculs) : d) $-4$
+Q319 C (Nombres et calculs) : c) $125$
+Q320 C (Nombres et calculs) : d) $3$
+Q321 C (Nombres et calculs) : b) $43$
+Q322 C (Nombres et calculs) : a) $79$
+Q323 C (Nombres et calculs) : b) $4c$
+Q324 C (Nombres et calculs) : b) $L \times \ell$
+Q325 C (Nombres et calculs) : a) $72$
+Q326 C (Nombres et calculs) : d) $7$
+Q327 C (Nombres et calculs) : c) Oui, les deux membres valent $17$
+Q328 C (Nombres et calculs) : d) Non : $15$ d'un côté et $17$ de l'autre
+Q329 C (Nombres et calculs) : b) un produit
+Q330 C (Nombres et calculs) : d) une somme
+Q331 C (Nombres et calculs) : b) $12x - 2$
+Q332 C (Nombres et calculs) : d) $24x + 16$
+Q333 C (Nombres et calculs) : a) $2(2x + 8)$
+Q334 C (Nombres et calculs) : d) $5(2x + 8)$
+Q335 C (Nombres et calculs) : a) $21{,}7x$
+Q336 C (Nombres et calculs) : d) $31x$
+Q337 C (Nombres et calculs) : b) $3$ et $-2$
+Q338 C (Nombres et calculs) : a) une démonstration
+Q339 C (Nombres et calculs) : b) $2n$
+Q340 C (Nombres et calculs) : b) $2n + 1$
+Q341 C (Nombres et calculs) : b) $x = 12$
+Q342 C (Nombres et calculs) : c) $x = 0{,}2$
+Q343 C (Nombres et calculs) : a) $x + 3 = 72$
+Q344 C (Nombres et calculs) : d) $x + 4 = 20$
+Q345 C (Espace et géométrie) : b) un disque
+Q346 C (Espace et géométrie) : d) un rectangle
+Q347 C (Espace et géométrie) : c) parallèles sur le dessin
+Q348 C (Espace et géométrie) : d) $5$ faces
+Q349 C (Espace et géométrie) : d) au périmètre du disque de base
+Q350 C (Espace et géométrie) : d) un patron de cube
+Q351 C (Espace et géométrie) : c) $512\text{ cm}^3$
+Q352 C (Espace et géométrie) : b) $64\text{ cm}^3$
+Q353 C (Espace et géométrie) : c) $7300\text{ L}$
+Q354 C (Espace et géométrie) : c) $57\text{ L}$
+Q355 C (Espace et géométrie) : a) $16\pi\text{ cm}^2$
+Q356 C (Espace et géométrie) : c) $99\pi\text{ cm}^3$
+Q357 C (Espace et géométrie) : b) $(-2\,;\,3)$
+Q358 C (Espace et géométrie) : d) $(4\,;\,-1)$
+Q359 C (Espace et géométrie) : d) conservée
+Q360 C (Espace et géométrie) : d) une symétrie centrale
+Q361 C (Espace et géométrie) : d) une infinité
+Q362 C (Espace et géométrie) : d) un parallélogramme
+Q363 C (Espace et géométrie) : b) obtus
+Q364 C (Espace et géométrie) : d) nul
+Q365 C (Espace et géométrie) : b) $131^{\circ}$
+Q366 C (Espace et géométrie) : d) $135^{\circ}$
+Q367 C (Espace et géométrie) : b) une demi-droite issue du sommet
+Q368 C (Espace et géométrie) : b) $30^{\circ}$
+Q369 C (Espace et géométrie) : c) $60^{\circ}$ chacun
+Q370 C (Espace et géométrie) : d) égaux
+Q371 C (Espace et géométrie) : d) le milieu de l'hypoténuse
+Q372 C (Espace et géométrie) : d) la moitié de l'hypoténuse
+Q373 C (Espace et géométrie) : b) l'équerre
+Q374 C (Espace et géométrie) : b) $(BC)$
+Q375 C (Espace et géométrie) : d) le milieu d'un côté
+Q376 C (Espace et géométrie) : c) les deux triangles ont des bases égales et la même hauteur
+Q377 C (Espace et géométrie) : d) la règle et le rapporteur
+Q378 C (Espace et géométrie) : a) Non, leur somme dépasse 180°
+Q379 C (Espace et géométrie) : b) $5$ cm
+Q380 C (Espace et géométrie) : d) $7$ cm
+Q381 C (Espace et géométrie) : b) un carré
+Q382 C (Espace et géométrie) : a) de même longueur, perpendiculaires et de même milieu
+Q383 C (Espace et géométrie) : a) $8$ côtés
+Q384 C (Espace et géométrie) : d) parallélogramme
+Q385 C (Espace et géométrie) : c) $24\text{ dm}^2$
+Q386 C (Espace et géométrie) : d) $2400\text{ dm}^2$
+Q387 C (Espace et géométrie) : a) $56\text{ cm}^2$
+Q388 C (Espace et géométrie) : a) $27{,}5\text{ cm}^2$
+Q389 C (Données et probabilités) : d) $2$
+Q390 C (Données et probabilités) : c) $2$
+Q391 C (Données et probabilités) : c) $180^{\circ}$
+Q392 C (Données et probabilités) : b) $36^{\circ}$
+Q393 C (Données et probabilités) : c) impossible
+Q394 C (Données et probabilités) : d) certain
+Q395 C (Données et probabilités) : a) une chance sur dix
+Q396 C (Données et probabilités) : d) $1$
+Q397 C (Proportionnalité, fonctions) : b) Non, à cause des 10 € fixes
+Q398 C (Proportionnalité, fonctions) : c) $12$ €
+Q399 C (Proportionnalité, fonctions) : c) $(5\,;\,15)$
+Q400 C (Proportionnalité, fonctions) : a) une situation qui n'est pas de proportionnalité
+Q401 C (Proportionnalité, fonctions) : a) $120\text{ m}$
+Q402 C (Proportionnalité, fonctions) : c) $60\text{ m}$
+Q403 C (Proportionnalité, fonctions) : d) $16\text{ €}$
+Q404 C (Proportionnalité, fonctions) : d) $21\text{ €}$
+Q405 C (Proportionnalité, fonctions) : b) $40$
+Q406 C (Proportionnalité, fonctions) : a) $375$
+Q407 C (Proportionnalité, fonctions) : c) à 14 h, il fait 25 °C
+Q408 C (Proportionnalité, fonctions) : d) $4c$
+Q409 C (Proportionnalité, fonctions) : b) $y = 57$
+Q410 C (Proportionnalité, fonctions) : a) $y = 20$
+Q411 C (Proportionnalité, fonctions) : c) $5\text{ h}$
+Q412 C (Proportionnalité, fonctions) : b) $41$
+Q413 C (La pensée informatique) : b) $6$
+Q414 C (La pensée informatique) : d) de haut en bas, dans l'ordre
+Q415 C (La pensée informatique) : b) $9$
+Q416 C (La pensée informatique) : c) $9$
+Q417 C (La pensée informatique) : d) « (7) × ( ( x ) - (7) ) »
+Q418 C (La pensée informatique) : b) « (2) × ( ( x ) - (3) ) »
+Q419 C (La pensée informatique) : a) $3$
+Q420 C (La pensée informatique) : a) $22$
+Q421 C (La pensée informatique) : a) 2 en 3
+Q422 C (La pensée informatique) : d) le paramètre 12 en 15
+Q423 C (La pensée informatique) : c) $175\text{ pas}$
+Q424 C (La pensée informatique) : c) $120\text{ pas}$
+Q425 C (La pensée informatique) : a) pair
+Q426 C (La pensée informatique) : a) perdu
+Q251 D (Nombres et calculs) : c) $56$
+Q252 D (Nombres et calculs) : a) $1\,238$
+Q253 D (Nombres et calculs) : a) $1\,377$
+Q254 D (Nombres et calculs) : a) $6\,453$
+Q255 D (Nombres et calculs) : a) $q = 27,\ r = 8$
+Q256 D (Nombres et calculs) : c) $q = 30,\ r = 8$
+Q257 D (Nombres et calculs) : d) $5$
+Q258 D (Nombres et calculs) : c) $7$
+Q259 D (Nombres et calculs) : b) $2{,}4$
+Q260 D (Nombres et calculs) : d) $0{,}24$
+Q261 D (Nombres et calculs) : c) $35{,}81$
+Q262 D (Nombres et calculs) : d) $896{,}6$
+Q263 D (Nombres et calculs) : a) $61{,}2$
+Q264 D (Nombres et calculs) : a) $69{,}96$
+Q265 D (Nombres et calculs) : c) $13$
+Q266 D (Nombres et calculs) : b) $22$
+Q267 D (Nombres et calculs) : d) $9 \times 9 + 9$
+Q268 D (Nombres et calculs) : d) $4 \times 7 + 2$
+Q269 D (Nombres et calculs) : c) un produit
+Q270 D (Nombres et calculs) : d) une différence
+Q271 D (Nombres et calculs) : b) $2$
+Q272 D (Nombres et calculs) : a) $56$
+Q273 D (Nombres et calculs) : b) $9 \times 100 + 9 \times 1$
+Q274 D (Nombres et calculs) : d) $4 \times 1000 - 4 \times 1$
+Q275 D (Nombres et calculs) : a) $180$
+Q276 D (Nombres et calculs) : d) $8$
+Q277 D (Nombres et calculs) : c) $15$
+Q278 D (Nombres et calculs) : b) $17$
+Q279 D (Nombres et calculs) : d) $2 \times 2 \times 3$
+Q280 D (Nombres et calculs) : c) $3 \times 3 \times 5 \times 5$
+Q281 D (Nombres et calculs) : a) $2\text{ h } 45\text{ min}$
+Q282 D (Nombres et calculs) : c) $2\text{ h } 15\text{ min}$
+Q283 D (Nombres et calculs) : b) $5\,829$
+Q284 D (Nombres et calculs) : a) $3\,132$
+Q285 D (Nombres et calculs) : b) $432$
+Q286 D (Nombres et calculs) : b) $-3$ °C
+Q287 D (Nombres et calculs) : a) $43$
+Q288 D (Nombres et calculs) : b) $121$
+Q289 D (Nombres et calculs) : c) qu'on doit 50 €
+Q290 D (Nombres et calculs) : b) des nombres positifs et des nombres négatifs
+Q291 D (Nombres et calculs) : a) $-6 + 11$
+Q292 D (Nombres et calculs) : a) $5 + 3$
+Q293 D (Nombres et calculs) : b) $11$
+Q294 D (Nombres et calculs) : c) $-3$
+Q295 D (Nombres et calculs) : c) $21$
+Q296 D (Nombres et calculs) : b) $29$
+Q297 D (Nombres et calculs) : c) $2{,}34$
+Q298 D (Nombres et calculs) : c) $0{,}94$
+Q299 D (Nombres et calculs) : c) $0{,}7$
+Q300 D (Nombres et calculs) : c) $0{,}1$
+Q301 D (Nombres et calculs) : a) $\dfrac{4}{3}$
+Q302 D (Nombres et calculs) : c) $\dfrac{4}{5}$
+Q303 D (Nombres et calculs) : d) $2 + \dfrac{1}{6}$
+Q304 D (Nombres et calculs) : c) $5 + \dfrac{2}{3}$
+Q305 D (Nombres et calculs) : b) $78$
+Q306 D (Nombres et calculs) : d) $47$
+Q307 D (Nombres et calculs) : a) $0{,}25$
+Q308 D (Nombres et calculs) : a) $30\,\%$
+Q309 D (Nombres et calculs) : b) $11 \times 11$
+Q310 D (Nombres et calculs) : c) $4 \times 4 \times 4$
+Q311 D (Nombres et calculs) : a) $16$
+Q312 D (Nombres et calculs) : b) $4$
+Q313 D (Nombres et calculs) : a) $1\,000$
+Q314 D (Nombres et calculs) : d) $1$
+Q315 D (Nombres et calculs) : c) $3^2$
+Q316 D (Nombres et calculs) : a) $8^2$
+Q317 D (Nombres et calculs) : a) $-48$
+Q318 D (Nombres et calculs) : c) $8$
+Q319 D (Nombres et calculs) : d) $25$
+Q320 D (Nombres et calculs) : a) $23$
+Q321 D (Nombres et calculs) : c) $45$
+Q322 D (Nombres et calculs) : c) $26$
+Q323 D (Nombres et calculs) : c) $3n + 5$
+Q324 D (Nombres et calculs) : d) $2L + 2\ell$
+Q325 D (Nombres et calculs) : b) $25$
+Q326 D (Nombres et calculs) : c) $49$
+Q327 D (Nombres et calculs) : d) Oui, les deux membres valent $6$
+Q328 D (Nombres et calculs) : c) Non : $9$ d'un côté et $11$ de l'autre
+Q329 D (Nombres et calculs) : b) un produit
+Q330 D (Nombres et calculs) : c) une différence
+Q331 D (Nombres et calculs) : a) $5x - 20$
+Q332 D (Nombres et calculs) : c) $2x + 10$
+Q333 D (Nombres et calculs) : b) $6(3x + 7)$
+Q334 D (Nombres et calculs) : c) $3(5x + 4)$
+Q335 D (Nombres et calculs) : d) $25{,}5x$
+Q336 D (Nombres et calculs) : d) $11{,}7x$
+Q337 D (Nombres et calculs) : c) $6$
+Q338 D (Nombres et calculs) : c) $0{,}5$
+Q339 D (Nombres et calculs) : c) $6$
+Q340 D (Nombres et calculs) : d) $2x$
+Q341 D (Nombres et calculs) : c) $x = 14$
+Q342 D (Nombres et calculs) : d) $x = 4$
+Q343 D (Nombres et calculs) : c) $x + 11 = 66$
+Q344 D (Nombres et calculs) : c) $x + 17 = 42$
+Q345 D (Espace et géométrie) : b) $27$ petits cubes
+Q346 D (Espace et géométrie) : c) un carré avec ses diagonales
+Q347 D (Espace et géométrie) : d) rectangles
+Q348 D (Espace et géométrie) : d) deux bases qui sont des disques
+Q349 D (Espace et géométrie) : a) pas un patron de cube
+Q350 D (Espace et géométrie) : c) $3$ paires
+Q351 D (Espace et géométrie) : a) $504\text{ cm}^3$
+Q352 D (Espace et géométrie) : d) $54\text{ cm}^3$
+Q353 D (Espace et géométrie) : d) $11000\text{ cm}^3$
+Q354 D (Espace et géométrie) : d) $65\text{ L}$
+Q355 D (Espace et géométrie) : c) $25\pi\text{ cm}^2$
+Q356 D (Espace et géométrie) : b) $1\pi\text{ cm}^2$
+Q357 D (Espace et géométrie) : d) l'équerre et le compas (ou la règle graduée)
+Q358 D (Espace et géométrie) : c) un cercle de même rayon
+Q359 D (Espace et géométrie) : a) $(-3\,;\,-2)$
+Q360 D (Espace et géométrie) : b) $70^{\circ}$
+Q361 D (Espace et géométrie) : c) 6 axes de symétrie
+Q362 D (Espace et géométrie) : c) glissement (translation) et parfois symétrie
+Q363 D (Espace et géométrie) : a) $45^{\circ}$, $45^{\circ}$ et $90^{\circ}$
+Q364 D (Espace et géométrie) : b) $30^{\circ}$, $60^{\circ}$ et $90^{\circ}$
+Q365 D (Espace et géométrie) : d) $86^{\circ}$
+Q366 D (Espace et géométrie) : b) $63^{\circ}$
+Q367 D (Espace et géométrie) : d) à égale distance des deux côtés de l'angle
+Q368 D (Espace et géométrie) : b) $60^{\circ}$
+Q369 D (Espace et géométrie) : d) $90^{\circ}$, $45^{\circ}$, $45^{\circ}$
+Q370 D (Espace et géométrie) : b) le sommet commun aux deux côtés égaux
+Q371 D (Espace et géométrie) : b) le sommet A
+Q372 D (Espace et géométrie) : b) deux arcs de même rayon centrés aux extrémités
+Q373 D (Espace et géométrie) : a) à l'extérieur du triangle
+Q374 D (Espace et géométrie) : b) $20\text{ cm}^2$
+Q375 D (Espace et géométrie) : a) la hauteur et la médiatrice de la base
+Q376 D (Espace et géométrie) : b) confondues deux à deux (les mêmes droites)
+Q377 D (Espace et géométrie) : d) équilatéral
+Q378 D (Espace et géométrie) : d) $3$
+Q379 D (Espace et géométrie) : a) le point d'intersection de ses diagonales
+Q380 D (Espace et géométrie) : a) tracer les parallèles à (AB) par C et à (BC) par A
+Q381 D (Espace et géométrie) : c) quatre côtés de même longueur
+Q382 D (Espace et géométrie) : a) quatre angles droits
+Q383 D (Espace et géométrie) : d) losange et un rectangle
+Q384 D (Espace et géométrie) : b) 6 triangles équilatéraux
+Q385 D (Espace et géométrie) : d) $8{,}6\text{ cm}$
+Q386 D (Espace et géométrie) : a) $34\text{ dm}^2$
+Q387 D (Espace et géométrie) : d) $48\text{ cm}^2$
+Q388 D (Espace et géométrie) : a) $30\text{ cm}^2$
+Q389 D (Données et probabilités) : b) $5$
+Q390 D (Données et probabilités) : b) $3$
+Q391 D (Données et probabilités) : c) un tableur
+Q392 D (Données et probabilités) : d) un histogramme
+Q393 D (Données et probabilités) : d) on ne peut pas prévoir le résultat à l'avance
+Q394 D (Données et probabilités) : b) $32$
+Q395 D (Données et probabilités) : c) très proche de 1
+Q396 D (Données et probabilités) : c) très proche de 0 (mais pas nulle)
+Q397 D (Proportionnalité, fonctions) : c) $300$ g
+Q398 D (Proportionnalité, fonctions) : a) $30\,\%$
+Q399 D (Proportionnalité, fonctions) : d) un repère orthogonal
+Q400 D (Proportionnalité, fonctions) : c) alignés avec l'origine
+Q401 D (Proportionnalité, fonctions) : b) $250\text{ m}$
+Q402 D (Proportionnalité, fonctions) : c) $400\text{ m}$
+Q403 D (Proportionnalité, fonctions) : b) $3\text{ €}$
+Q404 D (Proportionnalité, fonctions) : b) $38\text{ €}$
+Q405 D (Proportionnalité, fonctions) : d) $25$
+Q406 D (Proportionnalité, fonctions) : c) $40$
+Q407 D (Proportionnalité, fonctions) : a) $1{,}2n$
+Q408 D (Proportionnalité, fonctions) : a) $4 + 2d$
+Q409 D (Proportionnalité, fonctions) : c) $y = 10$
+Q410 D (Proportionnalité, fonctions) : c) $y = 24$
+Q411 D (Proportionnalité, fonctions) : a) $31$
+Q412 D (Proportionnalité, fonctions) : d) $5\text{ h}$
+Q413 D (La pensée informatique) : c) $5$
+Q414 D (La pensée informatique) : a) $49$
+Q415 D (La pensée informatique) : b) la longueur et la largeur
+Q416 D (La pensée informatique) : a) le nombre de minutes
+Q417 D (La pensée informatique) : a) $2x + 4$
+Q418 D (La pensée informatique) : a) $7x + 2$
+Q419 D (La pensée informatique) : d) $13$
+Q420 D (La pensée informatique) : b) $10$
+Q421 D (La pensée informatique) : b) répéter 10 fois
+Q422 D (La pensée informatique) : b) $72^{\circ}$
+Q423 D (La pensée informatique) : b) $200\text{ pas}$
+Q424 D (La pensée informatique) : b) $168$
+Q425 D (La pensée informatique) : a) perdu
+Q426 D (La pensée informatique) : a) gagné
