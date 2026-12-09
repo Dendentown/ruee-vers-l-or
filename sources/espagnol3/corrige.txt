@@ -1,0 +1,384 @@
+Q1 (Raconter au passé) : a) \emph{hablé}
+Q2 (Raconter au passé) : b) \emph{trabajaste}
+Q3 (Raconter au passé) : d) \emph{comí}
+Q4 (Raconter au passé) : d) \emph{viviste}
+Q5 (Raconter au passé) : d) \emph{fui}
+Q6 (Raconter au passé) : c) \emph{hizo}
+Q7 (Raconter au passé) : d) \emph{jugaba}
+Q8 (Raconter au passé) : d) \emph{vivíamos}
+Q9 (Raconter au passé) : c) \emph{fui}
+Q10 (Raconter au passé) : d) \emph{vivía}
+Q11 (Raconter au passé) : a) hier
+Q12 (Raconter au passé) : b) hier soir
+Q13 (Raconter au passé) : c) soudain
+Q14 (Raconter au passé) : c) à la fin
+Q15 (Raconter au passé) : d) Hier, nous sommes allés à la plage.
+Q16 (Raconter au passé) : c) Quand j'étais petit, j'avais un chat.
+Q17 (Projets et avenir) : b) \emph{hablaré}
+Q18 (Projets et avenir) : d) \emph{comerás}
+Q19 (Projets et avenir) : d) \emph{tendré}
+Q20 (Projets et avenir) : b) \emph{harás}
+Q21 (Projets et avenir) : a) \emph{me gustaría}
+Q22 (Projets et avenir) : d) \emph{podrías}
+Q23 (Projets et avenir) : b) le pompier
+Q24 (Projets et avenir) : b) l'avocat (métier)
+Q25 (Projets et avenir) : d) Quand je serai grand, je serai pilote.
+Q26 (Projets et avenir) : b) J'aimerais travailler à l'étranger.
+Q27 (Projets et avenir) : b) après-demain
+Q28 (Projets et avenir) : a) la semaine prochaine
+Q29 (Projets et avenir) : b) \emph{Mañana lloverá.}
+Q30 (Projets et avenir) : c) \emph{Me gustaría viajar a Chile.}
+Q31 (Projets et avenir) : a) \emph{tengo}
+Q32 (Projets et avenir) : d) \emph{sea}
+Q33 (Médias, technologies et réseaux) : a) le téléphone portable
+Q34 (Médias, technologies et réseaux) : b) l'ordinateur
+Q35 (Médias, technologies et réseaux) : d) partager une vidéo
+Q36 (Médias, technologies et réseaux) : d) J'ai beaucoup d'abonnés.
+Q37 (Médias, technologies et réseaux) : d) le journal
+Q38 (Médias, technologies et réseaux) : b) l'information (la nouvelle)
+Q39 (Médias, technologies et réseaux) : d) donner son avis
+Q40 (Médias, technologies et réseaux) : a) dire qu'on est d'accord
+Q41 (Médias, technologies et réseaux) : b) l'avantage
+Q42 (Médias, technologies et réseaux) : b) l'inconvénient
+Q43 (Médias, technologies et réseaux) : c) \emph{Juego desde hace dos horas.}
+Q44 (Médias, technologies et réseaux) : d) \emph{Hace una hora que te espero.}
+Q45 (Médias, technologies et réseaux) : d) \emph{enviar un mensaje}
+Q46 (Médias, technologies et réseaux) : c) \emph{contestar}
+Q47 (Médias, technologies et réseaux) : d) l'affiche
+Q48 (Médias, technologies et réseaux) : a) la case de bande dessinée
+Q49 (Environnement et société) : b) l'environnement
+Q50 (Environnement et société) : a) la pollution
+Q51 (Environnement et société) : b) Éteins la lumière.
+Q52 (Environnement et société) : d) Il faut économiser l'eau.
+Q53 (Environnement et société) : a) la forêt
+Q54 (Environnement et société) : d) la forêt amazonienne
+Q55 (Environnement et société) : d) l'égalité
+Q56 (Environnement et société) : c) les droits de l'homme
+Q57 (Environnement et société) : b) la frontière
+Q58 (Environnement et société) : d) quitter son pays
+Q59 (Environnement et société) : d) \emph{cuiden}
+Q60 (Environnement et société) : d) \emph{apagues}
+Q61 (Environnement et société) : c) \emph{para}
+Q62 (Environnement et société) : b) \emph{por}
+Q63 (Environnement et société) : c) Nous devons sauver les océans.
+Q64 (Environnement et société) : b) La pollution de l'air est un problème grave.
+Q65 (Grammaire) : c) \emph{Acabo de comer.}
+Q66 (Grammaire) : c) \emph{Vuelve a llover.}
+Q67 (Grammaire) : a) \emph{¡Habla más alto!}
+Q68 (Grammaire) : c) \emph{¡Escuchad!}
+Q69 (Grammaire) : a) \emph{dímelo}
+Q70 (Grammaire) : b) \emph{levántate}
+Q71 (Grammaire) : a) \emph{el más alto de la clase}
+Q72 (Grammaire) : d) \emph{guapísimo}
+Q73 (Grammaire) : c) \emph{que}
+Q74 (Grammaire) : b) \emph{donde}
+Q75 (Grammaire) : a) Ici, on parle espagnol.
+Q76 (Grammaire) : b) On ne peut pas fumer.
+Q77 (Grammaire) : c) Je suis prêt.
+Q78 (Grammaire) : c) C'est un garçon intelligent.
+Q79 (Grammaire) : b) Le bruit me dérange.
+Q80 (Grammaire) : c) Les araignées me font peur.
+Q81 (Histoire et culture) : d) le bombardement d'une ville basque pendant la guerre civile
+Q82 (Histoire et culture) : a) peintures murales
+Q83 (Histoire et culture) : a) les nationalistes de Franco
+Q84 (Histoire et culture) : c) 1978
+Q85 (Histoire et culture) : d) la révolution mexicaine
+Q86 (Histoire et culture) : b) Fidel Castro
+Q87 (Histoire et culture) : a) 3 000 km
+Q88 (Histoire et culture) : c) la \emph{Retirada}
+Q89 (Histoire et culture) : b) andalou
+Q90 (Histoire et culture) : b) Gabriela Mistral
+Q91 (Histoire et culture) : a) \emph{calaveras} en sucre
+Q92 (Histoire et culture) : b) squelette élégant
+Q93 (Histoire et culture) : b) dans les Andes
+Q94 (Histoire et culture) : a) le guarani
+Q95 (Histoire et culture) : d) 17
+Q96 (Histoire et culture) : b) une monarchie parlementaire
+Q1 B (Raconter au passé) : d) \emph{viajó}
+Q2 B (Raconter au passé) : a) \emph{visitamos}
+Q3 B (Raconter au passé) : c) \emph{bebió}
+Q4 B (Raconter au passé) : b) \emph{salimos}
+Q5 B (Raconter au passé) : a) \emph{tuve}
+Q6 B (Raconter au passé) : d) \emph{estuvimos}
+Q7 B (Raconter au passé) : a) \emph{era}
+Q8 B (Raconter au passé) : b) \emph{ibas}
+Q9 B (Raconter au passé) : d) \emph{llegó}
+Q10 B (Raconter au passé) : d) \emph{cocinaba}
+Q11 B (Raconter au passé) : b) avant-hier
+Q12 B (Raconter au passé) : c) la semaine dernière
+Q13 B (Raconter au passé) : a) ensuite
+Q14 B (Raconter au passé) : c) pendant que
+Q15 B (Raconter au passé) : d) L'été dernier, j'ai voyagé au Pérou.
+Q16 B (Raconter au passé) : a) Mes grands-parents vivaient dans un village.
+Q17 B (Projets et avenir) : c) \emph{vivirá}
+Q18 B (Projets et avenir) : c) \emph{viajaremos}
+Q19 B (Projets et avenir) : d) \emph{podrá}
+Q20 B (Projets et avenir) : d) \emph{saldremos}
+Q21 B (Projets et avenir) : a) \emph{tendría}
+Q22 B (Projets et avenir) : a) \emph{viviríamos}
+Q23 B (Projets et avenir) : d) l'infirmière
+Q24 B (Projets et avenir) : d) le cuisinier
+Q25 B (Projets et avenir) : a) Je compte étudier la médecine.
+Q26 B (Projets et avenir) : d) Je veux être professeure.
+Q27 B (Projets et avenir) : b) dans un mois
+Q28 B (Projets et avenir) : d) demain matin
+Q29 B (Projets et avenir) : a) \emph{Vamos a salir a las ocho.}
+Q30 B (Projets et avenir) : a) \emph{¿Podrías ayudarme?}
+Q31 B (Projets et avenir) : a) \emph{quedaremos}
+Q32 B (Projets et avenir) : b) \emph{aprobarás}
+Q33 B (Médias, technologies et réseaux) : d) l'écran
+Q34 B (Médias, technologies et réseaux) : a) le mot de passe
+Q35 B (Médias, technologies et réseaux) : d) On m'a identifié sur une photo.
+Q36 B (Médias, technologies et réseaux) : c) Je t'envoie le lien.
+Q37 B (Médias, technologies et réseaux) : d) le journal télévisé
+Q38 B (Médias, technologies et réseaux) : c) la publicité
+Q39 B (Médias, technologies et réseaux) : b) dire qu'on n'est pas d'accord
+Q40 B (Médias, technologies et réseaux) : a) donner son avis
+Q41 B (Médias, technologies et réseaux) : d) dangereux
+Q42 B (Médias, technologies et réseaux) : b) utile
+Q43 B (Médias, technologies et réseaux) : a) \emph{Lleva tres años estudiando español.}
+Q44 B (Médias, technologies et réseaux) : c) \emph{Tengo móvil desde 2023.}
+Q45 B (Médias, technologies et réseaux) : d) \emph{borrar}
+Q46 B (Médias, technologies et réseaux) : a) \emph{buscar en internet}
+Q47 B (Médias, technologies et réseaux) : a) le film
+Q48 B (Médias, technologies et réseaux) : c) la chanson
+Q49 B (Environnement et société) : c) recycler
+Q50 B (Environnement et société) : b) les déchets
+Q51 B (Environnement et société) : a) Ne jette pas de déchets par terre.
+Q52 B (Environnement et société) : c) Je trie le verre et le papier.
+Q53 B (Environnement et société) : d) la rivière
+Q54 B (Environnement et société) : c) une espèce menacée
+Q55 B (Environnement et société) : b) le bénévole
+Q56 B (Environnement et société) : c) la pauvreté
+Q57 B (Environnement et société) : d) la personne qui arrive dans un pays
+Q58 B (Environnement et société) : b) chercher une vie meilleure
+Q59 B (Environnement et société) : b) \emph{reciclemos}
+Q60 B (Environnement et société) : b) \emph{estudie}
+Q61 B (Environnement et société) : a) \emph{para}
+Q62 B (Environnement et société) : b) \emph{por}
+Q63 B (Environnement et société) : c) Il y a de moins en moins d'arbres.
+Q64 B (Environnement et société) : a) Les jeunes manifestent pour le climat.
+Q65 B (Grammaire) : c) \emph{Suelo levantarme temprano.}
+Q66 B (Grammaire) : a) \emph{Ha dejado de fumar.}
+Q67 B (Grammaire) : b) \emph{¡No hables!}
+Q68 B (Grammaire) : a) \emph{Pase, señor.}
+Q69 B (Grammaire) : d) \emph{quiero verlo}
+Q70 B (Grammaire) : a) \emph{dáselo}
+Q71 B (Grammaire) : d) \emph{la menos cara}
+Q72 B (Grammaire) : d) \emph{facilísimo}
+Q73 B (Grammaire) : b) \emph{quien}
+Q74 B (Grammaire) : a) \emph{que}
+Q75 B (Grammaire) : a) Vélos à vendre.
+Q76 B (Grammaire) : b) Comment dit-on « ordinateur » en espagnol ?
+Q77 B (Grammaire) : c) Le film est ennuyeux.
+Q78 B (Grammaire) : b) Je m'ennuie.
+Q79 B (Grammaire) : a) Je n'ai pas envie de sortir.
+Q80 B (Grammaire) : c) L'histoire m'intéresse.
+Q81 B (Histoire et culture) : b) des autoportraits
+Q82 B (Histoire et culture) : b) l'exécution de civils espagnols par les soldats de Napoléon
+Q83 B (Histoire et culture) : a) Juan Carlos Ier
+Q84 B (Histoire et culture) : c) partir en exil
+Q85 B (Histoire et culture) : d) argentine
+Q86 B (Histoire et culture) : c) 1973
+Q87 B (Histoire et culture) : c) un mélange d'espagnol et d'anglais
+Q88 B (Histoire et culture) : c) les \emph{Latinos}
+Q89 B (Histoire et culture) : a) Gabriel García Márquez
+Q90 B (Histoire et culture) : d) argentin
+Q91 B (Histoire et culture) : c) un serpent
+Q92 B (Histoire et culture) : a) le \emph{cempasúchil}
+Q93 B (Histoire et culture) : c) du Chili et de l'Argentine
+Q94 B (Histoire et culture) : a) nahuatl, la langue des Aztèques
+Q95 B (Histoire et culture) : a) \emph{las Cortes Generales}
+Q96 B (Histoire et culture) : c) l'occitan aranais
+Q1 C (Raconter au passé) : d) \emph{cantasteis}
+Q2 C (Raconter au passé) : d) \emph{bailaron}
+Q3 C (Raconter au passé) : a) \emph{escribisteis}
+Q4 C (Raconter au passé) : a) \emph{aprendieron}
+Q5 C (Raconter au passé) : b) \emph{fue}
+Q6 C (Raconter au passé) : c) \emph{pudiste}
+Q7 C (Raconter au passé) : a) \emph{tenían}
+Q8 C (Raconter au passé) : c) \emph{estudiabais}
+Q9 C (Raconter au passé) : a) \emph{ganamos}
+Q10 C (Raconter au passé) : b) \emph{tomaba}
+Q11 C (Raconter au passé) : d) il y a deux ans
+Q12 C (Raconter au passé) : a) l'an dernier
+Q13 C (Raconter au passé) : d) au début
+Q14 C (Raconter au passé) : c) de nouveau
+Q15 C (Raconter au passé) : b) Qu'as-tu fait ce week-end ?
+Q16 C (Raconter au passé) : b) Je n'ai pas pu venir parce que j'étais malade.
+Q17 C (Projets et avenir) : b) \emph{estudiaréis}
+Q18 C (Projets et avenir) : a) \emph{trabajarán}
+Q19 C (Projets et avenir) : b) \emph{diré}
+Q20 C (Projets et avenir) : c) \emph{vendrán}
+Q21 C (Projets et avenir) : b) \emph{haría}
+Q22 C (Projets et avenir) : a) \emph{querría}
+Q23 C (Projets et avenir) : c) le serveur
+Q24 C (Projets et avenir) : c) le maçon
+Q25 C (Projets et avenir) : a) L'année prochaine, j'irai au lycée.
+Q26 C (Projets et avenir) : d) Mon rêve est de voyager dans le monde entier.
+Q27 C (Projets et avenir) : c) un jour
+Q28 C (Projets et avenir) : c) à l'avenir
+Q29 C (Projets et avenir) : b) \emph{Estarán contentos.}
+Q30 C (Projets et avenir) : c) \emph{Haré los deberes esta noche.}
+Q31 C (Projets et avenir) : c) \emph{llegue}
+Q32 C (Projets et avenir) : d) \emph{ahorro}
+Q33 C (Médias, technologies et réseaux) : c) télécharger
+Q34 C (Médias, technologies et réseaux) : a) la souris
+Q35 C (Médias, technologies et réseaux) : d) J'aime ta publication.
+Q36 C (Médias, technologies et réseaux) : a) Je n'ai pas de réseau.
+Q37 C (Médias, technologies et réseaux) : a) la chaîne de télévision
+Q38 C (Médias, technologies et réseaux) : d) la station de radio
+Q39 C (Médias, technologies et réseaux) : d) présenter deux aspects
+Q40 C (Médias, technologies et réseaux) : a) dire à quelqu'un qu'il a raison
+Q41 C (Médias, technologies et réseaux) : c) le cyberharcèlement
+Q42 C (Médias, technologies et réseaux) : d) l'addiction aux écrans
+Q43 C (Médias, technologies et réseaux) : c) \emph{¿Cuánto tiempo hace que estás aquí?}
+Q44 C (Médias, technologies et réseaux) : b) \emph{Llevamos diez minutos hablando.}
+Q45 C (Médias, technologies et réseaux) : b) \emph{llamar a alguien}
+Q46 C (Médias, technologies et réseaux) : a) \emph{conectarse}
+Q47 C (Médias, technologies et réseaux) : d) le court-métrage
+Q48 C (Médias, technologies et réseaux) : b) le personnage
+Q49 C (Environnement et société) : c) le réchauffement climatique
+Q50 C (Environnement et société) : b) la sécheresse
+Q51 C (Environnement et société) : b) Je vais au collège à vélo pour ne pas polluer.
+Q52 C (Environnement et société) : a) Évite les sacs en plastique.
+Q53 C (Environnement et société) : c) le récif corallien
+Q54 C (Environnement et société) : d) la tortue marine
+Q55 C (Environnement et société) : c) une ONG (organisation non gouvernementale)
+Q56 C (Environnement et société) : c) la discrimination
+Q57 C (Environnement et société) : d) l'exil
+Q58 C (Environnement et société) : b) le mur
+Q59 C (Environnement et société) : b) \emph{hagas}
+Q60 C (Environnement et société) : c) \emph{haga}
+Q61 C (Environnement et société) : c) \emph{por}
+Q62 C (Environnement et société) : c) \emph{para}
+Q63 C (Environnement et société) : a) Le niveau de la mer monte.
+Q64 C (Environnement et société) : d) Beaucoup d'animaux disparaissent.
+Q65 C (Grammaire) : b) \emph{Acabamos de llegar.}
+Q66 C (Grammaire) : c) \emph{¿Sueles leer por la noche?}
+Q67 C (Grammaire) : a) \emph{¡Ven aquí!}
+Q68 C (Grammaire) : c) \emph{¡No toquéis!}
+Q69 C (Grammaire) : a) \emph{estoy haciéndolo}
+Q70 C (Grammaire) : d) \emph{no lo hagas}
+Q71 C (Grammaire) : c) \emph{el mejor jugador}
+Q72 C (Grammaire) : b) \emph{la peor idea}
+Q73 C (Grammaire) : b) \emph{cuyo}
+Q74 C (Grammaire) : a) \emph{quienes}
+Q75 C (Grammaire) : a) On mange très bien dans ce restaurant.
+Q76 C (Grammaire) : d) On cherche un serveur.
+Q77 C (Grammaire) : a) Il est méchant.
+Q78 C (Grammaire) : d) Il est malade.
+Q79 C (Grammaire) : c) Il adore danser.
+Q80 C (Grammaire) : d) L'avenir nous inquiète.
+Q81 C (Histoire et culture) : d) aux formes très rondes
+Q82 C (Histoire et culture) : d) Salvador Dalí
+Q83 C (Histoire et culture) : c) les Jeux olympiques
+Q84 C (Histoire et culture) : b) l'Exposition universelle
+Q85 C (Histoire et culture) : b) leurs enfants disparus pendant la dictature
+Q86 C (Histoire et culture) : b) Emiliano Zapata
+Q87 C (Histoire et culture) : a) le Mexique et les États-Unis
+Q88 C (Histoire et culture) : d) sur des radeaux
+Q89 C (Histoire et culture) : a) des géants
+Q90 C (Histoire et culture) : c) Sancho Panza
+Q91 C (Histoire et culture) : a) un objet rempli de bonbons qu'on casse
+Q92 C (Histoire et culture) : d) 16 septembre
+Q93 C (Histoire et culture) : a) du nahuatl
+Q94 C (Histoire et culture) : a) mayas du Guatemala
+Q95 C (Histoire et culture) : b) \emph{Euskadi}
+Q96 C (Histoire et culture) : a) l'euro
+Q1 D (Raconter au passé) : a) \emph{llegué}
+Q2 D (Raconter au passé) : c) \emph{empecé}
+Q3 D (Raconter au passé) : b) \emph{leyó}
+Q4 D (Raconter au passé) : c) \emph{abrí}
+Q5 D (Raconter au passé) : c) \emph{dijeron}
+Q6 D (Raconter au passé) : c) \emph{vine}
+Q7 D (Raconter au passé) : b) \emph{veía}
+Q8 D (Raconter au passé) : d) \emph{comía}
+Q9 D (Raconter au passé) : a) \emph{compró}
+Q10 D (Raconter au passé) : b) \emph{jugaban}
+Q11 D (Raconter au passé) : a) quand j'étais petit
+Q12 D (Raconter au passé) : b) ce jour-là
+Q13 D (Raconter au passé) : d) enfin
+Q14 D (Raconter au passé) : d) dès que je suis arrivé
+Q15 D (Raconter au passé) : b) Je suis né en 2012.
+Q16 D (Raconter au passé) : c) J'étudie l'espagnol depuis trois ans.
+Q17 D (Projets et avenir) : b) \emph{seré}
+Q18 D (Projets et avenir) : d) \emph{iremos}
+Q19 D (Projets et avenir) : c) \emph{pondrá}
+Q20 D (Projets et avenir) : d) \emph{sabréis}
+Q21 D (Projets et avenir) : b) \emph{irían}
+Q22 D (Projets et avenir) : d) \emph{seríais}
+Q23 D (Projets et avenir) : b) la journaliste
+Q24 D (Projets et avenir) : d) l'ingénieur
+Q25 D (Projets et avenir) : b) Dans dix ans, j'aurai une maison.
+Q26 D (Projets et avenir) : a) Je ne sais pas ce que je ferai après.
+Q27 D (Projets et avenir) : b) bientôt
+Q28 D (Projets et avenir) : d) l'été prochain
+Q29 D (Projets et avenir) : c) \emph{Yo que tú, dormiría.}
+Q30 D (Projets et avenir) : c) \emph{Algún día seré médico.}
+Q31 D (Projets et avenir) : c) \emph{llegue}
+Q32 D (Projets et avenir) : d) \emph{tendrás}
+Q33 D (Médias, technologies et réseaux) : d) le clavier
+Q34 D (Médias, technologies et réseaux) : c) publier une photo
+Q35 D (Médias, technologies et réseaux) : d) Je n'ai plus de batterie.
+Q36 D (Médias, technologies et réseaux) : a) Il faut protéger les données personnelles.
+Q37 D (Médias, technologies et réseaux) : c) les gros titres
+Q38 D (Médias, technologies et réseaux) : b) une fausse information
+Q39 D (Médias, technologies et réseaux) : d) demander l'avis de quelqu'un
+Q40 D (Médias, technologies et réseaux) : a) donner son avis
+Q41 D (Médias, technologies et réseaux) : a) être accro à son téléphone
+Q42 D (Médias, technologies et réseaux) : d) perdre son temps
+Q43 D (Médias, technologies et réseaux) : a) \emph{hace dos días}
+Q44 D (Médias, technologies et réseaux) : c) \emph{desde el lunes}
+Q45 D (Médias, technologies et réseaux) : d) \emph{guardar un archivo}
+Q46 D (Médias, technologies et réseaux) : a) \emph{imprimir}
+Q47 D (Médias, technologies et réseaux) : b) la bulle
+Q48 D (Médias, technologies et réseaux) : c) au premier plan
+Q49 D (Environnement et société) : c) le feu de forêt
+Q50 D (Environnement et société) : d) les énergies renouvelables
+Q51 D (Environnement et société) : a) Ferme le robinet.
+Q52 D (Environnement et société) : d) Il faut prendre soin de la planète.
+Q53 D (Environnement et société) : a) la baleine
+Q54 D (Environnement et société) : b) le désert
+Q55 D (Environnement et société) : a) aider les autres
+Q56 D (Environnement et société) : b) le racisme
+Q57 D (Environnement et société) : b) traverser la frontière
+Q58 D (Environnement et société) : b) manquer de sa famille
+Q59 D (Environnement et société) : d) \emph{lleguéis}
+Q60 D (Environnement et société) : a) \emph{sea}
+Q61 D (Environnement et société) : d) \emph{en}
+Q62 D (Environnement et société) : b) \emph{por}
+Q63 D (Environnement et société) : c) Il vaut mieux aller à pied qu'en voiture.
+Q64 D (Environnement et société) : c) Il faut consommer moins.
+Q65 D (Grammaire) : a) \emph{Vuelvo a leer el texto.}
+Q66 D (Grammaire) : b) \emph{Sigue trabajando.}
+Q67 D (Grammaire) : c) \emph{¡Di la verdad!}
+Q68 D (Grammaire) : b) \emph{Siéntese, señora.}
+Q69 D (Grammaire) : b) \emph{sentaos}
+Q70 D (Grammaire) : b) \emph{hay que comprarlo}
+Q71 D (Grammaire) : c) \emph{riquísimo}
+Q72 D (Grammaire) : b) \emph{la ciudad más poblada}
+Q73 D (Grammaire) : c) \emph{donde}
+Q74 D (Grammaire) : a) \emph{que}
+Q75 D (Grammaire) : a) En Espagne, on dîne tard.
+Q76 D (Grammaire) : d) On ne sait rien.
+Q77 D (Grammaire) : d) La pomme n'est pas mûre.
+Q78 D (Grammaire) : c) Il est riche.
+Q79 D (Grammaire) : d) Ça te dérange de fermer la porte ?
+Q80 D (Grammaire) : c) Je trouve ton frère sympathique.
+Q81 D (Histoire et culture) : d) au peuple, sur les murs des bâtiments publics
+Q82 D (Histoire et culture) : d) catalan
+Q83 D (Histoire et culture) : c) défendre la République espagnole
+Q84 D (Histoire et culture) : a) la Transition
+Q85 D (Histoire et culture) : a) 1910
+Q86 D (Histoire et culture) : c) XIXe siècle
+Q87 D (Histoire et culture) : d) en France, en Allemagne et en Suisse
+Q88 D (Histoire et culture) : c) l'espagnol
+Q89 D (Histoire et culture) : c) péruvien
+Q90 D (Histoire et culture) : b) chilienne
+Q91 D (Histoire et culture) : b) novembre
+Q92 D (Histoire et culture) : b) des autels avec des offrandes pour les défunts
+Q93 D (Histoire et culture) : a) en Bolivie et au Pérou
+Q94 D (Histoire et culture) : a) Taïnos des Caraïbes
+Q95 D (Histoire et culture) : a) Felipe VI
+Q96 D (Histoire et culture) : b) Majorque
