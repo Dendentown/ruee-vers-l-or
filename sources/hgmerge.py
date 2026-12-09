@@ -120,7 +120,7 @@ for t, (th, ty) in enumerate(order):
         n = s * H + t + 1
         im = Image.open(io.BytesIO(base64.b64decode(src.split(",", 1)[1]))) if kind == "b64" else Image.open(src)
         newimg[n] = recard(im, hexrgb(col[th]), hdr[k]); k += 1
-        newq.append([n, th, a, len(hints)]); hints.append(hint)
+        newq.append([n, th, a, len(hints)]); hints.append(re.sub(r"\\([#&%$_])", r"\1", hint))
 newq.sort()
 # dedupe hints
 uniq, idx = [], {}
