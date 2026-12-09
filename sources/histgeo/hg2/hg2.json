@@ -1,0 +1,64 @@
+{
+ "key": "hg2",
+ "var": "HG2",
+ "subject": "hg",
+ "label": "2nde",
+ "sub": "Histoire-géographie 2nde",
+ "img": "hg2",
+ "themes": [
+  [
+   "h1",
+   "Histoire · Le monde méditerranéen : empreintes de l'Antiquité et du Moyen Âge",
+   "Le monde méditerranéen : empreintes de l'Antiquité et du Moyen Âge",
+   "8A5A2B"
+  ],
+  [
+   "h2",
+   "Histoire · XVe-XVIe siècles : un nouveau rapport au monde, un temps de mutation intellectuelle",
+   "XVe-XVIe siècles : un nouveau rapport au monde, un temps de mutation intellectuelle",
+   "6A4C93"
+  ],
+  [
+   "h3",
+   "Histoire · L'État à l'époque moderne : France et Angleterre",
+   "L'État à l'époque moderne : France et Angleterre",
+   "C0503A"
+  ],
+  [
+   "h4",
+   "Histoire · Dynamiques et ruptures dans les sociétés des XVIIe et XVIIIe siècles",
+   "Dynamiques et ruptures dans les sociétés des XVIIe et XVIIIe siècles",
+   "B9770E"
+  ],
+  [
+   "g1",
+   "Géographie · Sociétés et environnements : des équilibres fragiles",
+   "Sociétés et environnements : des équilibres fragiles",
+   "C0392B"
+  ],
+  [
+   "g2",
+   "Géographie · Territoires, populations et développement : quels défis ?",
+   "Territoires, populations et développement : quels défis ?",
+   "2E7D6B"
+  ],
+  [
+   "g3",
+   "Géographie · Des mobilités généralisées",
+   "Des mobilités généralisées",
+   "1F6FA8"
+  ],
+  [
+   "g4",
+   "Géographie · L'Afrique australe : un espace en profonde mutation",
+   "L'Afrique australe : un espace en profonde mutation",
+   "117A65"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/hg2/build"
+ ],
+ "remove": [],
+ "before": "es5"
+}
