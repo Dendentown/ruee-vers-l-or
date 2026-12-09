@@ -84,6 +84,14 @@ tex = [r"""\documentclass{article}
 \usepackage{mathpazo}\usepackage{amsmath,amssymb}
 \usepackage[most]{tcolorbox}
 \pagestyle{empty}\setlength{\parindent}{0pt}
+\DeclareUnicodeCharacter{27F9}{\ensuremath{\Longrightarrow}}\DeclareUnicodeCharacter{21D2}{\ensuremath{\Rightarrow}}
+\DeclareUnicodeCharacter{2260}{\ensuremath{\neq}}\DeclareUnicodeCharacter{2264}{\ensuremath{\leqslant}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\geqslant}}\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}\DeclareUnicodeCharacter{2208}{\ensuremath{\in}}
+\DeclareUnicodeCharacter{2229}{\ensuremath{\cap}}\DeclareUnicodeCharacter{222A}{\ensuremath{\cup}}
+\DeclareUnicodeCharacter{221A}{\ensuremath{\surd}}\DeclareUnicodeCharacter{27C2}{\ensuremath{\perp}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}\DeclareUnicodeCharacter{221E}{\ensuremath{\infty}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
 """]
 for th, (lab, col) in THEMES.items():
     tex.append(rf"\definecolor{{c{th}}}{{HTML}}{{{col}}}")

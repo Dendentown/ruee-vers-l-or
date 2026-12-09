@@ -1,0 +1,240 @@
+Q97 (Algèbre) : a) explicite
+Q98 (Algèbre) : b) par récurrence
+Q99 (Algèbre) : d) arithmétique
+Q100 (Algèbre) : d) géométrique de raison 1,02
+Q101 (Algèbre) : d) la forme canonique
+Q102 (Algèbre) : c) la forme factorisée
+Q103 (Analyse) : d) $5$
+Q104 (Analyse) : d) $12$
+Q105 (Analyse) : c) $25{,}1$
+Q106 (Analyse) : d) $8{,}0006$
+Q107 (Analyse) : a) $-\dfrac{4}{x^{5}}$
+Q108 (Analyse) : b) $8(4x + 3)^{1}$
+Q109 (Analyse) : c) la vitesse instantanée
+Q110 (Analyse) : c) le coût marginal
+Q111 (Analyse) : d) $f'(a) = 0$
+Q112 (Analyse) : c) non (exemple : $x^3$ en 0)
+Q113 (Analyse) : b) $f' = f$ et $f(0) = 1$
+Q114 (Analyse) : d) $1$
+Q115 (Analyse) : d) $-8e^{-2t}$
+Q116 (Analyse) : b) $12e^{3t}$
+Q117 (Analyse) : a) décroissante
+Q118 (Analyse) : d) croissante
+Q119 (Analyse) : b) $2\pi$
+Q120 (Analyse) : b) $1$
+Q121 (Géométrie) : d) $15$
+Q122 (Géométrie) : b) négatif
+Q123 (Géométrie) : b) le cercle de diamètre [AB]
+Q124 (Géométrie) : a) $(2\,;\,-1)$ et $3$
+Q125 (Géométrie) : b) $(-1\,;\,-1)$
+Q126 (Géométrie) : c) $(-1\,;\,3)$
+Q127 (Probabilités et statistiques) : a) $\dfrac{1}{16}$
+Q128 (Probabilités et statistiques) : d) $\dfrac{1}{64}$
+Q129 (Probabilités et statistiques) : a) $5{,}7$
+Q130 (Probabilités et statistiques) : b) $2{,}4$
+Q131 (Probabilités et statistiques) : d) König-Huygens
+Q132 (Probabilités et statistiques) : d) $9$
+Q133 (Probabilités et statistiques) : d) $3{,}14$
+Q134 (Probabilités et statistiques) : b) le nombre de points augmente
+Q135 (Vocabulaire ensembliste et logique) : d) suffisante mais pas nécessaire
+Q136 (Vocabulaire ensembliste et logique) : a) suffisante
+Q137 (Vocabulaire ensembliste et logique) : b) une identité (vraie pour tout $x$)
+Q138 (Vocabulaire ensembliste et logique) : b) une équation
+Q139 (Vocabulaire ensembliste et logique) : c) « au moins un élève n'a pas réussi »
+Q140 (Vocabulaire ensembliste et logique) : d) « pour tout réel $x$, $x^2 \geqslant 0$ »
+Q141 (Algorithmique et programmation) : d) \texttt{[0, 1, 4, 9]}
+Q142 (Algorithmique et programmation) : c) \texttt{[1, 3, 5]}
+Q143 (Algorithmique et programmation) : d) $8$
+Q144 (Algorithmique et programmation) : a) $7$
+Q145 (Algorithmique et programmation) : b) $3$
+Q146 (Algorithmique et programmation) : a) $6$
+Q147 (Automatismes) : b) $-40\,\%$
+Q148 (Automatismes) : d) $200\text{ €}$
+Q149 (Automatismes) : a) $9{,}09\,\%$
+Q150 (Automatismes) : d) $37{,}5\,\%$
+Q151 (Automatismes) : d) négative entre $-3$ et $0$
+Q152 (Automatismes) : c) négative entre $-2$ et $1$
+Q153 (Automatismes) : b) $2$
+Q154 (Automatismes) : d) $-3$
+Q155 (Automatismes) : d) $P_F(S)$
+Q156 (Automatismes) : d) $0{,}18$
+Q97 B (Algèbre) : c) calculer les termes précédents un par un
+Q98 B (Algèbre) : b) $24$
+Q99 B (Algèbre) : c) alignés
+Q100 B (Algèbre) : b) $0$
+Q101 B (Algèbre) : c) la forme développée
+Q102 B (Algèbre) : c) $1$, atteint en $x = 3$
+Q103 B (Analyse) : a) $6$
+Q104 B (Analyse) : c) $1$
+Q105 B (Analyse) : a) $7{,}0071$
+Q106 B (Analyse) : b) $81{,}18$
+Q107 B (Analyse) : a) $-\dfrac{2}{(2x + 1)^2}$
+Q108 B (Analyse) : d) $12(3x + 2)^{3}$
+Q109 B (Analyse) : c) $2$
+Q110 B (Analyse) : b) $f'(a) = 0$
+Q111 B (Analyse) : a) un maximum local
+Q112 B (Analyse) : b) le signe de $f(x) - g(x)$
+Q113 B (Analyse) : c) $2{,}718$
+Q114 B (Analyse) : c) $1$
+Q115 B (Analyse) : b) $8e^{2t}$
+Q116 B (Analyse) : c) $-3e^{-1t}$
+Q117 B (Analyse) : d) $e^3$
+Q118 B (Analyse) : a) une croissance exponentielle
+Q119 B (Analyse) : a) le même point image
+Q120 B (Analyse) : c) paire et $2\pi$-périodique
+Q121 B (Géométrie) : d) $\vec{u} \cdot \vec{v} + \vec{u} \cdot \vec{w}$
+Q122 B (Géométrie) : b) $\|\vec{u}\|^2 - 2\vec{u} \cdot \vec{v} + \|\vec{v}\|^2$
+Q123 B (Géométrie) : a) de centre O et de rayon 5
+Q124 B (Géométrie) : c) $(x - 2)^2 + y^2 = 4$
+Q125 B (Géométrie) : b) $(-2{,}5\,;\,-2{,}5)$
+Q126 B (Géométrie) : b) $(-2\,;\,3)$
+Q127 B (Probabilités et statistiques) : a) $\dfrac{175}{256}$
+Q128 B (Probabilités et statistiques) : b) $\dfrac{1}{256}$
+Q129 B (Probabilités et statistiques) : b) $7{,}8$
+Q130 B (Probabilités et statistiques) : a) $12$
+Q131 B (Probabilités et statistiques) : d) $4$
+Q132 B (Probabilités et statistiques) : b) l'espérance du gain est nulle
+Q133 B (Probabilités et statistiques) : d) $y \leqslant x^2$
+Q134 B (Probabilités et statistiques) : a) $x^2 + y^2 \leqslant 1$
+Q135 B (Vocabulaire ensembliste et logique) : c) nécessaire mais pas suffisante
+Q136 B (Vocabulaire ensembliste et logique) : b) nécessaire et suffisante
+Q137 B (Vocabulaire ensembliste et logique) : a) un paramètre
+Q138 B (Vocabulaire ensembliste et logique) : d) une inconnue
+Q139 B (Vocabulaire ensembliste et logique) : a) « il existe $n$ tel que $u_n \leqslant 0$ »
+Q140 B (Vocabulaire ensembliste et logique) : b) « aucun triangle n'est rectangle »
+Q141 B (Algorithmique et programmation) : d) \texttt{[3, 5, 8]}
+Q142 B (Algorithmique et programmation) : d) $4$
+Q143 B (Algorithmique et programmation) : b) $12$
+Q144 B (Algorithmique et programmation) : c) la somme des éléments de L
+Q145 B (Algorithmique et programmation) : a) $4$
+Q146 B (Algorithmique et programmation) : c) $4$
+Q147 B (Automatismes) : d) $+20\,\%$
+Q148 B (Automatismes) : a) $+50\,\%$
+Q149 B (Automatismes) : c) $16{,}67\,\%$
+Q150 B (Automatismes) : c) $25\,\%$
+Q151 B (Automatismes) : d) positive entre $-1$ et $0$
+Q152 B (Automatismes) : d) négative entre $3$ et $4$
+Q153 B (Automatismes) : a) $-3$
+Q154 B (Automatismes) : a) $3$
+Q155 B (Automatismes) : d) $\dfrac{1}{4}$
+Q156 B (Automatismes) : d) $0{,}1$
+Q97 C (Algèbre) : a) $n^2$ carrés
+Q98 C (Algèbre) : d) $F_{n+2} = F_{n+1} + F_n$
+Q99 C (Algèbre) : b) $+\infty$
+Q100 C (Algèbre) : d) n'a pas de limite
+Q101 C (Algèbre) : a) $4$, atteint en $x = -1$
+Q102 C (Algèbre) : a) $1$ et $-2$
+Q103 C (Analyse) : a) $-7$
+Q104 C (Analyse) : b) $13$
+Q105 C (Analyse) : d) $64{,}32$
+Q106 C (Analyse) : a) $49{,}28$
+Q107 C (Analyse) : d) $\dfrac{2}{(x + 4)^2}$
+Q108 C (Analyse) : c) $\dfrac{-3}{(x + 2)^2}$
+Q109 C (Analyse) : d) non
+Q110 C (Analyse) : c) non (pointe en 0)
+Q111 C (Analyse) : b) la courbe de $f$ est au-dessus de celle de $g$
+Q112 C (Analyse) : a) strictement croissante
+Q113 C (Analyse) : d) $e^3$
+Q114 C (Analyse) : b) $e$
+Q115 C (Analyse) : a) $-2e^{-2t}$
+Q116 C (Analyse) : c) $1{,}5e^{0{,}5t}$
+Q117 C (Analyse) : d) une décroissance exponentielle
+Q118 C (Analyse) : a) $1\,000$
+Q119 C (Analyse) : a) impaire et $2\pi$-périodique
+Q120 C (Analyse) : c) $(-1\,;\,0)$
+Q121 C (Géométrie) : c) $\|\vec{u}\|^2$
+Q122 C (Géométrie) : b) $2(\vec{u} \cdot \vec{v})$
+Q123 C (Géométrie) : a) oui
+Q124 C (Géométrie) : c) $(x - 1)^2 + (y - 3)^2 = 4$
+Q125 C (Géométrie) : d) $(1\,;\,0)$
+Q126 C (Géométrie) : c) $(-4\,;\,3)$
+Q127 C (Probabilités et statistiques) : b) $\dfrac{671}{1296}$
+Q128 C (Probabilités et statistiques) : c) $\dfrac{5}{9}$
+Q129 C (Probabilités et statistiques) : d) $1{,}2$
+Q130 C (Probabilités et statistiques) : b) $7$
+Q131 C (Probabilités et statistiques) : b) $-1$ €
+Q132 C (Probabilités et statistiques) : b) $1$ €
+Q133 C (Probabilités et statistiques) : a) $\dfrac{\pi}{4}$
+Q134 C (Probabilités et statistiques) : b) \texttt{x, y = random(), random()}
+Q135 C (Vocabulaire ensembliste et logique) : c) suffisante
+Q136 C (Vocabulaire ensembliste et logique) : a) nécessaire
+Q137 C (Vocabulaire ensembliste et logique) : c) une variable
+Q138 C (Vocabulaire ensembliste et logique) : a) une identité
+Q139 C (Vocabulaire ensembliste et logique) : b) « il existe $x$ tel que $f(x) < 0$ »
+Q140 C (Vocabulaire ensembliste et logique) : a) un contre-exemple
+Q141 C (Algorithmique et programmation) : d) \texttt{[0, 3, 6, 9]}
+Q142 C (Algorithmique et programmation) : a) \texttt{L = []}
+Q143 C (Algorithmique et programmation) : d) \texttt{[3, 9, 4]}
+Q144 C (Algorithmique et programmation) : d) $n - 1$
+Q145 C (Algorithmique et programmation) : b) $3$
+Q146 C (Algorithmique et programmation) : a) $5$
+Q147 C (Automatismes) : a) $80\text{ €}$
+Q148 C (Automatismes) : b) $+12\,\%$
+Q149 C (Automatismes) : c) $33{,}33\,\%$
+Q150 C (Automatismes) : b) $100\,\%$
+Q151 C (Automatismes) : a) positive entre $-3$ et $5$
+Q152 C (Automatismes) : c) positive entre $-5$ et $1$
+Q153 C (Automatismes) : b) $-1$
+Q154 C (Automatismes) : b) $-3$
+Q155 C (Automatismes) : a) $0{,}25$
+Q156 C (Automatismes) : c) non
+Q97 D (Algèbre) : d) $13$
+Q98 D (Algèbre) : c) $3$
+Q99 D (Algèbre) : c) $3$
+Q100 D (Algèbre) : c) une croissance linéaire
+Q101 D (Algèbre) : a) $-(x - 2)(x - 5)$
+Q102 D (Algèbre) : d) $1$
+Q103 D (Analyse) : c) $12$
+Q104 D (Analyse) : a) $-5$
+Q105 D (Analyse) : c) $25{,}2$
+Q106 D (Analyse) : a) $7{,}0143$
+Q107 D (Analyse) : a) $9(3x + 0)^{2}$
+Q108 D (Analyse) : c) $\dfrac{1}{(x + 5)^2}$
+Q109 D (Analyse) : d) décroissante
+Q110 D (Analyse) : d) $\dfrac{f(a + h) - f(a)}{h}$
+Q111 D (Analyse) : a) constante
+Q112 D (Analyse) : a) $g(x) = e^x - x - 1$
+Q113 D (Analyse) : b) strictement positif
+Q114 D (Analyse) : c) $e^{2x}$
+Q115 D (Analyse) : a) $2e^{2t}$
+Q116 D (Analyse) : c) $3e^{3t}$
+Q117 D (Analyse) : a) l'axe des abscisses
+Q118 D (Analyse) : b) strictement croissante sur $\mathbb{R}$
+Q119 D (Analyse) : d) $(0\,;\,1)$
+Q120 D (Analyse) : a) $\dfrac{1}{2}$
+Q121 D (Géométrie) : d) égaux
+Q122 D (Géométrie) : c) $5$
+Q123 D (Géométrie) : b) le milieu de [AB]
+Q124 D (Géométrie) : b) rectangle en M
+Q125 D (Géométrie) : b) $(-2\,;\,1)$
+Q126 D (Géométrie) : a) $(3\,;\,0)$
+Q127 D (Probabilités et statistiques) : b) $\dfrac{98}{125}$
+Q128 D (Probabilités et statistiques) : c) $\dfrac{16}{625}$
+Q129 D (Probabilités et statistiques) : b) $8{,}5$
+Q130 D (Probabilités et statistiques) : a) $3{,}3333$
+Q131 D (Probabilités et statistiques) : c) la dispersion de X autour de son espérance
+Q132 D (Probabilités et statistiques) : c) $a^2 V(X)$
+Q133 D (Probabilités et statistiques) : a) le hasard et un grand nombre d'essais
+Q134 D (Probabilités et statistiques) : d) $0{,}33$
+Q135 D (Vocabulaire ensembliste et logique) : c) une équivalence
+Q136 D (Vocabulaire ensembliste et logique) : c) nécessaire (mais il faut aussi la nationalité…)
+Q137 D (Vocabulaire ensembliste et logique) : b) trouver toutes les valeurs de l'inconnue qui la vérifient
+Q138 D (Vocabulaire ensembliste et logique) : c) universelle
+Q139 D (Vocabulaire ensembliste et logique) : c) « non Q ⟹ non P »
+Q140 D (Vocabulaire ensembliste et logique) : d) si $n$ est impair, alors $n^2$ est impair
+Q141 D (Algorithmique et programmation) : c) \texttt{[1, 2]}
+Q142 D (Algorithmique et programmation) : a) plusieurs valeurs dans une seule variable
+Q143 D (Algorithmique et programmation) : d) affiche les indices 0, 1, …, len(L) - 1
+Q144 D (Algorithmique et programmation) : a) le plus grand élément rencontré jusque-là
+Q145 D (Algorithmique et programmation) : a) $3$
+Q146 D (Algorithmique et programmation) : d) $6$
+Q147 D (Automatismes) : d) $+50\,\%$
+Q148 D (Automatismes) : a) $+20\,\%$
+Q149 D (Automatismes) : c) $33{,}33\,\%$
+Q150 D (Automatismes) : d) $150\,\%$
+Q151 D (Automatismes) : c) positive entre $-4$ et $2$
+Q152 D (Automatismes) : b) positive entre $-2$ et $4$
+Q153 D (Automatismes) : b) $2$
+Q154 D (Automatismes) : a) $2$
+Q155 D (Automatismes) : d) $P_A(B)$
+Q156 D (Automatismes) : b) $P(A) \times P_A(B)$
