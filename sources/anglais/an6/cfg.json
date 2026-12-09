@@ -1,0 +1,58 @@
+{
+ "key": "an6",
+ "var": "AN6",
+ "subject": "ang",
+ "label": "6ème",
+ "sub": "Anglais 6ème",
+ "img": "an6",
+ "themes": [
+  [
+   "a1",
+   "Personnes et personnages",
+   "Personnes et personnages",
+   "C0392B"
+  ],
+  [
+   "a2",
+   "Le quotidien : vivre, jouer, apprendre",
+   "Le quotidien : vivre, jouer, apprendre",
+   "D35400"
+  ],
+  [
+   "a3",
+   "Pays et paysages",
+   "Pays et paysages",
+   "1E8449"
+  ],
+  [
+   "a4",
+   "Imaginaire, contes et légendes",
+   "Imaginaire, contes et légendes",
+   "8E44AD"
+  ],
+  [
+   "a5",
+   "Arts et expression des sentiments",
+   "Arts et expression des sentiments",
+   "1F6FA8"
+  ],
+  [
+   "gra",
+   "Grammaire",
+   "Grammaire",
+   "34495E"
+  ],
+  [
+   "pho",
+   "Phonologie",
+   "Phonologie",
+   "6A4C93"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/an6/build"
+ ],
+ "remove": [],
+ "before": null
+}

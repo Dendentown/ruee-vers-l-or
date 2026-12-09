@@ -84,6 +84,12 @@ tex = [r"""\documentclass{article}
 \usepackage{mathpazo}\usepackage{amsmath,amssymb}
 \usepackage[most]{tcolorbox}
 \pagestyle{empty}\setlength{\parindent}{0pt}
+\usepackage[safe]{tipa}
+\DeclareUnicodeCharacter{026A}{\textsci}\DeclareUnicodeCharacter{0259}{\textschwa}\DeclareUnicodeCharacter{03B8}{\texttheta}
+\DeclareUnicodeCharacter{00F0}{\textipa{D}}\DeclareUnicodeCharacter{0283}{\textesh}\DeclareUnicodeCharacter{0292}{\textyogh}
+\DeclareUnicodeCharacter{00E6}{\ae}\DeclareUnicodeCharacter{028C}{\textturnv}\DeclareUnicodeCharacter{02D0}{\textlengthmark}
+\DeclareUnicodeCharacter{0254}{\textopeno}\DeclareUnicodeCharacter{028A}{\textupsilon}\DeclareUnicodeCharacter{025C}{\textrevepsilon}
+\DeclareUnicodeCharacter{014B}{\textipa{N}}\DeclareUnicodeCharacter{0251}{\textscripta}\DeclareUnicodeCharacter{02C8}{\textprimstress}
 \DeclareUnicodeCharacter{27F9}{\ensuremath{\Longrightarrow}}\DeclareUnicodeCharacter{21D2}{\ensuremath{\Rightarrow}}
 \DeclareUnicodeCharacter{2260}{\ensuremath{\neq}}\DeclareUnicodeCharacter{2264}{\ensuremath{\leqslant}}
 \DeclareUnicodeCharacter{2265}{\ensuremath{\geqslant}}\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
