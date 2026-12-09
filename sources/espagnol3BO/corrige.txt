@@ -1,0 +1,144 @@
+Q97 (À la rencontre de l'autre) : a) le moment où l'on reste à table à discuter après le repas
+Q98 (À la rencontre de l'autre) : b) l'amitié
+Q99 (À la rencontre de l'autre) : d) tomber amoureux de
+Q100 (À la rencontre de l'autre) : d) la petite amie, la fiancée
+Q101 (Travailler hier, aujourd'hui, demain) : d) la grève
+Q102 (Travailler hier, aujourd'hui, demain) : c) le paysan
+Q103 (Travailler hier, aujourd'hui, demain) : d) le chômage
+Q104 (Travailler hier, aujourd'hui, demain) : d) l'entretien d'embauche
+Q105 (Travailler hier, aujourd'hui, demain) : c) le télétravail
+Q106 (Travailler hier, aujourd'hui, demain) : d) l'intelligence artificielle
+Q107 (Voyages et migrations) : a) regretter, manquer à quelqu'un
+Q108 (Voyages et migrations) : b) ma famille me manque
+Q109 (Voyages et migrations) : c) faire sa valise
+Q110 (Voyages et migrations) : c) les bagages
+Q111 (Langages et médias) : d) Quino
+Q112 (Langages et médias) : c) argentin
+Q113 (Formes de l'engagement) : b) l'ONG
+Q114 (Formes de l'engagement) : d) le bénévolat
+Q115 (1492, l'année « admirable » ?) : d) Grenade
+Q116 (1492, l'année « admirable » ?) : b) la première grammaire du castillan
+Q117 (1492, l'année « admirable » ?) : a) 12 octobre 1492
+Q118 (1492, l'année « admirable » ?) : d) la Pinta, la Niña et la Santa María
+Q119 (1492, l'année « admirable » ?) : b) l'Empire aztèque (Mexique)
+Q120 (1492, l'année « admirable » ?) : b) l'Empire inca
+Q121 (1492, l'année « admirable » ?) : d) la caravelle
+Q122 (1492, l'année « admirable » ?) : b) l'équipage
+Q123 (Grammaire) : b) \emph{tuviera}
+Q124 (Grammaire) : a) \emph{hablara}
+Q125 (Grammaire) : b) \emph{no sé dónde está}
+Q126 (Grammaire) : c) \emph{me pregunta si vengo}
+Q127 (Grammaire) : a) \emph{fue mi hermano quien llamó}
+Q128 (Grammaire) : d) \emph{es en Madrid donde vivo}
+Q129 (Grammaire) : a) \emph{el más alto de la clase}
+Q130 (Grammaire) : b) \emph{la mejor alumna}
+Q131 (Phonologie et orthographe) : d) \emph{habló}
+Q132 (Phonologie et orthographe) : d) \emph{comía}
+Q97 B (À la rencontre de l'autre) : d) vivre ensemble
+Q98 B (À la rencontre de l'autre) : b) partager
+Q99 B (À la rencontre de l'autre) : d) se marier avec
+Q100 B (À la rencontre de l'autre) : a) Diego Rivera
+Q101 B (Travailler hier, aujourd'hui, demain) : b) l'usine
+Q102 B (Travailler hier, aujourd'hui, demain) : b) l'ouvrier
+Q103 B (Travailler hier, aujourd'hui, demain) : c) le salaire
+Q104 B (Travailler hier, aujourd'hui, demain) : d) l'entreprise
+Q105 B (Travailler hier, aujourd'hui, demain) : d) entreprendre
+Q106 B (Travailler hier, aujourd'hui, demain) : c) des emplois liés à l'environnement
+Q107 B (Voyages et migrations) : d) l'exil
+Q108 B (Voyages et migrations) : a) le réfugié
+Q109 B (Voyages et migrations) : b) un billet aller-retour
+Q110 B (Voyages et migrations) : a) le souvenir
+Q111 B (Langages et médias) : b) la bulle
+Q112 B (Langages et médias) : d) la vignette, le dessin
+Q113 B (Formes de l'engagement) : a) collecter des fonds
+Q114 B (Formes de l'engagement) : d) lutter contre la pauvreté
+Q115 B (1492, l'année « admirable » ?) : d) des juifs
+Q116 B (1492, l'année « admirable » ?) : c) al-Ándalus
+Q117 B (1492, l'année « admirable » ?) : b) aux Indes (en Asie)
+Q118 B (1492, l'année « admirable » ?) : d) Palos de la Frontera
+Q119 B (1492, l'année « admirable » ?) : d) les violences faites aux Amérindiens
+Q120 B (1492, l'année « admirable » ?) : d) Moctezuma
+Q121 B (1492, l'année « admirable » ?) : c) la traversée
+Q122 B (1492, l'année « admirable » ?) : b) l'Amérique
+Q123 B (Grammaire) : c) \emph{fuera}
+Q124 B (Grammaire) : b) \emph{fuera}
+Q125 B (Grammaire) : c) en arrivant à la maison, j'ai mangé
+Q126 B (Grammaire) : c) \emph{dime qué quieres}
+Q127 B (Grammaire) : a) \emph{fue en 1492 cuando llegó Colón}
+Q128 B (Grammaire) : c) \emph{es así como trabajo}
+Q129 B (Grammaire) : a) \emph{las ciudades menos caras}
+Q130 B (Grammaire) : b) \emph{es la peor película del año}
+Q131 B (Phonologie et orthographe) : a) \emph{hablábamos}
+Q132 B (Phonologie et orthographe) : d) \emph{cómpralo}
+Q97 C (À la rencontre de l'autre) : c) Sancho Panza
+Q98 C (À la rencontre de l'autre) : b) faire confiance à quelqu'un
+Q99 C (À la rencontre de l'autre) : a) aragonaise (Espagne)
+Q100 C (À la rencontre de l'autre) : b) du séducteur
+Q101 C (Travailler hier, aujourd'hui, demain) : c) le travail des enfants
+Q102 C (Travailler hier, aujourd'hui, demain) : c) le pêcheur
+Q103 C (Travailler hier, aujourd'hui, demain) : b) faire un stage
+Q104 C (Travailler hier, aujourd'hui, demain) : c) le chef, le patron
+Q105 C (Travailler hier, aujourd'hui, demain) : d) la formation
+Q106 C (Travailler hier, aujourd'hui, demain) : a) s'adapter
+Q107 C (Voyages et migrations) : a) traverser la frontière
+Q108 C (Voyages et migrations) : c) la patrie
+Q109 C (Voyages et migrations) : d) se loger
+Q110 C (Voyages et migrations) : b) l'auberge
+Q111 C (Langages et médias) : a) une petite fille qui critique le monde
+Q112 C (Langages et médias) : c) l'ironie
+Q113 C (Formes de l'engagement) : b) une banque alimentaire
+Q114 C (Formes de l'engagement) : b) l'aide humanitaire
+Q115 C (1492, l'année « admirable » ?) : a) Boabdil
+Q116 C (1492, l'année « admirable » ?) : b) Isabelle la Catholique
+Q117 C (1492, l'année « admirable » ?) : b) Christophe Colomb
+Q118 C (1492, l'année « admirable » ?) : a) la fête nationale
+Q119 C (1492, l'année « admirable » ?) : d) Atahualpa
+Q120 C (1492, l'année « admirable » ?) : b) des épidémies apportées par les Européens
+Q121 C (1492, l'année « admirable » ?) : d) l'épice
+Q122 C (1492, l'année « admirable » ?) : a) l'or
+Q123 C (Grammaire) : c) \emph{pudiera}
+Q124 C (Grammaire) : b) \emph{cerrara}
+Q125 C (Grammaire) : a) \emph{al salir del colegio}
+Q126 C (Grammaire) : d) \emph{me pregunto cómo se llama}
+Q127 C (Grammaire) : a) \emph{son mis amigos quienes cantan}
+Q128 C (Grammaire) : b) \emph{fue en Nouméa donde nací}
+Q129 C (Grammaire) : d) \emph{la laguna más bonita del mundo}
+Q130 C (Grammaire) : d) \emph{el tren}
+Q131 C (Phonologie et orthographe) : b) \emph{hablarás}
+Q132 C (Phonologie et orthographe) : c) \emph{dímelo}
+Q97 D (À la rencontre de l'autre) : a) une réunion entre amis pour discuter
+Q98 D (À la rencontre de l'autre) : c) bien s'entendre avec quelqu'un
+Q99 D (À la rencontre de l'autre) : d) \emph{La Celestina}
+Q100 D (À la rencontre de l'autre) : a) le chagrin d'amour, la fin de l'amour
+Q101 D (Travailler hier, aujourd'hui, demain) : c) le forgeron
+Q102 D (Travailler hier, aujourd'hui, demain) : c) le syndicat
+Q103 D (Travailler hier, aujourd'hui, demain) : d) être au chômage
+Q104 D (Travailler hier, aujourd'hui, demain) : d) le CV
+Q105 D (Travailler hier, aujourd'hui, demain) : a) à l'avenir, beaucoup de travaux seront faits par des robots
+Q106 D (Travailler hier, aujourd'hui, demain) : a) le métier
+Q107 D (Voyages et migrations) : d) s'intégrer
+Q108 D (Voyages et migrations) : d) les papiers d'identité
+Q109 D (Voyages et migrations) : a) le carnet de voyage
+Q110 D (Voyages et migrations) : d) l'agence de voyages
+Q111 D (Langages et médias) : b) le dessinateur humoristique
+Q112 D (Langages et médias) : d) la critique
+Q113 D (Formes de l'engagement) : a) aider
+Q114 D (Formes de l'engagement) : a) s'engager
+Q115 D (1492, l'année « admirable » ?) : a) Prise de Grenade, voyage de Colomb, grammaire de Nebrija
+Q116 D (1492, l'année « admirable » ?) : b) 1492
+Q117 D (1492, l'année « admirable » ?) : d) Bahamas
+Q118 D (1492, l'année « admirable » ?) : a) Amerigo Vespucci
+Q119 D (1492, l'année « admirable » ?) : d) des peuples vaincus
+Q120 D (1492, l'année « admirable » ?) : c) conquérir
+Q121 D (1492, l'année « admirable » ?) : d) les peuples autochtones
+Q122 D (1492, l'année « admirable » ?) : c) le navigateur
+Q123 D (Grammaire) : b) \emph{hicieran}
+Q124 D (Grammaire) : a) \emph{tuviera}
+Q125 D (Grammaire) : d) \emph{al irse}
+Q126 D (Grammaire) : b) \emph{no sabe cuándo llega}
+Q127 D (Grammaire) : a) \emph{quien} (ou \emph{el que})
+Q128 D (Grammaire) : c) \emph{donde}
+Q129 D (Grammaire) : d) \emph{el mejor jugador del equipo}
+Q130 D (Grammaire) : a) \emph{la montaña más alta de España}
+Q131 D (Phonologie et orthographe) : a) \emph{levantándose}
+Q132 D (Phonologie et orthographe) : c) \emph{comió}
