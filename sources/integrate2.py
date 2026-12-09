@@ -3,7 +3,7 @@ packs + data in data.js and tableau.html; adds the subject to SUBJECTS if needed
 import json, base64, sys, re
 B, KEY, VAR, SUBJ, LABEL, SUB, AFTER, TH = sys.argv[1:9]
 SNAME = sys.argv[9] if len(sys.argv) > 9 else None
-R = "/home/claude/ruee-vers-l-or"
+R = sys.argv[10] if len(sys.argv) > 10 else "/home/claude/ruee-vers-l-or"
 qs = json.load(open(B + "/questions.json")); hints = json.load(open(B + "/hints.json"))
 N = len(qs); assert N == 384 and len(hints) == 48
 for k in range((N + 9) // 10):
@@ -22,6 +22,7 @@ for f in ["data.js", "tableau.html"]:
     j = s.index(f"    {AFTER}: {{"); j = s.index("] },\n", j) + 5
     s = s[:j] + LV + s[j:]
     if SNAME and f'{SUBJ}: "' not in s[s.index("const SUBJECTS"):s.index("};", s.index("const SUBJECTS"))]:
-        s = s.replace('esp: "Espagnol" };', f'esp: "Espagnol", {SUBJ}: "{SNAME}" }};', 1)
+        i = s.index("const SUBJECTS"); j = s.index(" };", i)
+        s = s[:j] + f', {SUBJ}: "{SNAME}"' + s[j:]
     open(f"{R}/{f}", "w", encoding="utf-8").write(s)
 print("ok", KEY)
