@@ -1,0 +1,384 @@
+Q1 (Habiter une métropole) : a) une très grande ville qui concentre les pouvoirs et les activités
+Q2 (Habiter une métropole) : b) une ville centre et ses banlieues qui forment un ensemble continu
+Q3 (Habiter une métropole) : d) Tokyo
+Q4 (Habiter une métropole) : d) le Brésil
+Q5 (Habiter une métropole) : d) un quartier d'habitations précaires construites avec des matériaux de récupération
+Q6 (Habiter une métropole) : c) les favelas
+Q7 (Habiter une métropole) : d) un bouchon de circulation
+Q8 (Habiter une métropole) : d) une zone de ville plus chaude que la campagne voisine
+Q9 (Habiter une métropole) : c) une ville qui respecte l'environnement et ses habitants aujourd'hui et demain
+Q10 (Habiter une métropole) : d) un quartier conçu pour limiter son impact sur l'environnement
+Q11 (Habiter une métropole) : a) Dumbéa, Mont-Dore et Païta
+Q12 (Habiter une métropole) : b) les deux tiers
+Q13 (Habiter une métropole) : c) son rayonnement sur le monde entier
+Q14 (Habiter une métropole) : c) de l'ONU
+Q15 (Habiter une métropole) : d) un quartier de maisons individuelles avec jardin
+Q16 (Habiter une métropole) : c) un quartier d'immeubles collectifs (barres et tours)
+Q17 (Habiter un espace de faible densité) : b) le nombre moyen d'habitants par km²
+Q18 (Habiter un espace de faible densité) : d) 5 hab./km²
+Q19 (Habiter un espace de faible densité) : d) le manque d'eau
+Q20 (Habiter un espace de faible densité) : b) le froid
+Q21 (Habiter un espace de faible densité) : a) un lieu du désert où il y a de l'eau et de la végétation
+Q22 (Habiter un espace de faible densité) : d) Sahara
+Q23 (Habiter un espace de faible densité) : b) l'Amazonie
+Q24 (Habiter un espace de faible densité) : b) la destruction de la forêt
+Q25 (Habiter un espace de faible densité) : d) dans l'Arctique (Canada, Groenland, Alaska)
+Q26 (Habiter un espace de faible densité) : b) Russie
+Q27 (Habiter un espace de faible densité) : b) une agriculture pour nourrir sa famille
+Q28 (Habiter un espace de faible densité) : a) une agriculture pour vendre la production
+Q29 (Habiter un espace de faible densité) : b) l'intérieur et les espaces ruraux hors du Grand Nouméa
+Q30 (Habiter un espace de faible densité) : c) l'élevage bovin
+Q31 (Habiter un espace de faible densité) : a) Yellowstone (États-Unis)
+Q32 (Habiter un espace de faible densité) : d) 2008
+Q33 (Habiter les littoraux) : a) l'espace de contact entre la terre et la mer
+Q34 (Habiter les littoraux) : b) la concentration des hommes et des activités sur les littoraux
+Q35 (Habiter les littoraux) : d) Shanghai
+Q36 (Habiter les littoraux) : d) Rotterdam
+Q37 (Habiter les littoraux) : d) une ville aménagée pour les vacances au bord de la mer
+Q38 (Habiter les littoraux) : b) un port de plaisance avec logements
+Q39 (Habiter les littoraux) : d) l'un des plus grands du monde
+Q40 (Habiter les littoraux) : a) de Nouméa
+Q41 (Habiter les littoraux) : b) une pollution de la mer par du pétrole
+Q42 (Habiter les littoraux) : b) une vague géante provoquée par un séisme sous-marin
+Q43 (Habiter les littoraux) : c) la mer Rouge
+Q44 (Habiter les littoraux) : d) l'océan Pacifique
+Q45 (Habiter les littoraux) : d) un ensemble d'îles
+Q46 (Habiter les littoraux) : c) une terre entourée d'eau presque de tous les côtés
+Q47 (Habiter les littoraux) : d) l'élevage d'animaux aquatiques (poissons, crevettes, huîtres)
+Q48 (Habiter les littoraux) : a) des crevettes
+Q49 (Le monde habité) : b) plus de 8 milliards
+Q50 (Le monde habité) : a) l'Inde
+Q51 (Le monde habité) : b) l'Asie
+Q52 (Le monde habité) : d) l'Europe
+Q53 (Le monde habité) : a) l'Antarctique
+Q54 (Le monde habité) : d) un espace très peu ou pas peuplé
+Q55 (Le monde habité) : d) 2,5 milliards
+Q56 (Le monde habité) : c) en Afrique
+Q57 (Le monde habité) : b) 2007-2008
+Q58 (Le monde habité) : d) 57 %
+Q59 (Le monde habité) : d) une personne qui quitte son pays ou sa région pour s'installer ailleurs
+Q60 (Le monde habité) : d) une personne qui fuit la guerre ou les persécutions
+Q61 (Le monde habité) : c) le niveau de développement (santé, éducation, revenu)
+Q62 (Le monde habité) : b) le revenu
+Q63 (Le monde habité) : c) un ensemble de grandes villes reliées entre elles sur des centaines de km
+Q64 (Le monde habité) : b) BosWash
+Q65 (Repères géographiques) : c) l'Asie
+Q66 (Repères géographiques) : c) le Pacifique
+Q67 (Repères géographiques) : a) l'Amazone
+Q68 (Repères géographiques) : c) l'Égypte
+Q69 (Repères géographiques) : a) l'Everest
+Q70 (Repères géographiques) : b) de l'Himalaya
+Q71 (Repères géographiques) : a) 0°
+Q72 (Repères géographiques) : d) le tropique du Capricorne
+Q73 (Repères géographiques) : c) tropical océanique
+Q74 (Repères géographiques) : b) tempéré
+Q75 (Repères géographiques) : a) Canberra
+Q76 (Repères géographiques) : b) Wellington
+Q77 (Repères géographiques) : c) l'Australie
+Q78 (Repères géographiques) : c) le Vanuatu
+Q79 (Repères géographiques) : b) Asie (Chine, Mongolie)
+Q80 (Repères géographiques) : c) Afrique australe
+Q81 (Lire une carte) : d) 1 km
+Q82 (Lire une carte) : a) 1 km
+Q83 (Lire une carte) : a) à expliquer les couleurs et les symboles
+Q84 (Lire une carte) : c) à indiquer le nord
+Q85 (Lire une carte) : d) à l'est
+Q86 (Lire une carte) : b) à l'ouest
+Q87 (Lire une carte) : a) 22° S, 166° E
+Q88 (Lire une carte) : c) 0° à 90° Nord ou Sud
+Q89 (Lire une carte) : b) la hauteur d'un lieu au-dessus du niveau de la mer
+Q90 (Lire une carte) : b) une étendue de terrain plat et bas
+Q91 (Lire une carte) : a) une image de la Terre prise depuis l'espace
+Q92 (Lire une carte) : b) le premier plan, le second plan et l'arrière-plan
+Q93 (Lire une carte) : b) 2 000 hab./km²
+Q94 (Lire une carte) : a) la distance en ligne droite
+Q95 (Lire une carte) : d) une transformation de l'espace par l'homme pour l'organiser
+Q96 (Lire une carte) : b) une personne ou une institution qui agit sur un territoire
+Q1 B (Habiter une métropole) : d) l'ensemble des communes qui entourent la ville centre
+Q2 B (Habiter une métropole) : a) l'extension de la ville vers les campagnes proches
+Q3 B (Habiter une métropole) : c) le Nigeria
+Q4 B (Habiter une métropole) : b) l'Inde
+Q5 B (Habiter une métropole) : a) Mumbai
+Q6 B (Habiter une métropole) : d) la séparation des groupes sociaux dans des quartiers différents
+Q7 B (Habiter une métropole) : a) la pollution de l'air
+Q8 B (Habiter une métropole) : b) la circulation automobile
+Q9 B (Habiter une métropole) : d) les transports en commun et le vélo
+Q10 B (Habiter une métropole) : d) planter des végétaux (arbres, toits verts)
+Q11 B (Habiter une métropole) : b) une ligne de bus à haut niveau de service
+Q12 B (Habiter une métropole) : c) les trajets domicile-travail vers Nouméa
+Q13 B (Habiter une métropole) : a) un grand aéroport de correspondances
+Q14 B (Habiter une métropole) : c) dans les quartiers d'affaires des métropoles
+Q15 B (Habiter une métropole) : d) le cœur ancien de la ville
+Q16 B (Habiter une métropole) : a) un immeuble très haut
+Q17 B (Habiter un espace de faible densité) : c) 100 hab./km²
+Q18 B (Habiter un espace de faible densité) : c) peu peuplé
+Q19 B (Habiter un espace de faible densité) : d) le relief, l'altitude et le froid
+Q20 B (Habiter un espace de faible densité) : d) un élément du milieu qui rend la vie humaine difficile
+Q21 B (Habiter un espace de faible densité) : a) qui se déplace sans habitation fixe
+Q22 B (Habiter un espace de faible densité) : a) des palmiers-dattiers
+Q23 B (Habiter un espace de faible densité) : d) la diversité des êtres vivants
+Q24 B (Habiter un espace de faible densité) : d) une zone où l'on défriche pour s'installer et exploiter de nouvelles terres
+Q25 B (Habiter un espace de faible densité) : a) au Danemark
+Q26 B (Habiter un espace de faible densité) : d) la glace de mer
+Q27 B (Habiter un espace de faible densité) : b) une agriculture qui cherche les plus gros rendements avec engrais et machines
+Q28 B (Habiter un espace de faible densité) : d) une agriculture sur de grandes surfaces avec peu de moyens
+Q29 B (Habiter un espace de faible densité) : a) de la chefferie et de la case
+Q30 B (Habiter un espace de faible densité) : a) l'éloignement des services (santé, écoles, commerces)
+Q31 B (Habiter un espace de faible densité) : a) un espace protégé pour sa faune et sa flore
+Q32 B (Habiter un espace de faible densité) : b) dans le Grand Sud calédonien
+Q33 B (Habiter les littoraux) : d) une étendue d'eau peu profonde protégée par un récif
+Q34 B (Habiter les littoraux) : a) une construction naturelle formée par les coraux
+Q35 B (Habiter les littoraux) : d) une grande boîte métallique standardisée pour transporter des marchandises
+Q36 B (Habiter les littoraux) : c) un espace où se concentrent ports et industries
+Q37 B (Habiter les littoraux) : d) l'arrivée de très nombreux touristes au même endroit
+Q38 B (Habiter les littoraux) : c) le fait que l'activité varie selon les saisons
+Q39 B (Habiter les littoraux) : b) au sud-est de la Grande Terre
+Q40 B (Habiter les littoraux) : a) à Nouméa
+Q41 B (Habiter les littoraux) : d) une tempête tropicale très violente
+Q42 B (Habiter les littoraux) : b) la montée du niveau de la mer
+Q43 B (Habiter les littoraux) : a) l'Afrique
+Q44 B (Habiter les littoraux) : c) Asie du Sud-Est
+Q45 B (Habiter les littoraux) : d) une pointe de terre qui avance dans la mer
+Q46 B (Habiter les littoraux) : a) une échancrure de la côte où la mer entre dans la terre
+Q47 B (Habiter les littoraux) : a) une pêche à grande échelle avec de grands navires
+Q48 B (Habiter les littoraux) : c) l'espace maritime où un État exploite les ressources jusqu'à 200 milles nautiques
+Q49 B (Le monde habité) : c) 1,4 milliard d'habitants
+Q50 B (Le monde habité) : b) les États-Unis
+Q51 B (Le monde habité) : a) une région où la population est très concentrée
+Q52 B (Le monde habité) : c) environ 60 %
+Q53 B (Le monde habité) : d) très peu peuplé
+Q54 B (Le monde habité) : c) dans le sud, près de la frontière avec les États-Unis
+Q55 B (Le monde habité) : b) le nombre de naissances
+Q56 B (Le monde habité) : c) le nombre de décès
+Q57 B (Le monde habité) : d) une personne qui habite en ville
+Q58 B (Le monde habité) : b) qui concerne la campagne
+Q59 B (Le monde habité) : b) quitter son pays
+Q60 B (Le monde habité) : b) arriver dans un pays pour y vivre
+Q61 B (Le monde habité) : a) la Norvège
+Q62 B (Le monde habité) : b) en Afrique subsaharienne
+Q63 B (Le monde habité) : c) Fukuoka (en passant par Osaka)
+Q64 B (Le monde habité) : a) des maisons éloignées les unes des autres
+Q65 B (Repères géographiques) : c) Pacifique
+Q66 B (Repères géographiques) : a) l'océan Indien
+Q67 B (Repères géographiques) : b) Chine
+Q68 B (Repères géographiques) : a) aux États-Unis
+Q69 B (Repères géographiques) : d) Amérique du Sud
+Q70 B (Repères géographiques) : a) Amérique du Nord
+Q71 B (Repères géographiques) : d) dans l'hémisphère Sud, près du tropique du Capricorne
+Q72 B (Repères géographiques) : d) Greenwich, près de Londres
+Q73 B (Repères géographiques) : b) chaud et humide toute l'année
+Q74 B (Repères géographiques) : a) des cyclones (de décembre à avril environ)
+Q75 B (Repères géographiques) : a) Port-Vila
+Q76 B (Repères géographiques) : b) Suva
+Q77 B (Repères géographiques) : c) la Nouvelle-Zélande
+Q78 B (Repères géographiques) : b) Wallis-et-Futuna
+Q79 B (Repères géographiques) : a) une forêt de conifères des régions froides
+Q80 B (Repères géographiques) : c) d'Argentine
+Q81 B (Lire une carte) : b) 50 km
+Q82 B (Lire une carte) : b) 1 km
+Q83 B (Lire une carte) : a) le sujet et l'espace représentés
+Q84 B (Lire une carte) : c) en haut
+Q85 B (Lire une carte) : d) le sud
+Q86 B (Lire une carte) : c) le nord-est
+Q87 B (Lire une carte) : c) 0° à 180° Est ou Ouest
+Q88 B (Lire une carte) : c) 49° Nord
+Q89 B (Lire une carte) : a) une étendue plate en altitude, entaillée par des vallées
+Q90 B (Lire une carte) : d) un creux allongé, souvent parcouru par un cours d'eau
+Q91 B (Lire une carte) : c) un paysage vu d'en haut, de biais
+Q92 B (Lire une carte) : a) comparer des quantités
+Q93 B (Lire une carte) : c) 50 %
+Q94 B (Lire une carte) : a) 25 %
+Q95 B (Lire une carte) : a) un déplacement de personnes, de marchandises ou d'informations
+Q96 B (Lire une carte) : c) un ensemble de lignes et de lieux reliés (routes, voies ferrées...)
+Q1 C (Habiter une métropole) : d) l'avancée de la ville sur les espaces agricoles et naturels
+Q2 C (Habiter une métropole) : d) le trajet quotidien entre domicile et travail
+Q3 C (Habiter une métropole) : a) l'Égypte
+Q4 C (Habiter une métropole) : a) Chine
+Q5 C (Habiter une métropole) : b) à l'eau potable et à l'assainissement
+Q6 C (Habiter une métropole) : c) un quartier aisé protégé par des murs et des gardiens
+Q7 C (Habiter une métropole) : a) à habiter loin du centre
+Q8 C (Habiter une métropole) : c) le moment où la circulation est la plus forte
+Q9 C (Habiter une métropole) : a) partager une voiture à plusieurs pour un même trajet
+Q10 C (Habiter une métropole) : b) un transport en commun sur rails dans la ville
+Q11 C (Habiter une métropole) : d) Dumbéa et Païta
+Q12 C (Habiter une métropole) : a) à importer et exporter les marchandises (nickel, conteneurs)
+Q13 C (Habiter une métropole) : d) Paris
+Q14 C (Habiter une métropole) : c) New York
+Q15 C (Habiter une métropole) : b) un espace de grands magasins en périphérie
+Q16 C (Habiter une métropole) : b) un ancien site d'usine abandonné
+Q17 C (Habiter un espace de faible densité) : b) le Sahara
+Q18 C (Habiter un espace de faible densité) : a) un espace très densément peuplé
+Q19 C (Habiter un espace de faible densité) : b) le Sahara
+Q20 C (Habiter un espace de faible densité) : c) l'Atacama
+Q21 C (Habiter un espace de faible densité) : b) l'apport d'eau aux cultures par des canaux ou des pompes
+Q22 C (Habiter un espace de faible densité) : a) un puits profond pour chercher de l'eau ou du pétrole
+Q23 C (Habiter un espace de faible densité) : c) l'élevage et la culture du soja
+Q24 C (Habiter un espace de faible densité) : c) la chasse, la pêche, la cueillette et de petites cultures
+Q25 C (Habiter un espace de faible densité) : a) des bases scientifiques
+Q26 C (Habiter un espace de faible densité) : d) la fonte des glaces
+Q27 C (Habiter un espace de faible densité) : c) la quantité produite par hectare
+Q28 C (Habiter un espace de faible densité) : c) en Asie du Sud-Est
+Q29 C (Habiter un espace de faible densité) : b) un tourisme dans la nature et à la campagne
+Q30 C (Habiter un espace de faible densité) : c) le départ des habitants des campagnes vers les villes
+Q31 C (Habiter un espace de faible densité) : c) de ne pas savoir voler
+Q32 C (Habiter un espace de faible densité) : d) une espèce qui ne vit naturellement que dans une région précise
+Q33 C (Habiter les littoraux) : c) l'embouchure d'un fleuve, en forme d'entonnoir
+Q34 C (Habiter les littoraux) : a) le recul de la côte sous l'action de la mer
+Q35 C (Habiter les littoraux) : d) un navire qui transporte des conteneurs
+Q36 C (Habiter les littoraux) : a) une usine qui transforme le pétrole brut
+Q37 C (Habiter les littoraux) : a) une opposition entre activités qui veulent utiliser le même espace
+Q38 C (Habiter les littoraux) : d) la construction massive sur les côtes
+Q39 C (Habiter les littoraux) : d) la Grande Terre
+Q40 C (Habiter les littoraux) : a) mangroves
+Q41 C (Habiter les littoraux) : c) la mort des coraux liée au réchauffement de l'eau
+Q42 C (Habiter les littoraux) : d) continents de plastique
+Q43 C (Habiter les littoraux) : c) un passage maritime étroit entre deux terres
+Q44 C (Habiter les littoraux) : b) Égypte
+Q45 C (Habiter les littoraux) : b) une côte rocheuse escarpée
+Q46 C (Habiter les littoraux) : a) une île corallienne en forme d'anneau entourant un lagon
+Q47 C (Habiter les littoraux) : d) la deuxième ZEE du monde
+Q48 C (Habiter les littoraux) : b) l'élevage des huîtres
+Q49 C (Le monde habité) : c) 68 millions d'habitants
+Q50 C (Le monde habité) : b) 270 000 habitants
+Q51 C (Le monde habité) : b) les plus densément peuplés du monde
+Q52 C (Le monde habité) : a) dans les plaines, les vallées et sur les littoraux
+Q53 C (Le monde habité) : c) à l'ouest, en Europe
+Q54 C (Le monde habité) : d) sur les côtes, notamment au sud-est
+Q55 C (Le monde habité) : c) le nombre moyen d'années qu'un nouveau-né peut espérer vivre
+Q56 C (Le monde habité) : c) vieillit
+Q57 C (Le monde habité) : d) la part de la population qui vit en ville
+Q58 C (Le monde habité) : b) l'Amérique du Nord
+Q59 C (Le monde habité) : b) la recherche d'un travail et d'une vie meilleure
+Q60 C (Le monde habité) : c) un pays qui reçoit des migrants
+Q61 C (Le monde habité) : c) un pays en forte croissance économique, comme le Brésil ou la Chine
+Q62 C (Le monde habité) : c) le taux d'alphabétisation
+Q63 C (Le monde habité) : a) des maisons rassemblées en village ou en ville
+Q64 C (Le monde habité) : d) Milan
+Q65 C (Repères géographiques) : b) l'océan Atlantique
+Q66 C (Repères géographiques) : c) Océanie
+Q67 C (Repères géographiques) : a) Inde
+Q68 C (Repères géographiques) : c) Paris
+Q69 C (Repères géographiques) : a) le mont Panié
+Q70 C (Repères géographiques) : d) les Alpes
+Q71 C (Repères géographiques) : c) 90° N
+Q72 C (Repères géographiques) : b) au nord ou au sud de l'équateur
+Q73 C (Repères géographiques) : b) près des pôles
+Q74 C (Repères géographiques) : a) des étés chauds et secs
+Q75 C (Repères géographiques) : a) Washington
+Q76 C (Repères géographiques) : d) Ottawa
+Q77 C (Repères géographiques) : a) 400 km de long
+Q78 C (Repères géographiques) : d) 17 000 km
+Q79 C (Repères géographiques) : c) d'herbes hautes et d'arbres dispersés des régions tropicales
+Q80 C (Repères géographiques) : d) la forêt du bassin du Congo
+Q81 C (Lire une carte) : d) un petit espace avec beaucoup de détails
+Q82 C (Lire une carte) : d) un grand espace avec peu de détails
+Q83 C (Lire une carte) : c) d'où viennent les informations
+Q84 C (Lire une carte) : b) le monde entier sur une surface plane
+Q85 C (Lire une carte) : b) à droite
+Q86 C (Lire une carte) : b) nord-ouest
+Q87 C (Lire une carte) : a) l'équateur
+Q88 C (Lire une carte) : d) le méridien de Greenwich
+Q89 C (Lire une carte) : a) les points de même altitude
+Q90 C (Lire une carte) : c) les hautes altitudes
+Q91 C (Lire une carte) : a) la portion d'espace que l'on voit d'un point donné
+Q92 C (Lire une carte) : d) aménagé (anthropisé)
+Q93 C (Lire une carte) : a) 2 hab./km²
+Q94 C (Lire une carte) : a) 2
+Q95 C (Lire une carte) : b) ce que l'on peut utiliser dans un territoire (eau, minerai, sol...)
+Q96 C (Lire une carte) : a) un espace approprié et organisé par un groupe humain
+Q1 D (Habiter une métropole) : a) un quartier de bureaux et de sièges d'entreprises
+Q2 D (Habiter une métropole) : c) la hausse de la part des citadins dans la population
+Q3 D (Habiter une métropole) : b) Paris
+Q4 D (Habiter une métropole) : c) aux États-Unis
+Q5 D (Habiter une métropole) : c) les petits métiers non déclarés
+Q6 D (Habiter une métropole) : c) de l'exode rural et du manque de logements
+Q7 D (Habiter une métropole) : b) des transports
+Q8 D (Habiter une métropole) : d) de déchets
+Q9 D (Habiter une métropole) : a) le numérique pour mieux gérer l'énergie et les transports
+Q10 D (Habiter une métropole) : b) une énergie qui ne s'épuise pas, comme le soleil ou le vent
+Q11 D (Habiter une métropole) : a) des habitats spontanés et précaires
+Q12 D (Habiter une métropole) : b) de la Nouvelle-Calédonie
+Q13 D (Habiter une métropole) : d) Londres
+Q14 D (Habiter une métropole) : d) des réseaux d'avions, de câbles internet et de capitaux
+Q15 D (Habiter une métropole) : b) une route qui contourne la ville
+Q16 D (Habiter une métropole) : c) le quartier central des affaires
+Q17 D (Habiter un espace de faible densité) : b) habitants par km²
+Q18 D (Habiter un espace de faible densité) : d) 0,01 hab./km²
+Q19 D (Habiter un espace de faible densité) : c) de la chaleur humide et de la végétation dense
+Q20 D (Habiter un espace de faible densité) : d) l'Antarctique
+Q21 D (Habiter un espace de faible densité) : b) le pétrole, le gaz et les minerais
+Q22 D (Habiter un espace de faible densité) : d) qui habite au même endroit
+Q23 D (Habiter un espace de faible densité) : b) du Brésil
+Q24 D (Habiter un espace de faible densité) : d) des parcs et des réserves
+Q25 D (Habiter un espace de faible densité) : b) pétrole et gaz
+Q26 D (Habiter un espace de faible densité) : a) un sol gelé en permanence
+Q27 D (Habiter un espace de faible densité) : b) aux États-Unis
+Q28 D (Habiter un espace de faible densité) : d) un élevage sur de grands espaces avec peu d'animaux par hectare
+Q29 D (Habiter un espace de faible densité) : c) Koné
+Q30 D (Habiter un espace de faible densité) : c) Ouvéa
+Q31 D (Habiter un espace de faible densité) : c) un tourisme qui respecte la nature et les populations
+Q32 D (Habiter un espace de faible densité) : d) protéger la nature
+Q33 D (Habiter les littoraux) : d) une forêt littorale tropicale de palétuviers
+Q34 D (Habiter les littoraux) : c) 40 %
+Q35 D (Habiter les littoraux) : d) Marseille-Fos
+Q36 D (Habiter les littoraux) : a) par la mer
+Q37 D (Habiter les littoraux) : c) de la Méditerranée française
+Q38 D (Habiter les littoraux) : b) du Mexique
+Q39 D (Habiter les littoraux) : d) l'usine de nickel
+Q40 D (Habiter les littoraux) : a) la pollution et l'érosion des sols miniers
+Q41 D (Habiter les littoraux) : a) la montée des eaux
+Q42 D (Habiter les littoraux) : d) des digues et des enrochements
+Q43 D (Habiter les littoraux) : a) le Royaume-Uni
+Q44 D (Habiter les littoraux) : c) une voie d'eau construite par l'homme
+Q45 D (Habiter les littoraux) : d) une colline de sable formée par le vent
+Q46 D (Habiter les littoraux) : a) d'atoll surélevé des îles Loyauté
+Q47 D (Habiter les littoraux) : b) un espace marin où les activités sont encadrées pour protéger la nature
+Q48 D (Habiter les littoraux) : c) la Nouvelle-Calédonie
+Q49 D (Le monde habité) : c) le Nigeria
+Q50 D (Le monde habité) : d) le Brésil
+Q51 D (Le monde habité) : a) au nord-est des États-Unis
+Q52 D (Le monde habité) : d) très densément peuplé
+Q53 D (Le monde habité) : a) du froid et de la glace
+Q54 D (Le monde habité) : b) les moins densément peuplés
+Q55 D (Le monde habité) : a) l'augmentation de la population
+Q56 D (Le monde habité) : b) près de 10 milliards
+Q57 D (Le monde habité) : b) 80 %
+Q58 D (Le monde habité) : b) l'Afrique
+Q59 D (Le monde habité) : d) en Nouvelle-Calédonie
+Q60 D (Le monde habité) : a) les membres d'un peuple dispersés dans plusieurs pays
+Q61 D (Le monde habité) : d) une personne qui ne sait ni lire ni écrire
+Q62 D (Le monde habité) : b) environ 2 milliards
+Q63 D (Le monde habité) : c) un petit groupe de maisons à la campagne
+Q64 D (Le monde habité) : c) plusieurs villes qui se rejoignent en grandissant
+Q65 D (Repères géographiques) : a) l'Antarctique
+Q66 D (Repères géographiques) : b) l'océan Arctique
+Q67 D (Repères géographiques) : c) la mer Noire
+Q68 D (Repères géographiques) : b) la Loire
+Q69 D (Repères géographiques) : b) d'Afrique
+Q70 D (Repères géographiques) : b) 8 850 m
+Q71 D (Repères géographiques) : c) à l'est ou à l'ouest du méridien de Greenwich
+Q72 D (Repères géographiques) : b) les régions intertropicales (chaudes)
+Q73 D (Repères géographiques) : c) les températures et les précipitations d'un lieu
+Q74 D (Repères géographiques) : a) millimètres (mm)
+Q75 D (Repères géographiques) : a) Brasília
+Q76 D (Repères géographiques) : d) Pékin
+Q77 D (Repères géographiques) : d) Papeete
+Q78 D (Repères géographiques) : c) la province des îles Loyauté
+Q79 D (Repères géographiques) : d) une végétation basse des régions froides
+Q80 D (Repères géographiques) : c) riches en nickel et pauvres pour les plantes
+Q81 D (Lire une carte) : d) une petite barre graduée en km
+Q82 D (Lire une carte) : d) 6 km
+Q83 D (Lire une carte) : c) un dessin simplifié qui organise les informations d'un espace
+Q84 D (Lire une carte) : a) en volume, comme une sphère
+Q85 D (Lire une carte) : a) l'est
+Q86 D (Lire une carte) : c) les points cardinaux
+Q87 D (Lire une carte) : d) la latitude
+Q88 D (Lire une carte) : c) le pôle Nord au pôle Sud
+Q89 D (Lire une carte) : c) la côte Est et la côte Ouest
+Q90 D (Lire une carte) : b) l'eau (mers, lacs, rivières)
+Q91 D (Lire une carte) : b) ses coordonnées géographiques
+Q92 D (Lire une carte) : b) un outil informatique qui superpose des cartes et des données
+Q93 D (Lire une carte) : a) 3 km
+Q94 D (Lire une carte) : a) 900
+Q95 D (Lire une carte) : a) une limite qui sépare deux États
+Q96 D (Lire une carte) : b) le nickel
