@@ -1,0 +1,166 @@
+# Anglais 1re — programme d'anglais pour les classes de lycée général et technologique (BO n° 22 du 29 mai 2025), classe de première.
+THEMES = {"a1": ("Identités et échanges", "C0392B"), "a2": ("Diversité et inclusion", "D35400"),
+          "a3": ("Art et pouvoir", "B9770E"), "a4": ("Innovations scientifiques et responsabilité", "8E44AD"),
+          "a5": ("L'être humain et la nature", "1E8449"), "a6": ("Les aires anglophones américaines", "117A65"),
+          "gra": ("Grammaire", "34495E"), "pho": ("Phonologie et prosodie", "6A4C93")}
+exec(open("/home/claude/e5/head.py").read())
+fixed("a1", "Migrations et accueil : le Canada (multiculturalisme officiel depuis 1971, système d'immigration à points), la *Windrush generation* (arrivée des Caribéens au Royaume-Uni à partir de 1948 à bord de l'*Empire Windrush* ; scandale de 2018), *asylum seekers*, *refugees*, *to settle*, *a host country*.", [
+    ("L'*Empire Windrush* arrive au Royaume-Uni en :", "1948", "1919", "1962", "1981"),
+    ("La *Windrush generation* désigne des migrants venus surtout :", "des Caraïbes", "d'Inde", "d'Irlande", "d'Australie"),
+    ("Le Canada adopte une politique officielle de multiculturalisme en :", "1971", "1867", "1999", "1945"),
+    ("*an asylum seeker* signifie :", "un demandeur d'asile", "un chercheur d'or", "un aliéné", "un réfugié climatique seulement"),
+    ("*a host country* signifie :", "un pays d'accueil", "un pays hostile", "un pays d'origine", "un pays hôtelier"),
+    ("*to settle* (migration) signifie :", "s'installer", "régler une facture seulement", "s'asseoir", "partir"),
+    ("Le système d'immigration canadien est souvent décrit comme :", "un système à points", "une loterie uniquement", "fermé à tous", "réservé aux Européens"),
+    ("*a newcomer* signifie :", "un nouvel arrivant", "un comédien", "un journaliste", "un voisin"),
+])
+fixed("a1", "Frontières et identités : la frontière entre l'Irlande et l'Irlande du Nord (*the Troubles*, 1968-1998 ; *Good Friday Agreement*, 1998 ; *the backstop* et le Brexit), la frontière États-Unis–Mexique (*the wall*), la frontière canado-américaine (la plus longue frontière terrestre du monde, environ 8 900 km).", [
+    ("L'accord du Vendredi saint (*Good Friday Agreement*) est signé en :", "1998", "1968", "2016", "1922"),
+    ("*The Troubles* désignent le conflit :", "en Irlande du Nord", "en Écosse", "au pays de Galles", "à Londres"),
+    ("La plus longue frontière terrestre du monde sépare :", "le Canada et les États-Unis", "les États-Unis et le Mexique", "la Russie et la Chine", "l'Inde et le Pakistan"),
+    ("La frontière canado-américaine mesure environ :", "8 900 km", "890 km", "89 000 km", "3 000 km"),
+    ("*a border* signifie :", "une frontière", "un bord de mer", "un ordre", "un bordel"),
+    ("Le Brexit a posé la question de la frontière :", "entre l'Irlande et l'Irlande du Nord", "entre l'Angleterre et l'Écosse", "entre la France et le Royaume-Uni à Calais seulement", "entre Gibraltar et l'Espagne seulement"),
+    ("*a checkpoint* signifie :", "un poste de contrôle", "un point de chute", "un échec", "un contrôle de vitesse"),
+    ("Les unionistes d'Irlande du Nord veulent :", "rester dans le Royaume-Uni", "rejoindre la République d'Irlande", "l'indépendance totale", "rejoindre l'Écosse"),
+])
+fixed("a2", "Diversité et inclusion : la Cour suprême des États-Unis (*Brown v. Board of Education*, 1954, fin de la ségrégation scolaire ; *Obergefell v. Hodges*, 2015, mariage homosexuel ; *Dobbs*, 2022), *affirmative action* (discrimination positive, limitée en 2023), *social mobility*, *mixed neighbourhoods*.", [
+    ("L'arrêt *Brown v. Board of Education* (1954) met fin :", "à la ségrégation dans les écoles publiques", "à l'esclavage", "au droit de vote des femmes", "à la peine de mort"),
+    ("L'arrêt *Obergefell v. Hodges* (2015) légalise :", "le mariage entre personnes de même sexe dans tous les États", "l'avortement", "le port d'armes", "la marijuana"),
+    ("*affirmative action* signifie :", "la discrimination positive", "l'action affirmée du gouvernement", "un vote affirmatif", "une manifestation"),
+    ("La Cour suprême des États-Unis compte :", "9 juges", "12 juges", "50 juges", "100 juges"),
+    ("Les juges de la Cour suprême sont nommés :", "à vie par le président, avec l'accord du Sénat", "pour 4 ans par le peuple", "par les États", "par le Congrès seul"),
+    ("*social mobility* signifie :", "la mobilité sociale", "les transports sociaux", "un réseau social", "la sécurité sociale"),
+    ("*segregation* signifie :", "la ségrégation", "l'intégration", "la sélection sportive", "la séparation des pouvoirs"),
+    ("*to be discriminated against* signifie :", "être victime de discrimination", "discriminer", "être choisi", "être distingué"),
+])
+fixed("a2", "Peuples premiers et inclusion : *First Nations* (Canada), *Native Americans* (États-Unis), *Aboriginal and Torres Strait Islander peoples* (Australie, référendum *Voice to Parliament* rejeté en 2023), *Māori* (Nouvelle-Zélande, sièges réservés au Parlement depuis 1867) ; *land rights*, *treaties*, *self-determination*.", [
+    ("Au Canada, les peuples autochtones sont souvent appelés :", "*First Nations*", "*Old Nations*", "*Native Canadians* seulement", "*Settlers*"),
+    ("En 2023, le référendum australien sur une *Voice to Parliament* autochtone :", "est rejeté", "est accepté", "est annulé", "n'a jamais eu lieu"),
+    ("En Nouvelle-Zélande, des sièges sont réservés aux Maoris au Parlement depuis :", "1867", "1999", "1840", "1947"),
+    ("*land rights* signifie :", "les droits fonciers", "le droit de la mer", "les droits d'atterrissage", "les droits d'auteur"),
+    ("*self-determination* signifie :", "l'autodétermination", "la détermination personnelle", "l'égoïsme", "le self-service"),
+    ("Le détroit de Torres sépare l'Australie et :", "la Papouasie-Nouvelle-Guinée", "la Nouvelle-Zélande", "la Nouvelle-Calédonie", "la Tasmanie"),
+    ("*a treaty* signifie :", "un traité", "une friandise", "un traitement", "une tribu"),
+    ("*Native Americans* désigne :", "les Amérindiens des États-Unis", "les Américains nés aux États-Unis", "les Inuits seulement", "les colons"),
+])
+fixed("a3", "Art et pouvoir : l'art au service du pouvoir (portraits royaux, *the Armada Portrait* d'Elizabeth Ire), l'art comme résistance (Banksy, Keith Haring, les chansons protestataires, *Strange Fruit* de Billie Holiday), dessins de presse et caricatures (*political cartoons*), photojournalisme (Dorothea Lange, *Migrant Mother*, 1936).", [
+    ("*Migrant Mother* (1936) est une photographie de :", "Dorothea Lange", "Annie Leibovitz", "Robert Capa", "Ansel Adams"),
+    ("*Strange Fruit* chanté par Billie Holiday dénonce :", "les lynchages dans le Sud des États-Unis", "la guerre du Vietnam", "la pollution", "la monarchie"),
+    ("*the Armada Portrait* représente :", "Elizabeth Ire", "Henri VIII", "Victoria", "Elizabeth II"),
+    ("*a political cartoon* est :", "un dessin de presse politique", "un dessin animé", "une bande dessinée pour enfants", "un parti politique"),
+    ("*to censor* signifie :", "censurer", "recenser", "encenser", "sentir"),
+    ("Keith Haring est un artiste associé au :", "street art new-yorkais des années 1980", "romantisme anglais", "pop art britannique", "réalisme russe"),
+    ("*propaganda* signifie :", "la propagande", "la propagation", "la promenade", "la protection"),
+    ("Le photojournalisme consiste à :", "raconter l'actualité par la photographie", "photographier des mannequins", "retoucher des photos", "dessiner des journaux"),
+])
+fixed("a3", "Représenter le pouvoir à l'écran et à la scène : *House of Cards*, *The West Wing*, *The Crown*, *Hamilton* (comédie musicale de Lin-Manuel Miranda, 2015), *The Iron Lady* (Thatcher), Shakespeare (*Macbeth*, *Julius Caesar*, *Richard III*) ; vocabulaire : *power, ruler, to rule, a tyrant, to overthrow, a coup*.", [
+    ("*Hamilton* est une comédie musicale sur :", "Alexander Hamilton, père fondateur américain", "Lewis Hamilton", "un roi anglais", "la guerre de Sécession"),
+    ("*The Iron Lady* désigne :", "Margaret Thatcher", "Elizabeth II", "Hillary Clinton", "Theresa May"),
+    ("Dans *Macbeth*, le héros devient roi en :", "assassinant le roi Duncan", "gagnant une élection", "épousant une reine", "héritant de son père"),
+    ("*to overthrow* signifie :", "renverser (un régime)", "lancer trop loin", "surmonter", "dépasser"),
+    ("*a ruler* signifie :", "un dirigeant (ou une règle)", "une loi", "un coureur", "une rumeur"),
+    ("*House of Cards* est une série sur :", "les intrigues politiques à Washington", "un casino", "un château de cartes britannique", "la monarchie"),
+    ("*a tyrant* signifie :", "un tyran", "un titan", "un tirant", "un traître"),
+    ("La série *The West Wing* se déroule :", "à la Maison-Blanche", "au Parlement britannique", "au Kremlin", "à l'ONU"),
+])
+fixed("a4", "Révolutions industrielles et numériques : machine à vapeur (James Watt, 1769), les luddites (1811-1816, briseurs de machines), la révolution numérique (Silicon Valley, GAFAM), l'intelligence artificielle ; *automation*, *job losses*, *to replace workers*, *a breakthrough*.", [
+    ("Les luddites étaient des ouvriers qui :", "détruisaient les machines", "inventaient des machines", "fabriquaient des jeux", "faisaient grève pour l'écologie"),
+    ("La machine à vapeur est perfectionnée vers 1769 par :", "James Watt", "Thomas Edison", "Henry Ford", "Isaac Newton"),
+    ("*automation* signifie :", "l'automatisation", "l'automne", "l'autonomie", "l'automobile"),
+    ("*a breakthrough* signifie :", "une percée, une avancée majeure", "une fracture", "une évasion", "une rupture amoureuse"),
+    ("La Silicon Valley se trouve en :", "Californie", "Floride", "Texas", "New York"),
+    ("*job losses* signifie :", "des pertes d'emplois", "des emplois perdus de vue", "des offres d'emploi", "des démissions"),
+    ("*artificial intelligence* se dit en abrégé :", "*AI*", "*IA*", "*AL*", "*IT*"),
+    ("Les GAFAM sont :", "Google, Apple, Facebook (Meta), Amazon, Microsoft", "des banques", "des pays", "des universités"),
+])
+fixed("a4", "Science, espace et énergie : l'exploration spatiale (*Outer Space Treaty*, 1967 ; SpaceX ; *space debris*), la quête de l'être humain parfait (*genetic engineering*, *designer babies*, Dolly la brebis clonée en Écosse, 1996), l'énergie en Écosse (pétrole de la mer du Nord, éolien offshore).", [
+    ("Dolly, premier mammifère cloné, était :", "une brebis (Écosse, 1996)", "un chien", "une vache", "une souris"),
+    ("Le traité sur l'espace extra-atmosphérique date de :", "1967", "1957", "1989", "2001"),
+    ("*space debris* signifie :", "les débris spatiaux", "les astéroïdes", "les planètes naines", "les satellites actifs"),
+    ("*designer babies* désigne :", "des bébés dont les gènes seraient choisis", "des bébés mannequins", "des bébés nés à Londres", "des vêtements pour bébés"),
+    ("L'Écosse développe fortement :", "l'éolien offshore", "le charbon", "le nucléaire uniquement", "l'énergie géothermique"),
+    ("*genetic engineering* signifie :", "le génie génétique", "l'ingénierie générale", "la génétique des ingénieurs", "la généalogie"),
+    ("SpaceX a été fondée par :", "Elon Musk", "Jeff Bezos", "Bill Gates", "Steve Jobs"),
+    ("*a spacecraft* signifie :", "un vaisseau spatial", "un artisanat spatial", "une station de ski", "une fusée d'artifice"),
+])
+fixed("a5", "Parcs nationaux et nature : Yellowstone (1872, premier parc national du monde), John Muir (Sierra Club), Teddy Roosevelt ; Nouvelle-Zélande : le fleuve Whanganui doté d'une personnalité juridique (2017) ; *wilderness*, *conservation*, *wildlife*, *endangered species*, *biodiversity*.", [
+    ("Le premier parc national du monde (1872) est :", "Yellowstone", "Yosemite", "le Grand Canyon", "Kruger"),
+    ("Le fleuve néo-zélandais reconnu comme personne juridique en 2017 est :", "le Whanganui", "le Waikato", "le Mississippi", "le Murray"),
+    ("John Muir est une figure de :", "la protection de la nature aux États-Unis", "la conquête de l'Ouest", "l'industrie pétrolière", "la ruée vers l'or"),
+    ("*endangered species* signifie :", "les espèces menacées", "les espèces dangereuses", "les espèces disparues", "les espèces exotiques"),
+    ("*wildlife* signifie :", "la faune sauvage", "la vie sauvage d'un homme", "les sauvageons", "la forêt"),
+    ("*wilderness* signifie :", "la nature sauvage", "la folie", "la sagesse", "une forêt plantée"),
+    ("Le président qui a fait créer de nombreux parcs nationaux au début du XXe siècle est :", "Theodore Roosevelt", "Abraham Lincoln", "Richard Nixon", "John F. Kennedy"),
+    ("*conservation* (écologie) signifie :", "la protection de la nature", "la conserverie", "la conversation", "la congélation"),
+])
+fixed("a5", "Vivre avec la nature et ses colères : *hurricanes* (Katrina, La Nouvelle-Orléans, 2005), *bushfires* (Australie, *Black Summer* 2019-2020), *floods*, *droughts*, *tornadoes* (*Tornado Alley*) ; la nature sacrée (Uluru, le romantisme de Wordsworth, Thoreau et *Walden*, 1854).", [
+    ("L'ouragan Katrina dévaste La Nouvelle-Orléans en :", "2005", "1995", "2012", "2017"),
+    ("Le *Black Summer* (2019-2020) désigne :", "de gigantesques feux de brousse en Australie", "une canicule à Londres", "une panne d'électricité à New York", "un été pluvieux"),
+    ("*a drought* signifie :", "une sécheresse", "un brouillon", "une goutte", "un courant d'air"),
+    ("*Walden* (1854), récit d'une vie dans les bois, est de :", "Henry David Thoreau", "Ralph Waldo Emerson", "Walt Whitman", "Mark Twain"),
+    ("William Wordsworth est un poète :", "romantique anglais", "américain moderne", "victorien réaliste", "élisabéthain"),
+    ("*a flood* signifie :", "une inondation", "un flot de paroles seulement", "une fleur", "un incendie"),
+    ("*Tornado Alley* se trouve :", "dans les Grandes Plaines des États-Unis", "en Écosse", "au Canada atlantique", "en Australie"),
+    ("*a bushfire* signifie :", "un feu de brousse", "un buisson", "un feu de camp", "un pompier"),
+])
+fixed("a6", "Les Caraïbes anglophones : Jamaïque (indépendante en 1962, Bob Marley, reggae, Usain Bolt), Trinité-et-Tobago (carnaval, steelband), Barbade (république depuis 2021, Rihanna), Bahamas ; héritage de l'esclavage et des plantations ; tourisme et croisières ; Porto Rico, territoire américain non incorporé (citoyens américains depuis 1917, sans vote à l'élection présidentielle) : le 51e État ?", [
+    ("La Barbade devient une république en :", "2021", "1966", "1962", "2000"),
+    ("Le sprinteur jamaïcain recordman du 100 m est :", "Usain Bolt", "Carl Lewis", "Yohan Blake", "Asafa Powell"),
+    ("Le *steelband* est originaire de :", "Trinité-et-Tobago", "Jamaïque", "Bahamas", "Floride"),
+    ("Les Portoricains sont citoyens américains depuis :", "1917", "1898", "1959", "2000"),
+    ("Les habitants de Porto Rico :", "ne votent pas à l'élection présidentielle américaine", "élisent deux sénateurs", "sont citoyens espagnols", "sont un État des États-Unis"),
+    ("La Jamaïque devient indépendante en :", "1962", "1834", "1945", "1981"),
+    ("Rihanna est originaire de :", "la Barbade", "la Jamaïque", "Trinité-et-Tobago", "Haïti"),
+    ("Porto Rico passe sous contrôle américain en 1898 après une guerre contre :", "l'Espagne", "le Royaume-Uni", "le Mexique", "la France"),
+])
+fixed("a6", "Le pôle d'attraction nord-américain : le Canada (capitale Ottawa, 10 provinces et 3 territoires, Toronto, Montréal, Vancouver) et les États-Unis ; Vancouver et Seattle, regards croisés sur la côte Pacifique (Boeing, Microsoft, Amazon à Seattle ; Vancouver, ville multiculturelle tournée vers l'Asie) ; l'ACEUM (accord commercial États-Unis–Mexique–Canada, 2020).", [
+    ("Le Canada compte :", "10 provinces et 3 territoires", "50 États", "13 provinces", "5 provinces et 5 territoires"),
+    ("Amazon et Microsoft sont nés dans la région de :", "Seattle", "Vancouver", "Los Angeles", "Chicago"),
+    ("L'accord commercial ACEUM (USMCA) entre en vigueur en :", "2020", "1994", "2008", "2016"),
+    ("La plus grande ville du Canada est :", "Toronto", "Montréal", "Vancouver", "Ottawa"),
+    ("Vancouver se trouve dans la province de :", "Colombie-Britannique", "l'Ontario", "le Québec", "l'Alberta"),
+    ("L'ACEUM a remplacé :", "l'ALENA (NAFTA)", "l'OTAN", "le Commonwealth", "l'ONU"),
+    ("Seattle se trouve dans l'État de :", "Washington", "l'Oregon", "la Californie", "l'Alaska"),
+    ("*the Pacific Northwest* désigne :", "la région du nord-ouest Pacifique (Seattle, Portland, Vancouver)", "le nord de l'Australie", "Hawaï", "l'Alaska seulement"),
+])
+fixed("gra", "La voix passive avancée et les verbes : passif avec modaux (*It must be done*, *It can't be seen*), passif au present perfect (*has been built*), passif personnel (*He is said to be rich*) ; *phrasal verbs* (*carry out, set up, bring about, call off, come up with*).", [
+    ("*The work must ... by Friday.*", "*be done*", "*done*", "*be doing*", "*do*"),
+    ("*A new bridge ... recently.*", "*has been built*", "*has built*", "*was building*", "*is build*"),
+    ("*He is said ... very rich.*", "*to be*", "*being*", "*be*", "*that he is*"),
+    ("*to call off* signifie :", "annuler", "appeler", "rappeler", "éteindre"),
+    ("*to come up with an idea* signifie :", "trouver, proposer une idée", "abandonner une idée", "monter avec une idée", "voler une idée"),
+    ("*to carry out a survey* signifie :", "mener une enquête", "transporter un sondage", "annuler une enquête", "publier une enquête"),
+    ("*to set up a company* signifie :", "créer une entreprise", "ranger une entreprise", "fermer une entreprise", "vendre une entreprise"),
+    ("*The match ... because of the rain.*", "*was called off*", "*called off*", "*was calling off*", "*has call off*"),
+])
+fixed("gra", "Hypothèse, souhait, regret et modaux au passé : *If I had known…, I would have…* ; *I wish / If only* ; *should have / could have / might have / must have + participe passé* (reproche, possibilité, déduction passées) ; *had better* (ferait mieux de).", [
+    ("*He ... have missed the bus; he's late* (déduction) :", "*must*", "*should*", "*would*", "*can*"),
+    ("*You ... have told me earlier!* (reproche) :", "*should*", "*must*", "*would*", "*might to*"),
+    ("*She ... have taken the train, I'm not sure* (possibilité) :", "*might*", "*must*", "*should*", "*had*"),
+    ("*If only I ... more careful!* (regret passé)", "*had been*", "*was*", "*am*", "*would be*"),
+    ("*You'd better ... now.*", "*leave*", "*to leave*", "*leaving*", "*left*"),
+    ("*If we had left earlier, we ... the plane.*", "*wouldn't have missed*", "*won't miss*", "*didn't miss*", "*wouldn't miss*"),
+    ("*I could have ... you, but I didn't know.*", "*helped*", "*help*", "*helping*", "*to help*"),
+    ("*must have + participe passé* exprime :", "une déduction sur le passé", "une obligation future", "un ordre", "une habitude"),
+])
+fixed("gra", "Discours rapporté et questions indirectes : concordance des temps (*will → would, can → could, present perfect → past perfect*), *say / tell / ask*, verbes introducteurs (*claim, deny, admit, suggest, warn*) ; *He suggested going* ; *She denied stealing the money*.", [
+    ("*\"I will come,\" he said.* → *He said he ... come.*", "*would*", "*will*", "*can*", "*is going*"),
+    ("*\"I have finished,\" she said.* → *She said she ... finished.*", "*had*", "*has*", "*have*", "*was*"),
+    ("*She denied ... the money.*", "*stealing*", "*to steal*", "*steal*", "*stole*"),
+    ("*He suggested ... to the beach.*", "*going*", "*to go*", "*go*", "*went*"),
+    ("*\"Can you swim?\" he asked.* → *He asked me if I ... swim.*", "*could*", "*can*", "*may*", "*would can*"),
+    ("*to warn* signifie :", "avertir", "réchauffer", "vouloir", "gagner"),
+    ("*\"Don't touch it!\" she said.* → *She told me ... it.*", "*not to touch*", "*don't touch*", "*to not touching*", "*no touch*"),
+    ("*to admit* signifie :", "avouer, reconnaître", "admettre à l'école seulement", "admirer", "refuser"),
+])
+fixed("pho", "Accentuation et accents : accent sur la syllabe avant les suffixes *-ic, -ical, -ion, -ity* (*eCOnomy → ecoNOmic*, *poLItical*, *uniVERsity*) ; noms et verbes (*a REbel / to reBEL*) ; reconnaître les accents (RP britannique, *General American*, australien, irlandais, écossais).", [
+    ("Dans *economic*, l'accent tombe sur :", "NO", "E", "CO", "MIC"),
+    ("Dans *university*, l'accent tombe sur :", "VER", "U", "NI", "SI"),
+    ("Dans *political*, l'accent tombe sur :", "LI", "PO", "TI", "CAL"),
+    ("*to reBEL* (accent sur la 2e syllabe) est :", "un verbe", "un nom", "un adjectif", "un adverbe"),
+    ("Le *RP* (Received Pronunciation) est un accent :", "britannique standard", "américain", "australien", "irlandais"),
+    ("Le *General American* est un accent :", "américain standard", "britannique", "canadien français", "écossais"),
+    ("Dans *photographic*, l'accent tombe sur :", "GRA", "PHO", "TO", "PHIC"),
+    ("Dans *electricity*, l'accent tombe sur :", "TRI", "E", "LEC", "CI"),
+])

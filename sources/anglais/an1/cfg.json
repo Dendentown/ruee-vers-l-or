@@ -1,0 +1,64 @@
+{
+ "key": "an1",
+ "var": "AN1",
+ "subject": "ang",
+ "label": "1ère",
+ "sub": "Anglais 1ère",
+ "img": "an1",
+ "themes": [
+  [
+   "a1",
+   "Identités et échanges",
+   "Identités et échanges",
+   "C0392B"
+  ],
+  [
+   "a2",
+   "Diversité et inclusion",
+   "Diversité et inclusion",
+   "D35400"
+  ],
+  [
+   "a3",
+   "Art et pouvoir",
+   "Art et pouvoir",
+   "B9770E"
+  ],
+  [
+   "a4",
+   "Innovations scientifiques et responsabilité",
+   "Innovations scientifiques et responsabilité",
+   "8E44AD"
+  ],
+  [
+   "a5",
+   "L'être humain et la nature",
+   "L'être humain et la nature",
+   "1E8449"
+  ],
+  [
+   "a6",
+   "Les aires anglophones américaines",
+   "Les aires anglophones américaines",
+   "117A65"
+  ],
+  [
+   "gra",
+   "Grammaire",
+   "Grammaire",
+   "34495E"
+  ],
+  [
+   "pho",
+   "Phonologie et prosodie",
+   "Phonologie et prosodie",
+   "6A4C93"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/an1/build"
+ ],
+ "remove": [],
+ "before": null
+}
