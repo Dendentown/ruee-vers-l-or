@@ -70,7 +70,9 @@ for t, (th, ty) in enumerate(order):
         lab = texesc(ban[th])
         node = (f"\\node[anchor=east,text=white,font=\\sffamily\\itshape\\large] at ([xshift=-5mm,yshift=-0.62cm]frame.north east) {{{lab}}};"
                 if len(ban[th]) <= 46 else
-                f"\\node[anchor=east,text=white,align=right,text width=10.2cm,font=\\sffamily\\itshape\\small] at ([xshift=-5mm,yshift=-0.62cm]frame.north east) {{{lab}}};")
+                f"\\node[anchor=east,text=white,align=right,text width=10.2cm,font=\\sffamily\\itshape\\small] at ([xshift=-5mm,yshift=-0.62cm]frame.north east) {{{lab}}};"
+                if len(ban[th]) <= 110 else
+                f"\\node[anchor=east,text=white,align=right,text width=10.6cm,font=\\sffamily\\itshape\\footnotesize] at ([xshift=-5mm,yshift=-0.62cm]frame.north east) {{{lab}}};")
         pages.append(f"""\\begin{{tcolorbox}}[enhanced,width=16cm,height=14cm,colback=white,colframe=c{th},boxrule=2pt,arc=0mm,
 left=6mm,right=6mm,top=0mm,bottom=4mm,sharp corners,
 overlay={{\\fill[c{th}] (frame.north west) rectangle ([yshift=-1.25cm]frame.north east);

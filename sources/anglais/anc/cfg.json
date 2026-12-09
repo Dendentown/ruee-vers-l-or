@@ -1,0 +1,40 @@
+{
+ "key": "anc",
+ "var": "ANC",
+ "subject": "ang",
+ "label": "CAPES",
+ "sub": "Préparation au CAPES d'anglais (session 2027)",
+ "img": "anc",
+ "themes": [
+  [
+   "lit",
+   "The Great Gatsby, de Francis Scott Fitzgerald, 1925",
+   "The Great Gatsby, de Francis Scott Fitzgerald, 1925",
+   "8A5A2B"
+  ],
+  [
+   "civ",
+   "La société des années 1920 aux États-Unis, de la mise en œuvre du National Prohibition Act au krach boursier de 1929",
+   "La société des années 1920 aux États-Unis, de la mise en œuvre du National Prohibition Act au krach boursier de 1929",
+   "C0392B"
+  ],
+  [
+   "def",
+   "Défis et transitions",
+   "Défis et transitions",
+   "1F6FA8"
+  ],
+  [
+   "fic",
+   "Fictions et réalités",
+   "Fictions et réalités",
+   "8E44AD"
+  ]
+ ],
+ "sources": [],
+ "minis": [
+  "/home/claude/anc/build"
+ ],
+ "remove": [],
+ "before": null
+}
