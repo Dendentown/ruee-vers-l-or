@@ -212,6 +212,9 @@
           <button class="primary green" id="mOff">Télécharger la version hors ligne</button>
           <p>Télécharge le jeu et ouvre le fichier <strong>jouer.html</strong> pour y jouer sans internet.</p>
           <div id="offst" aria-live="polite"></div>
+          <button class="primary" id="mInst">Installer l'application</button>
+          <p>Installe le jeu sur cet appareil avec son icône pour l'ouvrir comme une application.</p>
+          <div id="instst" aria-live="polite"></div>
         </section>
       </div>` + credit;
     $("#mHost").onclick = () => Host.init();
@@ -220,6 +223,33 @@
     $("#mSolo").onclick = () => Host.initSolo();
     $("#mOff").onclick = downloadOffline;
     $("#mTest").onclick = testConnection;
+    setupInstall();
+  }
+
+  /* ---------- installable app: the browser's own install offer, or how to do it by hand ---------- */
+  function setupInstall() {
+    const btn = $("#mInst"), st = $("#instst");
+    if (!btn) return;
+    const say = t => { st.innerHTML = `<p style="margin-top:6px">${t}</p>`; };
+    const done = () => { btn.disabled = true; btn.textContent = "Application installée"; };
+    if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) return done();
+    if (location.protocol === "file:") { btn.style.display = "none"; btn.nextElementSibling.style.display = "none"; return; }
+    addEventListener("appinstalled", () => { done(); say("C'est fait : le jeu se trouve maintenant avec tes autres applications."); });
+    btn.onclick = async () => {
+      const ev = window.__installEvt;
+      if (ev) {
+        ev.prompt();
+        try { const r = await ev.userChoice; if (r && r.outcome === "accepted") say("Installation en cours…"); } catch (e) {}
+        window.__installEvt = null;
+        return;
+      }
+      const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      if (ios) say("Sur iPhone ou iPad, dans Safari : touche le bouton <strong>Partager</strong>, puis <strong>Sur l'écran d'accueil</strong>.");
+      else if (/Android/.test(ua)) say("Ouvre le menu du navigateur, puis choisis <strong>Installer l'application</strong> ou <strong>Ajouter à l'écran d'accueil</strong>.");
+      else if (/Firefox\//.test(ua)) say("Firefox sur ordinateur n'installe pas les applications web : ouvre ce site avec Chrome ou Edge, puis clique de nouveau sur ce bouton.");
+      else if (/Safari\//.test(ua) && !/Chrome|Edg\//.test(ua)) say("Dans Safari sur Mac : menu <strong>Fichier</strong>, puis <strong>Ajouter au Dock</strong>.");
+      else say("Clique sur l'icône d'installation à droite de la barre d'adresse, ou ouvre le menu du navigateur et choisis <strong>Installer La Ruée vers l'Or</strong>.");
+    };
   }
 
   /* ---------- offline version: zip built in the browser from the site's own files ---------- */
