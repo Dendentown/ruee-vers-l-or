@@ -1,0 +1,312 @@
+Q97 (Nombres et calculs) : a) $\dfrac{2}{9}$
+Q98 (Nombres et calculs) : b) $\dfrac{4}{15}$
+Q99 (Nombres et calculs) : d) $\dfrac{1}{2}$
+Q100 (Nombres et calculs) : d) $\dfrac{1}{2}$
+Q101 (Nombres et calculs) : d) $2^{-6}$
+Q102 (Nombres et calculs) : c) $2^{6}$
+Q103 (Nombres et calculs) : d) $9{,}8 \times 10^{-5}$
+Q104 (Nombres et calculs) : d) $5{,}4 \times 10^{3}$
+Q105 (Nombres et calculs) : c) $\sqrt{2}\text{ cm}$
+Q106 (Nombres et calculs) : d) $\sqrt{10}\text{ cm}$
+Q107 (Nombres et calculs) : a) $42$
+Q108 (Nombres et calculs) : b) $12$
+Q109 (Nombres et calculs) : c) $1\,735$
+Q110 (Nombres et calculs) : c) $5\,380$
+Q111 (Nombres et calculs) : d) $11x + 5$
+Q112 (Nombres et calculs) : c) $14x - 3$
+Q113 (Nombres et calculs) : b) un produit
+Q114 (Nombres et calculs) : d) une somme
+Q115 (Nombres et calculs) : d) $2n$
+Q116 (Nombres et calculs) : b) $2n + 1$
+Q117 (Nombres et calculs) : a) $\dfrac{2}{5}$
+Q118 (Nombres et calculs) : d) $\dfrac{8}{9}$
+Q119 (Nombres et calculs) : b) $x^2 + 16x + 64$
+Q120 (Nombres et calculs) : b) $9x^2 + 30x + 25$
+Q121 (Nombres et calculs) : d) le problème a une solution et on cherche ce qu'elle vaut
+Q122 (Nombres et calculs) : b) vérifie que la valeur trouvée convient vraiment
+Q123 (Espace et géométrie) : b) $(-2\,;\,2)$
+Q124 (Espace et géométrie) : a) $(8\,;\,7)$
+Q125 (Espace et géométrie) : b) triangles
+Q126 (Espace et géométrie) : c) 1 carré et 4 triangles
+Q127 (Espace et géométrie) : a) situés à 5 cm exactement de O
+Q128 (Espace et géométrie) : d) situés à 5 cm ou moins de O
+Q129 (Espace et géométrie) : a) un rectangle de mêmes dimensions que la face
+Q130 (Espace et géométrie) : b) un disque de même rayon
+Q131 (Espace et géométrie) : d) la contraposée du théorème de Thalès
+Q132 (Espace et géométrie) : d) la réciproque du théorème de Thalès
+Q133 (Espace et géométrie) : d) côté adjacent ÷ hypoténuse
+Q134 (Espace et géométrie) : b) $9\text{ cm}$
+Q135 (Espace et géométrie) : d) une direction, un sens et une longueur
+Q136 (Espace et géométrie) : a) ABDC est un parallélogramme
+Q137 (Espace et géométrie) : b) $\overrightarrow{AC}$
+Q138 (Espace et géométrie) : b) $\overrightarrow{MQ}$
+Q139 (Espace et géométrie) : c) la translation
+Q140 (Espace et géométrie) : d) la symétrie axiale
+Q141 (Données et probabilités) : d) $6$
+Q142 (Données et probabilités) : c) $33$
+Q143 (Données et probabilités) : d) $10$
+Q144 (Données et probabilités) : a) $7$
+Q145 (Données et probabilités) : b) minimum, Q1, médiane, Q3, maximum
+Q146 (Données et probabilités) : a) de Q1 à Q3
+Q147 (Données et probabilités) : b) $P(A) + P(B) - P(A \cap B)$
+Q148 (Données et probabilités) : d) $0{,}7$
+Q149 (Données et probabilités) : a) =ALEA.ENTRE.BORNES(1;6)
+Q150 (Données et probabilités) : d) un entier entre 0 et 1
+Q151 (Proportionnalité, fonctions) : d) $160\text{ kg}$
+Q152 (Proportionnalité, fonctions) : c) $76\text{ kg}$
+Q153 (Proportionnalité, fonctions) : b) une droite passant par l'origine
+Q154 (Proportionnalité, fonctions) : d) $5$
+Q155 (Proportionnalité, fonctions) : d) l'image de 3 par $f$
+Q156 (Proportionnalité, fonctions) : d) un antécédent de 7
+Q157 (Proportionnalité, fonctions) : c) les abscisses des points de la courbe d'ordonnée 3
+Q158 (Proportionnalité, fonctions) : b) au-dessus de l'axe des abscisses
+Q159 (Proportionnalité, fonctions) : c) $-2$
+Q160 (Proportionnalité, fonctions) : b) $-4$
+Q161 (Proportionnalité, fonctions) : c) une parabole
+Q162 (Proportionnalité, fonctions) : c) l'origine (0 ; 0)
+Q163 (Proportionnalité, fonctions) : a) le même pour tous les points (hors origine)
+Q164 (Proportionnalité, fonctions) : c) $\dfrac{6}{2} = \dfrac{15}{5}$
+Q165 (La pensée informatique) : a) $a = 8,\ b = 8$
+Q166 (La pensée informatique) : b) $a = 5,\ b = 6$
+Q167 (La pensée informatique) : a) A
+Q168 (La pensée informatique) : d) A
+Q169 (La pensée informatique) : c) $243$
+Q170 (La pensée informatique) : b) $324$
+Q171 (La pensée informatique) : a) réutiliser le tracé d'un carré avec différentes tailles
+Q172 (La pensée informatique) : b) un paramètre
+Q173 (La pensée informatique) : c) une boucle « répéter jusqu'à n² > 1 000 »
+Q174 (La pensée informatique) : c) tester les divisions par tous les entiers de 2 à sa racine
+Q97 B (Nombres et calculs) : b) $\dfrac{4}{3}$
+Q98 B (Nombres et calculs) : c) $\dfrac{15}{8}$
+Q99 B (Nombres et calculs) : d) $\dfrac{8}{15}$
+Q100 B (Nombres et calculs) : a) $\dfrac{3}{8}$
+Q101 B (Nombres et calculs) : a) $x^{3}$
+Q102 B (Nombres et calculs) : c) $3^{6}$
+Q103 B (Nombres et calculs) : d) $4{,}1 \times 10^{4}$
+Q104 B (Nombres et calculs) : b) $1{,}6 \times 10^{-6}$
+Q105 B (Nombres et calculs) : a) $\sqrt{7}\text{ cm}$
+Q106 B (Nombres et calculs) : c) $6\text{ m}$
+Q107 B (Nombres et calculs) : b) $18$
+Q108 B (Nombres et calculs) : b) $60$
+Q109 B (Nombres et calculs) : a) $7\,238$
+Q110 B (Nombres et calculs) : b) $2\,668$
+Q111 B (Nombres et calculs) : b) $11x + 3$
+Q112 B (Nombres et calculs) : a) $11x + 1$
+Q113 B (Nombres et calculs) : d) un produit
+Q114 B (Nombres et calculs) : b) une différence
+Q115 B (Nombres et calculs) : d) $2n + 2$
+Q116 B (Nombres et calculs) : a) $-3x + 5$
+Q117 B (Nombres et calculs) : c) $\dfrac{4}{7}$
+Q118 B (Nombres et calculs) : b) $\dfrac{3}{5}$
+Q119 B (Nombres et calculs) : a) $x^2 + 14x + 49$
+Q120 B (Nombres et calculs) : d) $9x^2 - 48x + 64$
+Q121 B (Nombres et calculs) : a) 4 ne convient pas, il n'y a pas de solution
+Q122 B (Nombres et calculs) : b) certaines étapes de l'analyse peuvent ajouter des solutions fausses
+Q123 B (Espace et géométrie) : d) $(-5\,;\,-2)$
+Q124 B (Espace et géométrie) : d) $(-1\,;\,3)$
+Q125 B (Espace et géométrie) : b) $5$
+Q126 B (Espace et géométrie) : c) isocèles, toutes identiques
+Q127 B (Espace et géométrie) : a) le centre de la sphère
+Q128 B (Espace et géométrie) : c) un grand cercle
+Q129 B (Espace et géométrie) : d) un rectangle
+Q130 B (Espace et géométrie) : a) un disque
+Q131 B (Espace et géométrie) : c) (MN) et (BC) sont parallèles
+Q132 B (Espace et géométrie) : c) (MN) et (BC) ne sont pas parallèles
+Q133 B (Espace et géométrie) : d) $11\text{ cm}$
+Q134 B (Espace et géométrie) : d) $10\text{ cm}$
+Q135 B (Espace et géométrie) : a) le vecteur nul
+Q136 B (Espace et géométrie) : a) $\overrightarrow{BA}$
+Q137 B (Espace et géométrie) : d) le vecteur nul
+Q138 B (Espace et géométrie) : d) $\overrightarrow{AC}$
+Q139 B (Espace et géométrie) : a) le demi-tour
+Q140 B (Espace et géométrie) : d) l'homothétie de rapport 3
+Q141 B (Données et probabilités) : b) $22$
+Q142 B (Données et probabilités) : d) $22$
+Q143 B (Données et probabilités) : a) $29$
+Q144 B (Données et probabilités) : a) $27$
+Q145 B (Données et probabilités) : a) la médiane
+Q146 B (Données et probabilités) : b) $Q_3 - Q_1$
+Q147 B (Données et probabilités) : d) des événements qui ne peuvent pas se réaliser en même temps
+Q148 B (Données et probabilités) : a) $0{,}55$
+Q149 B (Données et probabilités) : d) le résultat du premier n'influence pas le second
+Q150 B (Données et probabilités) : c) proche de 0,5
+Q151 B (Proportionnalité, fonctions) : d) $175\text{ kg}$
+Q152 B (Proportionnalité, fonctions) : c) $108\text{ kg}$
+Q153 B (Proportionnalité, fonctions) : b) $3$
+Q154 B (Proportionnalité, fonctions) : a) $4$
+Q155 B (Proportionnalité, fonctions) : d) en ordonnée du point d'abscisse 2
+Q156 B (Proportionnalité, fonctions) : b) une seule image mais plusieurs antécédents
+Q157 B (Proportionnalité, fonctions) : a) $3$
+Q158 B (Proportionnalité, fonctions) : c) $x \geqslant 3$
+Q159 B (Proportionnalité, fonctions) : d) $f(x) = 3x + 1$
+Q160 B (Proportionnalité, fonctions) : a) $-2$
+Q161 B (Proportionnalité, fonctions) : a) l'axe des ordonnées
+Q162 B (Proportionnalité, fonctions) : c) $9$
+Q163 B (Proportionnalité, fonctions) : c) une droite passant par l'origine
+Q164 B (Proportionnalité, fonctions) : b) $18$
+Q165 B (La pensée informatique) : a) $21$
+Q166 B (La pensée informatique) : c) $15$
+Q167 B (La pensée informatique) : d) B
+Q168 B (La pensée informatique) : c) oui
+Q169 B (La pensée informatique) : b) $162$
+Q170 B (La pensée informatique) : c) $81$
+Q171 B (La pensée informatique) : d) le rendre plus lisible et éviter les répétitions
+Q172 B (La pensée informatique) : b) appeler 5 fois le bloc « carré » avec 5 valeurs
+Q173 B (La pensée informatique) : b) une variable somme et une boucle
+Q174 B (La pensée informatique) : b) une boucle, un nombre aléatoire et un compteur
+Q97 C (Nombres et calculs) : a) $\dfrac{48}{25}$
+Q98 C (Nombres et calculs) : b) $-\dfrac{1}{3}$
+Q99 C (Nombres et calculs) : c) $\dfrac{3}{5}$
+Q100 C (Nombres et calculs) : a) $\dfrac{2}{5}$
+Q101 C (Nombres et calculs) : c) $2^{-16}$
+Q102 C (Nombres et calculs) : a) $3^{8}$
+Q103 C (Nombres et calculs) : b) $5{,}7 \times 10^{-2}$
+Q104 C (Nombres et calculs) : a) $1{,}5 \times 10^{8}\text{ km}$
+Q105 C (Nombres et calculs) : d) $12\text{ m}$
+Q106 C (Nombres et calculs) : a) $\sqrt{3}\text{ cm}$
+Q107 C (Nombres et calculs) : d) $24$
+Q108 C (Nombres et calculs) : d) $36$
+Q109 C (Nombres et calculs) : b) $4\,310$
+Q110 C (Nombres et calculs) : a) $4\,426$
+Q111 C (Nombres et calculs) : a) $7x + 2$
+Q112 C (Nombres et calculs) : b) $4x - 3$
+Q113 C (Nombres et calculs) : c) un produit
+Q114 C (Nombres et calculs) : b) une différence
+Q115 C (Nombres et calculs) : a) $x^2 - 2x + 1$
+Q116 C (Nombres et calculs) : c) $-2x - 7$
+Q117 C (Nombres et calculs) : b) $4$
+Q118 C (Nombres et calculs) : b) $\dfrac{3}{4}$
+Q119 C (Nombres et calculs) : a) $(x + 8)^2$
+Q120 C (Nombres et calculs) : c) $x^2 + 12x + 36$
+Q121 C (Nombres et calculs) : d) $x = 4$
+Q122 C (Nombres et calculs) : c) $2 \times 4 + 3 = 11$, donc oui
+Q123 C (Espace et géométrie) : c) $(-7\,;\,-5)$
+Q124 C (Espace et géométrie) : c) $(-6\,;\,8)$
+Q125 C (Espace et géométrie) : a) $5$
+Q126 C (Espace et géométrie) : d) $100\text{ cm}^3$
+Q127 C (Espace et géométrie) : c) $12$ cm
+Q128 C (Espace et géométrie) : a) $36\pi\text{ cm}^3$
+Q129 C (Espace et géométrie) : c) un grand cercle
+Q130 C (Espace et géométrie) : a) un rectangle
+Q131 C (Espace et géométrie) : a) des longueurs
+Q132 C (Espace et géométrie) : c) $6$
+Q133 C (Espace et géométrie) : d) $2\text{ cm}$
+Q134 C (Espace et géométrie) : d) $7\text{ cm}$
+Q135 C (Espace et géométrie) : a) $\overrightarrow{AM} = \overrightarrow{MB}$
+Q136 C (Espace et géométrie) : a) $\overrightarrow{DC}$
+Q137 C (Espace et géométrie) : b) $\overrightarrow{AC}$
+Q138 C (Espace et géométrie) : c) $\overrightarrow{AB}$
+Q139 C (Espace et géométrie) : a) une translation
+Q140 C (Espace et géométrie) : c) un demi-tour
+Q141 C (Données et probabilités) : a) $20$
+Q142 C (Données et probabilités) : b) $24$
+Q143 C (Données et probabilités) : d) $22$
+Q144 C (Données et probabilités) : a) $30$
+Q145 C (Données et probabilités) : d) la moitié
+Q146 C (Données et probabilités) : c) du minimum à Q1 et de Q3 au maximum
+Q147 C (Données et probabilités) : b) $\dfrac{4}{6}$
+Q148 C (Données et probabilités) : b) $\dfrac{1}{6}$
+Q149 C (Données et probabilités) : b) $P(A) \times P(B)$
+Q150 C (Données et probabilités) : a) assez variables
+Q151 C (Proportionnalité, fonctions) : b) $96\text{ kg}$
+Q152 C (Proportionnalité, fonctions) : c) $190\text{ kg}$
+Q153 C (Proportionnalité, fonctions) : b) $-2$
+Q154 C (Proportionnalité, fonctions) : a) $-7{,}5$
+Q155 C (Proportionnalité, fonctions) : c) $f(4) = 10$
+Q156 C (Proportionnalité, fonctions) : c) $3$ et $-3$
+Q157 C (Proportionnalité, fonctions) : a) $x \leqslant -3$
+Q158 C (Proportionnalité, fonctions) : d) une demi-droite (un intervalle)
+Q159 C (Proportionnalité, fonctions) : c) monte de gauche à droite
+Q160 C (Proportionnalité, fonctions) : c) constante (droite horizontale)
+Q161 C (Proportionnalité, fonctions) : b) $(-2\,;\,4)$
+Q162 C (Proportionnalité, fonctions) : c) $-1$
+Q163 C (Proportionnalité, fonctions) : c) $2{,}5$
+Q164 C (Proportionnalité, fonctions) : d) $x \mapsto 3x$
+Q165 C (La pensée informatique) : c) $a = 8,\ b = 9$
+Q166 C (La pensée informatique) : a) $a = 8,\ b = 4$
+Q167 C (La pensée informatique) : d) non
+Q168 C (La pensée informatique) : a) oui
+Q169 C (La pensée informatique) : a) $162$
+Q170 C (La pensée informatique) : d) $54$
+Q171 C (La pensée informatique) : d) def
+Q172 C (La pensée informatique) : a) while
+Q173 C (La pensée informatique) : c) une instruction conditionnelle
+Q174 C (La pensée informatique) : d) une boucle de 10 tours
+Q97 D (Nombres et calculs) : c) $\dfrac{7}{10}$
+Q98 D (Nombres et calculs) : b) $-\dfrac{8}{5}$
+Q99 D (Nombres et calculs) : b) $\dfrac{4}{9}$
+Q100 D (Nombres et calculs) : a) $\dfrac{9}{16}$
+Q101 D (Nombres et calculs) : d) $5^{3}$
+Q102 D (Nombres et calculs) : b) $3^{2}$
+Q103 D (Nombres et calculs) : c) $1{,}5 \times 10^{8}\text{ km}$
+Q104 D (Nombres et calculs) : b) $9{,}3 \times 10^{7}$
+Q105 D (Nombres et calculs) : b) $\sqrt{5}\text{ cm}$
+Q106 D (Nombres et calculs) : a) $10\text{ m}$
+Q107 D (Nombres et calculs) : c) $24$
+Q108 D (Nombres et calculs) : d) $36$
+Q109 D (Nombres et calculs) : c) $1\,926$
+Q110 D (Nombres et calculs) : c) $765$
+Q111 D (Nombres et calculs) : d) $4x + 4$
+Q112 D (Nombres et calculs) : b) $5x + 4$
+Q113 D (Nombres et calculs) : b) un produit
+Q114 D (Nombres et calculs) : c) un quotient
+Q115 D (Nombres et calculs) : c) $8 - x$
+Q116 D (Nombres et calculs) : c) paire
+Q117 D (Nombres et calculs) : a) $\dfrac{8}{3}$
+Q118 D (Nombres et calculs) : d) $\dfrac{3}{2}$
+Q119 D (Nombres et calculs) : b) $(x + 5)^2$
+Q120 D (Nombres et calculs) : c) $x^2 - 2x + 1$
+Q121 D (Nombres et calculs) : a) existe et est unique (quand l'analyse en donne une seule qui convient)
+Q122 D (Nombres et calculs) : c) $3$ ou $-3$
+Q123 D (Espace et géométrie) : a) $(1\,;\,3)$
+Q124 D (Espace et géométrie) : d) $(-7\,;\,3)$
+Q125 D (Espace et géométrie) : c) $15\pi\text{ cm}^3$
+Q126 D (Espace et géométrie) : b) un triangle
+Q127 D (Espace et géométrie) : b) $\dfrac{4}{3}\pi r^3$
+Q128 D (Espace et géométrie) : a) $4\pi r^2$
+Q129 D (Espace et géométrie) : a) $4$ cm
+Q130 D (Espace et géométrie) : d) un carré
+Q131 D (Espace et géométrie) : a) opposés par un sommet commun
+Q132 D (Espace et géométrie) : d) alignés dans le même ordre
+Q133 D (Espace et géométrie) : c) $6\text{ cm}$
+Q134 D (Espace et géométrie) : d) $3\text{ cm}$
+Q135 D (Espace et géométrie) : d) $\overrightarrow{AB}$
+Q136 D (Espace et géométrie) : d) la même direction, la même longueur et des sens contraires
+Q137 D (Espace et géométrie) : c) le vecteur nul
+Q138 D (Espace et géométrie) : b) la somme de deux vecteurs de même origine
+Q139 D (Espace et géométrie) : b) une translation
+Q140 D (Espace et géométrie) : b) une droite parallèle
+Q141 D (Données et probabilités) : a) $6$
+Q142 D (Données et probabilités) : d) $28$
+Q143 D (Données et probabilités) : a) $28$
+Q144 D (Données et probabilités) : c) $6$
+Q145 D (Données et probabilités) : a) plus regroupées
+Q146 D (Données et probabilités) : d) $6$
+Q147 D (Données et probabilités) : a) $0$
+Q148 D (Données et probabilités) : a) incompatibles et leur réunion est certaine
+Q149 D (Données et probabilités) : b) devient grand
+Q150 D (Données et probabilités) : a) la probabilité d'obtenir 6
+Q151 D (Proportionnalité, fonctions) : a) $56\text{ kg}$
+Q152 D (Proportionnalité, fonctions) : c) $165\text{ kg}$
+Q153 D (Proportionnalité, fonctions) : b) $9$
+Q154 D (Proportionnalité, fonctions) : c) $-3$
+Q155 D (Proportionnalité, fonctions) : c) à $x$, $f$ associe $2x + 1$
+Q156 D (Proportionnalité, fonctions) : c) $f(5) = -2$
+Q157 D (Proportionnalité, fonctions) : b) $x = 2$
+Q158 D (Proportionnalité, fonctions) : d) les abscisses des points où la courbe coupe l'axe des abscisses
+Q159 D (Proportionnalité, fonctions) : a) $b = 0$
+Q160 D (Proportionnalité, fonctions) : b) $5$
+Q161 D (Proportionnalité, fonctions) : a) $2$ : $4$ et $-4$
+Q162 D (Proportionnalité, fonctions) : b) non
+Q163 D (Proportionnalité, fonctions) : d) $x \mapsto 1{,}2x$
+Q164 D (Proportionnalité, fonctions) : d) $x \mapsto 0{,}9x$
+Q165 D (La pensée informatique) : b) $10$
+Q166 D (La pensée informatique) : c) $a = 1,\ b = 7$
+Q167 D (La pensée informatique) : b) oui
+Q168 D (La pensée informatique) : d) non
+Q169 D (La pensée informatique) : c) $192$
+Q170 D (La pensée informatique) : d) $324$
+Q171 D (La pensée informatique) : b) 4 fois
+Q172 D (La pensée informatique) : d) if … else …
+Q173 D (La pensée informatique) : b) des comparaisons (conditions)
+Q174 D (La pensée informatique) : d) comprendre le problème : entrées et résultat attendu
