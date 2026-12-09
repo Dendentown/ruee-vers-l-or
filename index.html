@@ -163,6 +163,25 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
 .checks label { display: flex; gap: 8px; align-items: center; font-size: 15px; }
 .checks input { accent-color: var(--gold); width: 18px; height: 18px; }
 .err { color: #f6b3a7; font-size: 14px; }
+.exphead { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.sharebtn { width: 46px; height: 46px; border-radius: 12px; border: 2px solid var(--plank-hi); background: #120d09; color: var(--muted); display: grid; place-items: center; padding: 0; cursor: pointer; }
+.sharebtn svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.sharebtn[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: #2a1a03; }
+.sharebtn:hover { border-color: var(--gold); color: var(--gold); }
+.sharebtn[aria-pressed="true"]:hover { color: #2a1a03; }
+.plist { display: flex; flex-wrap: wrap; gap: 8px; }
+.plist .chip { display: inline-flex; align-items: center; gap: 6px; }
+.plist .stars { color: #f3c969; font-size: 12px; }
+.chipx { background: none; border: 0; color: inherit; font-size: 18px; line-height: 1; padding: 0 2px; cursor: pointer; opacity: .8; }
+.prow { display: flex; gap: 8px; align-items: stretch; flex-wrap: wrap; }
+.prow .primary { padding: 10px 18px; font-size: 17px; }
+.prow input { flex: 1; min-width: 140px; background: #120d09; color: var(--ink); border: 1px solid var(--plank-hi); border-radius: 10px; padding: 9px 12px; font-size: 16px; font-family: inherit; }
+.addbtn { width: 48px; min-height: 44px; border-radius: 12px; border: 2px dashed var(--gold); background: transparent; color: var(--gold); font-size: 28px; font-weight: 800; line-height: 1; cursor: pointer; }
+.addbtn:disabled { opacity: .35; cursor: default; }
+.ro .seg button, .ro .checks input { cursor: default; }
+.ro .seg button:disabled, .ro .checks input:disabled { opacity: 1; }
+.slobby { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 820px) { .slobby { grid-template-columns: 1fr; } }
 .menu .mgrp { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #b9a88f); margin: 10px 0 -2px; }
 .menu .mrow + .primary, .menu .primary.purple + .mrow { margin-top: 10px; }
 .menu .mrow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -351,10 +370,10 @@ body.hasfbar { padding-bottom: 170px; }
 @media (max-width: 600px) { .mebar .sc { font-size: 20px; } .mebar .nm { font-size: 15px; } .codebig { letter-spacing: 4px; } }
 </style>
 <div class="wrap" id="app"></div>
-<script src="lib/firebase-app-compat.js?v=20261209220954"></script>
-<script src="lib/firebase-database-compat.js?v=20261209220954"></script>
-<script src="lib/qrcode.js?v=20261209220954"></script>
-<script src="data.js?v=20261209220954"></script>
-<script src="app.js?v=20261209220954"></script>
+<script src="lib/firebase-app-compat.js?v=20261209222648"></script>
+<script src="lib/firebase-database-compat.js?v=20261209222648"></script>
+<script src="lib/qrcode.js?v=20261209222648"></script>
+<script src="data.js?v=20261209222648"></script>
+<script src="app.js?v=20261209222648"></script>
 </body>
 </html>

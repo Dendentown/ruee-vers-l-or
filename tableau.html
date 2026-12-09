@@ -227,6 +227,16 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
 .checks label { display: flex; gap: 8px; align-items: center; font-size: 15px; }
 .checks input { accent-color: var(--gold); width: 18px; height: 18px; }
 .err { color: #f6b3a7; font-size: 14px; }
+.exphead { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.sharebtn { width: 46px; height: 46px; border-radius: 12px; border: 2px solid var(--plank-hi); background: #120d09; color: var(--muted); display: grid; place-items: center; padding: 0; cursor: pointer; }
+.sharebtn svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.sharebtn[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: #2a1a03; }
+.pnames { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pname { display: inline-flex; align-items: center; border: 2px solid var(--pc); border-radius: 999px; background: #120d09; padding: 2px 6px 2px 4px; }
+.pname input { background: transparent; border: 0; color: var(--pc); font-weight: 700; font-size: 16px; font-family: inherit; width: 9.5em; padding: 6px 8px; }
+.chipx { background: none; border: 0; color: var(--pc, inherit); font-size: 18px; line-height: 1; padding: 0 4px; cursor: pointer; opacity: .8; }
+.addbtn { width: 46px; height: 42px; border-radius: 12px; border: 2px dashed var(--gold); background: transparent; color: var(--gold); font-size: 28px; font-weight: 800; line-height: 1; cursor: pointer; }
+.addbtn:disabled { opacity: .35; cursor: default; }
 .seg button.sbt { border-color: var(--sc); color: var(--sc); }
 .seg button.sbt[aria-pressed="true"] { background: var(--sc); color: #1a1008; border-color: var(--sc); }
 .sbox { border: 2px solid var(--sc); border-radius: 12px; padding: 10px 12px 12px; margin: 10px 0; background: color-mix(in srgb, var(--sc) 9%, transparent); display: flex; flex-direction: column; gap: 8px; }
@@ -496,6 +506,15 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
     teams: [], deck: [], challenges: [], raids: [], victim: null, steal: true, duels: [], duel: null, fight: true, idx: 0, answered: null, sound: true,
   };
   let S = Object.assign({}, defaults, (window.claude && window.claude.hot && window.claude.hot.data && window.claude.hot.data.S) || {});
+  // settings carried over from the online expedition screen (same-screen button)
+  try {
+    const ex = JSON.parse(localStorage.getItem("ruee-exp") || "null");
+    if (ex && /[?&]exp\b/.test(location.search)) {
+      localStorage.removeItem("ruee-exp");
+      if (ex.level && (LEVELS[ex.level] || isMix(ex.level))) { S.level = ex.level; S.themes = ex.themes || {}; S.subs = ex.subs; S.lastLv = ex.lastLv; }
+      if ([10, 20, 40, 60].includes(ex.nQ)) S.nQ = ex.nQ;
+    }
+  } catch (e) {}
   setLevel(S.level);
   THEMES.forEach(t => { if (S.themes[t.id] === undefined) S.themes[t.id] = true; });
   // difficulty per question (1 = facile, 2 = moyen, 3 = difficile), questions 1 to 40
@@ -597,19 +616,29 @@ label.f { display: flex; flex-direction: column; gap: 6px; font-weight: 700; fon
         <p class="keys">Au clavier : touches A, B, C, D pour répondre, Entrée pour passer à la suite.</p>
       </section>
       <section class="panel">
-        <h2>Préparer la partie</h2>
-        <label class="f">Nombre de joueurs ${segs("nt", [1, 2, 3, 4, 5, 6], S.nTeams)}</label>
-        <div class="names">${Array.from({ length: S.nTeams }, (_, i) => `<input id="name${i}" aria-label="Nom du joueur ${i + 1}" value="${esc(S.names[i])}" maxlength="24" style="--pc:${pc(i)}">`).join("")}</div>
-        <label class="f">Nombre de questions ${segs("nq", [10, 20, 40, 60], S.nQ)}</label>
+        <div class="exphead"><h2>Expédition</h2>
+          ${HAS_MENU ? `<button type="button" class="sharebtn" id="share" aria-pressed="true" aria-label="Même écran" title="Même écran"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M12 4v16"/><circle cx="7.2" cy="12" r="1.6"/><circle cx="16.8" cy="12" r="1.6"/></svg></button>` : ""}</div>
+        <div class="pnames">${Array.from({ length: S.nTeams }, (_, i) => `<span class="pname" style="--pc:${pc(i)}"><input id="name${i}" aria-label="Nom du joueur ${i + 1}" value="${esc(S.names[i])}" maxlength="24">${S.nTeams > 1 ? `<button type="button" class="chipx" data-rm="${i}" aria-label="Retirer ${esc(S.names[i])}">×</button>` : ""}</span>`).join("")}
+          <button type="button" class="addbtn" id="addp" aria-label="Ajouter un joueur" title="Ajouter un joueur" ${S.nTeams >= 6 ? "disabled" : ""}>+</button></div>
+        <h2 style="margin-top:10px">Préparer l'expédition</h2>
+        <label class="f">Questions par joueur ${segs("nq", [10, 20, 40, 60], S.nQ)}</label>
         ${selHTML()}
         <div class="err" id="err" hidden></div>
-        <button class="primary" id="go">Partir à la mine</button>
+        <button class="primary" id="go">Lancer l'expédition</button>
       </section>
     </div>
     <footer class="credit"><span class="cl" aria-hidden="true">©</span> Copyleft Denis Vanmai, avec l'aide de mon ami Claude</footer>`;
 
     const bindSeg = (id, key, rerender) => app.querySelectorAll(`#${id} button`).forEach(b => b.onclick = () => { saveNames(); S[key] = isNaN(+b.dataset.v) ? b.dataset.v : +b.dataset.v; rerender ? renderSetup() : app.querySelectorAll(`#${id} button`).forEach(x => x.setAttribute("aria-pressed", x === b)); });
-    bindSeg("nt", "nTeams", true); bindSeg("nq", "nQ");
+    bindSeg("nq", "nQ");
+    document.getElementById("addp").onclick = () => { saveNames(); if (S.nTeams < 6) { S.nTeams++; renderSetup(); const el = document.getElementById("name" + (S.nTeams - 1)); if (el) { el.focus(); el.select(); } } };
+    app.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => { saveNames(); const i = +b.dataset.rm; S.names.splice(i, 1); S.names.push(defaults.names.find(n => !S.names.includes(n)) || "Joueur"); S.nTeams--; renderSetup(); });
+    // back to the online expedition, with the same settings
+    if (document.getElementById("share")) document.getElementById("share").onclick = () => {
+      saveNames();
+      try { localStorage.setItem("ruee-exp", JSON.stringify({ level: S.level, subs: S.subs || subsOfKey(S.level), themes: S.themes, nQ: [10, 20, 40].includes(S.nQ) ? S.nQ : 40, lastLv: S.lastLv })); } catch (e) {}
+      location.href = "index.html?exp";
+    };
     // subjects and levels: each button is ticked or unticked; several levels make one mixed game
     const selKeys = isMix(S.level) ? mixKeys(S.level) : [S.level];
     const subs = S.subs || subsOfKey(S.level);

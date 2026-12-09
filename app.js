@@ -149,6 +149,7 @@
     return `<header class="top"><div class="ttl">${atMenu ? "" : BACK}<div><h1>La Ruée vers l'Or</h1><div class="sub">${sub}</div></div></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${extra || ""}</div></header>`;
   }
+  const SHARE_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M12 4v16"/><circle cx="7.2" cy="12" r="1.6"/><circle cx="16.8" cy="12" r="1.6"/></svg>`;
   const segs = (id, vals, cur, lab) => `<div class="seg" id="${id}" role="group">${vals.map(v => `<button type="button" data-v="${v}" aria-pressed="${String(v) === String(cur)}">${lab ? lab(v) : v}</button>`).join("")}</div>`;
   const bindSeg = (id, fn) => document.querySelectorAll(`#${id} button`).forEach(b => { b.onclick = () => fn(b.dataset.v); });
   function rulesHTML() {
@@ -198,12 +199,9 @@
         </section>
         <section class="panel menu"><h2>Jouer</h2>
           <div class="mrow">
-            <button class="primary mbig" id="mHost"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3z"/><path d="M8 20h8M12 16v4"/></svg>Professeur</button>
-            <button class="primary mbig" id="mJoin"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Élève</button>
+            <button class="primary mbig" id="mExp"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20l7-14 7 14"/><path d="M9.5 20l2.5-5 2.5 5"/><path d="M12 6V3l4 1.5L12 6"/></svg>Expédition</button>
+            <button class="primary mbig blue" id="mJoin"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4c3 0 6 2 7 5"/><path d="M14 4c-3 0-6 2-7 5"/><path d="M14 4l-9 16"/></svg>Prospecteur</button>
           </div>
-          <button class="primary blue" id="mSolo"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>Solo contre des bots</button>
-          <a class="primary orange" href="tableau.html"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/></svg>Même écran</a>
-          <button class="primary purple" id="mPlay"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg>Créer et jouer</button>
           <div class="mrow">
             <button class="ghost mtool" id="mOff"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Hors ligne</button>
             <button class="ghost mtool" id="mInst"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 7v7M9 11l3 3 3-3"/></svg>Installer</button>
@@ -212,10 +210,8 @@
           <div id="instst" aria-live="polite"></div>
         </section>
       </div>` + credit;
-    $("#mHost").onclick = () => Host.init();
+    $("#mExp").onclick = () => Host.init();
     $("#mJoin").onclick = () => Student.init("");
-    $("#mPlay").onclick = () => Host.initPlay();
-    $("#mSolo").onclick = () => Host.initSolo();
     $("#mOff").onclick = downloadOffline;
     setupInstall();
   }
@@ -304,38 +300,9 @@
     const joinURL = () => location.origin + location.pathname + "?p=" + H.code + extraQS();
     const nOf = p => p.deck.length || H.nQ;
 
-    // "Créer une partie et y jouer": the creator is also a player (no teacher screen once the game starts)
-    let selfPlay = false, selfJoined = false;
-    function initPlay() {
-      mode = "host"; solo = false;
-      const old = store.get(KEY);
-      if (old && old.phase !== "end" && old.selfPlay && Object.keys(old.players || {}).length) { selfPlay = true; return init(); }
-      app.innerHTML = header("Créer une partie et y jouer") + `<section class="panel joinbox">
-          <label class="f">Ton nom <input id="sn" maxlength="18" autocomplete="nickname" value="${esc(store.get("ruee-name") || "")}"></label>
-          <button class="primary" id="sgo">Créer la partie</button>
-          <div class="err" id="serr" aria-live="polite"></div></section>` + credit;
-      const go = () => {
-        const n = $("#sn").value.trim();
-        if (!n) { $("#serr").textContent = "Écris ton nom."; return; }
-        store.set("ruee-name", n); selfPlay = true; store.del(KEY); init();
-      };
-      $("#sgo").onclick = go; $("#sn").onkeydown = e => { if (e.key === "Enter") go(); }; $("#sn").focus();
-    }
-    /* ----- solo: one player against bots, all on this device, no server ----- */
-    let solo = false;
-    function initSolo() {
-      mode = "host";
-      app.innerHTML = header("Jouer en solo contre des bots") + `<section class="panel joinbox">
-          <label class="f">Ton nom <input id="sn" maxlength="18" autocomplete="nickname" value="${esc(store.get("ruee-name") || "")}"></label>
-          <button class="primary" id="sgo">Continuer</button>
-          <div class="err" id="serr" aria-live="polite"></div></section>` + credit;
-      const go = () => {
-        const n = $("#sn").value.trim();
-        if (!n) { $("#serr").textContent = "Écris ton nom."; return; }
-        store.set("ruee-name", n); selfPlay = true; solo = true; newGame();
-      };
-      $("#sgo").onclick = go; $("#sn").onkeydown = e => { if (e.key === "Enter") go(); }; $("#sn").focus();
-    }
+    // the creator of the expedition can join it as a player (« Jouer »); without a server the expedition stays on this device
+    let selfPlay = false, selfJoined = false, solo = false;
+    const noServer = () => location.protocol === "file:" || params.get("local") === "1" || !fbase() || navigator.onLine === false;
     // each difficulty is a band of accuracy; the bots of a game are spread over the band, weakest first
     const BOT_LV = {
       1: { label: "Facile", lo: 0.30, hi: 0.48, desc: "Des prospecteurs débutants : ils se trompent souvent et réfléchissent longtemps." },
@@ -358,10 +325,10 @@
         const pid = "b" + H.seq + newId();
         H.players[pid] = { pid, name: names[i], color: PCOL[i + 1], join: H.seq, score: 0, ok: 0, tot: 0, ch: 0, vols: 0, duels: 0, saves: 0,
           k: 0, deck: [], arrive: 0, solved: [], failed: [], cur: null, res: null, pending: null, online: true, inv: [], bot: { p: acc, th: {} } };
-        const c = { cid: null, open: true, _pid: pid, send: m => botRecv(pid, m) };
-        conns[pid] = c;
+        botConn(pid);
       });
     }
+    function botConn(pid) { conns[pid] = { cid: null, open: true, _pid: pid, send: m => botRecv(pid, m) }; }
     // the bots read the same "view" messages as a phone, and answer with the same messages
     const B = {};
     function botRecv(pid, m) {
@@ -435,15 +402,15 @@
       Student.joinLocal(H.selfName, m => setTimeout(() => { if (H) { try { onMsg(c, m); } catch (e) { console.error(e); } } }, 0));
     }
     function init() {
-      mode = "host"; if (!selfPlay) solo = false;
-      try { history.replaceState(null, "", location.pathname + (selfPlay ? "?jeu" : "?prof") + extraQS()); } catch (e) {}
+      mode = "host"; selfPlay = false; solo = noServer();
+      try { history.replaceState(null, "", location.pathname + "?exp" + extraQS()); } catch (e) {}
       const old = store.get(KEY);
-      if (old && old.phase !== "end" && old.code && Object.keys(old.players || {}).length) {
-        app.innerHTML = header("Professeur") + `<section class="panel joinbox"><h2>Partie en cours</h2>
+      if (!solo && old && old.phase !== "end" && old.code && Object.keys(old.players || {}).length) {
+        app.innerHTML = header("Expédition") + `<section class="panel joinbox"><h2>Partie en cours</h2>
           <p>Une partie (code <strong>${esc(old.code)}</strong>, ${Object.keys(old.players).length} joueur${Object.keys(old.players).length > 1 ? "s" : ""}) n'est pas terminée.</p>
           <button class="primary" id="resume">Reprendre cette partie</button>
           <button class="ghost" id="fresh">Nouvelle partie</button></section>` + credit;
-        $("#resume").onclick = () => { H = old; L = level(H.level); selfPlay = !!H.selfPlay; players().forEach(p => { p.online = false; }); connect(); };
+        $("#resume").onclick = () => { H = old; L = level(H.level); selfPlay = !!H.selfPlay; players().forEach(p => { p.online = !!p.bot; if (p.bot) botConn(p.pid); }); connect(); };
         $("#fresh").onclick = () => { store.del(KEY); newGame(); };
         return;
       }
@@ -453,13 +420,16 @@
     function newGame() {
       detach(true);
       conns = {};
+      const ex = store.get("ruee-exp"); store.del("ruee-exp");
+      if (ex && ex.level && (D.LEVELS[ex.level] || isMix(ex.level))) H = Object.assign({}, H || {}, { level: ex.level, nQ: ex.nQ, subs: ex.subs, lastLv: ex.lastLv, exThemes: ex.themes });
       H = { code: newCode(), level: (H && H.level) || "5e", nQ: (H && H.nQ) || 20, series: (H && H.series) || "A", themes: null, subs: H && H.subs, lastLv: H && H.lastLv, phase: "lobby", players: {}, links: {}, feed: [], seq: 0, cids: {},
-        selfPlay, selfName: selfPlay ? store.get("ruee-name") || "Chercheur" : null, solo, nBots: (H && H.nBots) || 3, botLvl: (H && H.botLvl) || 2 };
+        selfPlay: false, selfName: null, solo, nBots: 0, botLvl: (H && H.botLvl) || 2 };
       selfJoined = false;
       L = level(H.level);
-      H.themes = Object.fromEntries(L.themes.map(t => [t.id, true]));
+      H.themes = Object.fromEntries(L.themes.map(t => [t.id, ex && ex.themes && ex.themes[t.id] !== undefined ? !!ex.themes[t.id] : true]));
       save();
-      if (H.solo) { Object.keys(B).forEach(k => delete B[k]); rebuildBots(); connectLocal(); render(); return; }
+      Object.keys(B).forEach(k => delete B[k]);
+      if (H.solo) { render(); return; }
       if (!fbase()) { connect(); return; }
       // old games (more than a day) are removed from the base
       fbase().ref("games").orderByChild("createdAt").endAt(Date.now() - 864e5).once("value")
@@ -545,6 +515,7 @@
       const v = { t: "view", phase: H.phase, code: H.code, img: L.img, sub: L.sub,
         me: { pid: p.pid, name: p.name, color: p.color, score: p.score, arrive: p.arrive || 0, rank: rankOf(p), n: players().length, k: p.k, N: nOf(p) },
         q: null, res: p.res, done: false, started: p.k > 0 || !!p.cur || !!p.res };
+      if (H.phase === "lobby") v.setup = { level: H.level, subs: H.subs || subsOfKey(H.level), themes: H.themes, nQ: H.nQ };
       v.me.inv = p.inv || [];
       if (p.cur) v.q = { id: p.cur.id, n: p.cur.q, kind: p.cur.kind, time: p.cur.time, partner: p.cur.partner || null, th: p.cur.thLabel || null, victim: p.cur.victimName || null, num: p.cur.num || null, stake: p.cur.stake, used: p.cur.used || null };
       v.done = H.phase === "play" && !p.cur && !p.pending && p.k >= nOf(p);
@@ -924,8 +895,8 @@
       H.series = "AB";
       const err = $("#herr");
       if (!pool().length) { if (err) err.textContent = "Coche au moins un niveau et un thème."; return; }
-      if (!players().length) { if (err) err.textContent = "Attends qu'au moins un élève ait rejoint la partie."; return; }
-      if (H.solo && !players().some(p => !p.bot)) { if (err) err.textContent = "Un instant, la partie se prépare…"; return; }
+      if (!players().length) { if (err) err.textContent = "Attends qu'au moins un prospecteur ait rejoint l'expédition."; return; }
+      if (H.solo && !players().some(p => !p.bot)) { if (err) err.textContent = "Clique sur « Jouer » pour rejoindre l'expédition."; return; }
       H.phase = "play";
       players().forEach(p => Object.assign(p, { deck: makeDeck(), k: 0, score: 0, ok: 0, tot: 0, ch: 0, fa: 0, vols: 0, duels: 0, saves: 0, arrive: 0, solved: [], failed: [], cur: null, res: null, pending: null, partnerAt: null, inv: [newItem()] })); // everybody starts with one item
       H.links = {}; H.filons = {}; H.feed = []; H.allDoneSaid = false; H.arrivals = 0;
@@ -960,31 +931,58 @@
       else if (H.phase === "play") drawLive();
       else drawEnd();
     }
+    // the creator joins as a player
+    let askName = false;
+    function playSelf(n) {
+      n = String(n || "").replace(/\s+/g, " ").trim().slice(0, 18);
+      if (!n) return false;
+      store.set("ruee-name", n); askName = false;
+      H.selfPlay = selfPlay = true; H.selfName = n; save();
+      if (H.solo) connectLocal();
+      else if (gameRef && !selfJoined) { selfJoined = true; Student.joinQuiet(H.code, n); }
+      render(); return true;
+    }
+    // same screen: the expedition goes on in the same-screen game, with the same settings
+    function toShared() {
+      store.set("ruee-exp", { level: H.level, subs: H.subs || subsOfKey(H.level), themes: H.themes, nQ: H.nQ, lastLv: H.lastLv });
+      detach(true); store.del(KEY); H = null;
+      location.href = "tableau.html?exp" + extraQS().replace(/^&/, "&");
+    }
     function drawLobby() {
-      const ps = players();
-      app.innerHTML = header(`${H.solo ? "Solo contre des bots" : H.selfPlay ? "Partie entre joueurs" : "Professeur"} · ${esc(L.sub)}`, H.solo ? "" : statusHTML()) + `
+      const ps = players(), me = H.selfPlay ? ps.find(p => !p.bot && p.name === H.selfName) : null;
+      const chip = p => `<span class="chip ${p.online ? "" : "off"}" style="--pc:${p.color}">${esc(p.name)}${p === me ? " (toi)" : ""}${p.bot ? ` <span class="stars">${stars(p.bot.p)}</span><button type="button" class="chipx" data-rm="${p.pid}" aria-label="Retirer ${esc(p.name)}">×</button>` : ""}</span>`;
+      app.innerHTML = header(`Expédition · ${esc(L.sub)}`, H.solo ? "" : statusHTML()) + `
         <div class="lobby">
-          ${H.solo ? `<section class="panel joinpanel">
-            <h2>Tes adversaires</h2>
-            <label class="f">Nombre de bots ${segs("nb", [1, 2, 3, 4, 5], H.nBots)}</label>
-            <label class="f">Difficulté des bots ${segs("bl", [1, 2, 3, 4], H.botLvl, v => BOT_LV[v].label)}</label>
-            <div class="botinfo">${ps.filter(p => p.bot).map(p => `<span class="botrow" style="--pc:${p.color}"><strong>${esc(p.name)}</strong> <span class="stars">${stars(p.bot.p)}</span></span>`).join("")}</div>
-          </section>` : `<section class="panel joinpanel">
-            <h2>Rejoindre la partie</h2>
+          <section class="panel joinpanel">
+            <div class="exphead"><h2>Expédition</h2>
+              <button type="button" class="sharebtn" id="hshare" aria-pressed="false" aria-label="Même écran" title="Même écran">${SHARE_ICON}</button></div>
+            ${H.solo ? "" : `<div class="qr">${qrHTML()}</div>
             <div class="codebig" aria-label="Code de la partie">${esc(H.code)}</div>
-            <div class="qr">${qrHTML()}</div>
-            <div class="url">${esc(location.origin + location.pathname)}</div>
-          </section>`}
+            <div class="url">${esc(location.origin + location.pathname)}</div>`}
+            <div class="plist">${ps.map(chip).join("")}</div>
+            <div class="prow">
+              <button type="button" class="addbtn" id="hadd" aria-label="Ajouter un bot" title="Ajouter un bot" ${H.nBots >= BOT_NAMES.length ? "disabled" : ""}>+</button>
+              ${H.selfPlay ? "" : askName ? `<input id="hname" maxlength="18" autocomplete="nickname" placeholder="Ton pseudonyme" value="${esc(store.get("ruee-name") || "")}"><button type="button" class="primary" id="hok">OK</button>`
+                : `<button type="button" class="primary blue" id="hplay">Jouer</button>`}
+            </div>
+            ${H.nBots ? `<label class="f">Bots ${segs("bl", [1, 2, 3, 4], H.botLvl, v => BOT_LV[v].label)}</label>` : ""}
+          </section>
           <section class="panel setup1">
-            <h2>Préparer la partie</h2>
+            <h2>Préparer l'expédition</h2>
             <label class="f">Questions par joueur ${segs("nq", [10, 20, 40], H.nQ)}</label>
             ${selHTML(H.level, H.subs || subsOfKey(H.level), H.themes)}
-            ${H.solo ? "" : `<div class="f"><span style="font-weight:700;font-size:15px">Joueurs connectés : ${ps.length}</span>
-              <div class="chips">${ps.length ? ps.map(p => `<span class="chip ${p.online ? "" : "off"}" style="--pc:${p.color}">${esc(p.name)}</span>`).join("") : '<span class="muted">En attente des élèves…</span>'}</div></div>`}
-            <button class="primary" id="hgo">Lancer la partie</button>
+            <button class="primary" id="hgo">Lancer l'expédition</button>
             <div class="err" id="herr"></div>
           </section>
         </div>` + credit;
+      $("#hshare").onclick = toShared;
+      $("#hadd").onclick = () => { if (H.nBots < BOT_NAMES.length) { H.nBots++; rebuildBots(); save(); draw(); } };
+      app.querySelectorAll("[data-rm]").forEach(b => { b.onclick = () => { H.nBots = Math.max(0, H.nBots - 1); rebuildBots(); save(); draw(); }; });
+      if ($("#hplay")) $("#hplay").onclick = () => { askName = true; draw(); const i = $("#hname"); if (i) { i.focus(); i.select(); } };
+      if ($("#hok")) {
+        const ok = () => { if (!playSelf($("#hname").value)) $("#hname").focus(); };
+        $("#hok").onclick = ok; $("#hname").onkeydown = e => { if (e.key === "Enter") ok(); };
+      }
       // ticked themes stay ticked when the choice of levels changes, new themes start ticked
       const setLv = v => {
         if (v === H.level) return;
@@ -1001,7 +999,7 @@
         H.subs = Object.keys(D.SUBJECTS).filter(x => sbs.includes(x));
         keys = LKEYS.filter(k => keys.includes(k));
         const v = keys.length === 1 ? keys[0] : "mix:" + keys.join(",");
-        if (v === H.level) { save(); draw(); } else setLv(v);
+        if (v === H.level) { save(); pushAll(); draw(); } else setLv(v);
       };
       document.querySelectorAll("#mat button").forEach(b => { b.onclick = () => {
         const sb = b.dataset.v;
@@ -1013,10 +1011,9 @@
         H.lastLv = Object.assign({}, H.lastLv, { [sb]: k });
         applySel(selKeys.includes(k) ? selKeys.filter(x => x !== k) : [...selKeys, k], subs);
       }; }));
-      bindSeg("nq", v => { H.nQ = +v; save(); draw(); });
-      bindSeg("nb", v => { H.nBots = +v; rebuildBots(); draw(); });
-      bindSeg("bl", v => { H.botLvl = +v; rebuildBots(); draw(); });
-      app.querySelectorAll("[data-th]").forEach(cb => { cb.onchange = () => { H.themes[cb.dataset.th] = cb.checked; save(); }; });
+      bindSeg("nq", v => { H.nQ = +v; save(); pushAll(); draw(); });
+      bindSeg("bl", v => { H.botLvl = +v; rebuildBots(); save(); draw(); });
+      app.querySelectorAll("[data-th]").forEach(cb => { cb.onchange = () => { H.themes[cb.dataset.th] = cb.checked; save(); pushAll(); }; });
       $("#hgo").onclick = startGame;
     }
     function tagOf(p) {
@@ -1071,7 +1068,7 @@
         </section>` + credit;
       $("#hnew").onclick = () => { store.del(KEY); newGame(); };
     }
-    return { init, initPlay, initSolo, _state: () => H };
+    return { init, _state: () => H };
   })();
 
   /* =====================================================================
@@ -1356,8 +1353,12 @@
       if (quiet && V.phase === "lobby") return;
       if (V.phase === "lobby") {
         stopTimers(); shown = null;
-        app.innerHTML = top() + `<section class="panel"><h2>Bienvenue ${esc(V.me ? V.me.name : "")} !</h2>
-          <p>Tu es dans la partie <strong>${esc(V.code)}</strong>. Attends que la partie soit lancée.</p>${rulesHTML()}</section>` + credit;
+        const su = V.setup;
+        app.innerHTML = top() + `<div class="lobby slobby"><section class="panel"><h2>Bienvenue ${esc(V.me ? V.me.name : "")} !</h2>${rulesHTML()}</section>
+          ${su ? `<section class="panel setup1 ro" aria-label="Préparation de l'expédition"><h2>Préparation de l'expédition</h2>
+            <label class="f">Questions par joueur ${segs("nq", [10, 20, 40], su.nQ)}</label>
+            ${selHTML(su.level, su.subs || [], su.themes || {})}</section>` : ""}</div>` + credit;
+        app.querySelectorAll(".ro button, .ro input").forEach(el => { el.disabled = true; el.tabIndex = -1; });
         return;
       }
       if (V.phase === "end") {
@@ -1366,9 +1367,9 @@
         app.innerHTML = header(esc(V.sub || "")) + meBar() + `<section class="panel"><h2>Fin de la partie !</h2>
           ${V.me ? `<p style="font-size:20px;color:var(--ore)">Tu termines <strong>${V.me.rank}<sup>${V.me.rank === 1 ? "er" : "e"}</sup></strong> sur ${V.me.n} avec <strong>${V.me.score}</strong> pépite${V.me.score > 1 ? "s" : ""}.</p>` : ""}
           <div class="podium">${r.slice(0, 10).map(o => `<div class="rank ${o.rank === 1 ? "first" : ""}" style="--pc:${o.color}"><span class="pos">${o.rank}</span><span class="nm">${esc(o.name)}</span><span class="pts">${o.score} ${NUG}</span></div>`).join("")}</div>
-          ${local ? `<button class="primary blue" id="again" style="align-self:flex-start">Rejouer contre les bots</button>` : ""}
+          ${local ? `<button class="primary blue" id="again" style="align-self:flex-start">Nouvelle expédition</button>` : ""}
         </section>` + credit;
-        if (local) $("#again").onclick = () => { local = null; quiet = false; V = null; Host.initSolo(); };
+        if (local) $("#again").onclick = () => { local = null; quiet = false; V = null; Host.init(); };
         return;
       }
       // play
@@ -1556,8 +1557,7 @@
 
   /* ---------- boot ---------- */
   if (params.has("p")) Student.init(params.get("p"));
-  else if (params.has("prof")) Host.init();
-  else if (params.has("jeu")) Host.initPlay();
+  else if (params.has("exp") || params.has("prof") || params.has("jeu")) Host.init();
   else renderMenu();
   window.__ruee = { Host, Student };
 })();
