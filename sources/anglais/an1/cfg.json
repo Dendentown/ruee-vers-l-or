@@ -60,5 +60,5 @@
   "/home/claude/an1/build"
  ],
  "remove": [],
- "before": null
+ "before": "ant"
 }
