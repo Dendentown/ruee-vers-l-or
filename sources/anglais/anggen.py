@@ -70,7 +70,7 @@ def stress(theme, hint, txt):
         qs = []
         for w, s in ch:
             syl = s.split("-"); k = [i for i, x in enumerate(syl) if x.isupper()][0]
-            names = ["la 1re syllabe", "la 2e syllabe", "la 3e syllabe", "la 4e syllabe", "la 5e syllabe"]
+            names = ["la 1re syllabe", "la 2e syllabe", "la 3e syllabe", "la 4e syllabe", "la 5e syllabe", "la 6e syllabe", "la 7e syllabe"]
             good = f"{names[k]} ({syl[k].lower()})"
             others = [f"{names[i]} ({syl[i].lower()})" for i in range(len(syl)) if i != k]
             extra = ["la dernière syllabe" if k != len(syl) - 1 else "aucune syllabe", "toutes les syllabes également", "aucune syllabe"]

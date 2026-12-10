@@ -167,7 +167,7 @@ document=DO-cu-ment
 industry=IN-dus-try
 Canada=CA-na-da
 Australia=Aus-TRA-lia
-America=A-ME-ri-ca
+America=a-ME-ri-ca
 Caribbean=Ca-rib-BE-an
 Japan=Ja-PAN
 Brazil=Bra-ZIL
@@ -280,7 +280,6 @@ cling clung clung = s'accrocher
 creep crept crept = ramper
 deal dealt dealt = traiter, distribuer
 fling flung flung = jeter violemment
-forecast forecast forecast = prévoir
 grind ground ground = moudre
 kneel knelt knelt = s'agenouiller
 mislead misled misled = induire en erreur
@@ -363,7 +362,7 @@ def silent(theme, hint, txt):
         for w, l in ch:
             others = [c for c in dict.fromkeys(w.lower()) if c != l and c in "bcdfgjklmnpqstvxz"]
             rng.shuffle(others)
-            opts = (others + ["aucune lettre", "toutes les lettres se prononcent"])[:3]
+            opts = (others + ["aucune lettre", "toutes les lettres se prononcent", "la lettre r"])[:3]
             qs.append((f"Dans *{w}*, la lettre muette est :", l, *opts))
         lot(theme, hint, [Q(*q) for q in qs])
 def stress_clean(txt):
