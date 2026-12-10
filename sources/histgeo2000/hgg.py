@@ -6,6 +6,18 @@ GENLOTS = []
 POOL = {}        # questions restantes par thème (moins de 8 dans une fiche)
 HINTS = {}
 def _rng(s): return _r.Random(sum(ord(c) * (i + 3) for i, c in enumerate(s)))
+_MOIS = "janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre"
+def _fx(s):
+    s = _re.sub(r"(?<![\wéèàù])à les ", "aux ", s); s = _re.sub(r"(?<![\wéèàù])à le ", "au ", s)
+    s = _re.sub(r"(?<![\wéèàù])de les ", "des ", s); s = _re.sub(r"(?<![\wéèàù])de le ", "du ", s)
+    s = _re.sub(r"(?<![\wéèàù])De le ", "Du ", s); s = _re.sub(r"(?<![\wéèàù])De les ", "Des ", s)
+    s = _re.sub(r"\ben (\d{1,2}(?:er)?(?:-\d{1,2})? (?:" + _MOIS + r"))", r"le \1", s)
+    s = _re.sub(r"\ben (vers|avant|après|fin|début|milieu) ", lambda m: {"vers": "vers ", "avant": "avant ", "après": "après "}.get(m.group(1), "en " + m.group(1) + " "), s)
+    s = _re.sub(r"\ben \(le\) (?=\d{1,2}(?:er)?(?:-\d{1,2})? [a-zéû])", "le ", s); s = s.replace("en (le) ", "en ")
+    s = _re.sub(r"\ble \(en\) (?=\d{1,2}(?:er)?(?:-\d{1,2})? [a-zéû])", "le ", s); s = s.replace("le (en) ", "en ")
+    s = _re.sub(r"\ben ([IVX]+e(?:-[IVX]+e)? siècles)", r"aux \1", s); s = _re.sub(r"\ben ([IVX]+e(?:-[IVX]+e)? siècle)", r"au \1", s)
+    s = _re.sub(r"\ben printemps", "au printemps", s)
+    return s
 def fiche(theme, hint, cols, rows, rev=None, maxf=4):
     """cols : liste de gabarits de questions « {n} » -> attribut i ; rev : gabarit « {v} » qui demande le nom à partir de l'attribut 0.
     rows : texte, une ligne « nom | attr0 | attr1 | … » ; « - » = attribut absent."""
@@ -22,10 +34,10 @@ def fiche(theme, hint, cols, rows, rev=None, maxf=4):
         for i, tpl in enumerate(cols):
             if i < len(at) and at[i] != "-":
                 pool = list(dict.fromkeys(q[i + 1] for q in R if i + 1 < len(q) and q[i + 1] not in ("-", at[i])))
-                if len(pool) >= 3: forms.append((tpl.format(n=nom), at[i], rng.sample(pool, 3)))
+                if len(pool) >= 3: forms.append((_fx(tpl.format(n=nom)), at[i], rng.sample(pool, 3)))
         if rev and at and at[0] != "-" and sum(1 for q in R if len(q) > 1 and q[1] == at[0]) == 1:
             pool = list(dict.fromkeys(q[0] for q in R if q[0] != nom and (len(q) < 2 or q[1] != at[0])))
-            if len(pool) >= 3: forms.append((rev.format(v=at[0]), nom, rng.sample(pool, 3)))
+            if len(pool) >= 3: forms.append((_fx(rev.format(v=at[0])), nom, rng.sample(pool, 3)))
         rng.shuffle(forms)
         grp = []
         for st, a, w in forms[:maxf]:

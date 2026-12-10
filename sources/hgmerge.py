@@ -17,17 +17,18 @@ from PIL import Image
 
 C = json.load(open(sys.argv[1]))
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.environ.get("HGM_SRC", R)
 themes = C["themes"]; tids = [t[0] for t in themes]
 
 def dump(key):
-    out = subprocess.run(["node", "-e", f'''global.window={{}};eval(require("fs").readFileSync("{R}/data.js","utf8"));
+    out = subprocess.run(["node", "-e", f'''global.window={{}};eval(require("fs").readFileSync("{SRC}/data.js","utf8"));
 const L=window.RUEE_DATA.LEVELS[{json.dumps(key)}];process.stdout.write(JSON.stringify({{qs:L.qs,hints:L.hints,half:L.half,img:L.img}}));'''],
                          capture_output=True, text=True, check=True).stdout
     return json.loads(out)
 
 def pack_imgs(img):
     d = {}
-    for p in glob.glob(f"{R}/packs/{img}_*.js"):
+    for p in glob.glob(f"{SRC}/packs/{img}_*.js"):
         s = open(p).read(); d.update({int(k): v for k, v in json.loads(s[s.index("=", s.index("]")) + 1:].rstrip(";\n")).items()})
     return d
 
