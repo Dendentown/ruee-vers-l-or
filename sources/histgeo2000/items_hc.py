@@ -1,0 +1,4 @@
+THEMES = {'h1': ('La Grèce classique', '8A5A2B'), 'h2': ('Rome : République et Empire', 'A04000'), 'h3': ('Méditerranée, VIe-XIIIe s.', '6A4C93'), 'h4': ('Occident médiéval, XIe-XVe s.', '5B2C6F'), 'h5': ('Mondialisation, Renaissance, réformes', 'C0503A'), 'h6': ('XVIIIe s., Révolution et Empire', 'B9770E'), 'h7': ('La France au XIXe siècle (1815-1914)', '922B21'), 'h8': ('Le XXe siècle', '34495E'), 'g1': ('Géographie de la population', 'C0392B'), 'g2': ('Géographie de la mondialisation', '1F6FA8'), 'g3': ("Géographie de l'environnement", '1E8449'), 'g4': ('Géographie de la France', '2471A3'), 'g5': ("Géographie de l'Union européenne", '1A5276'), 'g6': ('Géopolitique : frontières, conflits', '117A65'), 'g7': ('Géographie urbaine', '2E7D6B'), 'g8': ('Géographie rurale', '0E6655')}
+exec(open("/home/claude/e5/head.py").read())
+exec(open("/home/claude/hg2k/hgg.py").read())
+exec(open("/home/claude/hg2k/hc.py").read())
