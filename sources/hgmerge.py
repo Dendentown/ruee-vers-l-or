@@ -109,7 +109,9 @@ def recard(im, newc, header):
         a[m] = (W + al[..., None] * (newc - W))[m]
     out = Image.fromarray(a.clip(0, 255).astype(np.uint8))
     hd = Image.open(header).convert("RGB")
-    assert hd.size == out.size, (hd.size, out.size)
+    if hd.size != out.size:  # cartes anciennes rendues à une résolution légèrement différente
+        assert abs(hd.size[0] - out.size[0]) < 20 and abs(hd.size[1] - out.size[1]) < 20, (hd.size, out.size)
+        out = out.resize(hd.size, Image.LANCZOS)
     out.paste(hd.crop((0, 0, out.size[0], TOP)), (0, 0))
     buf = io.BytesIO(); out.save(buf, "PNG", optimize=True)
     return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
