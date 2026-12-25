@@ -3,7 +3,7 @@
    Question images (packs): the saved copy first, so a level already played loads at once, even offline,
    and refreshed in the background. */
 const CACHE = "ruee-v1";
-const SHELL = ["./", "index.html", "tableau.html", "app.js", "data.js", "manifest.webmanifest",
+const SHELL = ["./", "index.html", "tableau.html", "app.js", "data.js", 
   "lib/firebase-app-compat.js", "lib/firebase-database-compat.js", "lib/qrcode.js",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 self.addEventListener("install", e => {

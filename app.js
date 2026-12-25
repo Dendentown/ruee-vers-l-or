@@ -3,9 +3,9 @@
    Each phone connects to it through PeerJS (WebRTC), with a 5-letter game code. */
 (function () {
   "use strict";
-  // version DEV (/Repbot/dev/ruee/) : bonne réponse marquée, bots rapides, les trois objets dès le départ, parties gardées à part
+  // version DEV (dev/) : bonne réponse marquée, bots rapides, les trois objets dès le départ, parties gardées à part
   const DEV = /[?&]dev\b/.test(location.search) || (() => { try { return top !== self && /\/dev\//.test(top.location.pathname); } catch (e) { return false; } })();
-  if (top === self && /[?&]dev\b/.test(location.search) && /^http/.test(location.protocol)) location.replace('/Repbot/dev/ruee/');
+  if (top === self && /[?&]dev\b/.test(location.search) && /^http/.test(location.protocol)) location.replace('dev/');
   const D = window.RUEE_DATA;
   const $ = s => document.querySelector(s);
   const app = $("#app");
@@ -266,6 +266,7 @@
     if (!btn) return;
     const say = t => { st.innerHTML = `<p style="margin-top:6px">${t}</p>`; };
     const done = () => { btn.disabled = true; btn.lastChild.textContent = "Installée"; };
+    if (top === self && location.protocol !== "file:" && !matchMedia("(display-mode: standalone)").matches) { btn.onclick = () => { location.href = "app/"; }; return; } // l'application normale s'installe depuis app/, la version DEV depuis dev/
     if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) return done();
     if (location.protocol === "file:") { btn.style.display = "none"; return; }
     addEventListener("appinstalled", () => { done(); say("C'est fait : le jeu se trouve maintenant avec tes autres applications."); });
