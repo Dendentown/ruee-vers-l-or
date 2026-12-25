@@ -3,6 +3,9 @@
    Each phone connects to it through PeerJS (WebRTC), with a 5-letter game code. */
 (function () {
   "use strict";
+  // version DEV (/Repbot/dev/ruee/) : bonne réponse marquée, bots rapides, les trois objets dès le départ, parties gardées à part
+  const DEV = /[?&]dev\b/.test(location.search) || (() => { try { return top !== self && /\/dev\//.test(top.location.pathname); } catch (e) { return false; } })();
+  if (top === self && /[?&]dev\b/.test(location.search) && /^http/.test(location.protocol)) location.replace('/Repbot/dev/ruee/');
   const D = window.RUEE_DATA;
   const $ = s => document.querySelector(s);
   const app = $("#app");
@@ -18,9 +21,9 @@
   const KIND = { normal: "", filon: "Filon", raid: "Chapardage", duel: "Castagne", rescue: "Sauvetage" };
   const params = new URLSearchParams(location.search);
   const store = {
-    get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
-    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
-    del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+    get(k) { try { return JSON.parse(localStorage.getItem((DEV ? "dev-" : "") + k)); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem((DEV ? "dev-" : "") + k, JSON.stringify(v)); } catch (e) {} },
+    del(k) { try { localStorage.removeItem((DEV ? "dev-" : "") + k); } catch (e) {} },
   };
   /* ---------- connection: Firebase Realtime Database (Google's servers, usual secure web port) ----------
      The teacher's page and the phones never connect directly: they exchange messages through the base,
@@ -353,7 +356,7 @@
     };
     const BOT_NAMES = ["Doc Holliday", "Belle Starr", "Wyatt Earp", "Jesse James", "Wild Bill", "Annie Oakley"];
     const stars = p => { const n = Math.max(1, Math.min(5, 1 + Math.floor((p - 0.30) / 0.13))); return "★".repeat(n) + "☆".repeat(5 - n); };
-    const BOTF = params.get("vite") === "1" ? 0.08 : 1; // test switch: fast bots
+    const BOTF = DEV || params.get("vite") === "1" ? 0.08 : 1; // test switch: fast bots
     function botSpecs() {
       const L0 = BOT_LV[H.botLvl] || BOT_LV[2], nb = H.nBots;
       return Array.from({ length: nb }, (_, i) => nb === 1 ? (L0.lo + L0.hi) / 2 : L0.lo + (L0.hi - L0.lo) * i / (nb - 1));
@@ -943,7 +946,7 @@
       H.links = {}; H.filons = {}; H.feed = []; H.allDoneSaid = false; H.arrivals = 0;
       Object.keys(B).forEach(k => delete B[k]);
       players().forEach(p => { if (p.bot) p.bot.th = Object.fromEntries(L.themes.map(t => [t.id, (Math.random() * 2 - 1) * 0.08])); }); // every bot has stronger and weaker themes
-      if (params.get("objets") === "1") players().forEach(p => { p.inv = [{ t: "lampe", u: 1 }, { t: "pioche", u: 1 }, { t: "tamis", u: 1 }]; }); // test switch
+      if (DEV || params.get("objets") === "1") players().forEach(p => { p.inv = [{ t: "lampe", u: 1 }, { t: "pioche", u: 1 }, { t: "tamis", u: 1 }]; }); // test switch
       feed("La partie commence !");
       save(); pushAll(); render();
     }
@@ -1474,6 +1477,7 @@
           </div></div>
         </div>` + credit;
       app.querySelectorAll(".ans").forEach(b => { b.onclick = () => answer(b.dataset.l); });
+      if (DEV) { const L = q.n >= 10000 ? gidLevel(q.n) : Object.values(D.LEVELS).find(x => x.img === V.img), r = L && L.qs.find(x => x[0] === (q.n >= 10000 ? q.n % 10000 : q.n)), b = r && app.querySelector(`#ans .ans[data-l="${r[2]}"]`); if (b) b.style.outline = "4px dashed #ff5a48"; }
       renderUse();
       const im = $("#qimg");
       if (res) { setImg(im, V.img, q.n).catch(() => {}); showResult(res); return; }
